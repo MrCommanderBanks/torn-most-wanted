@@ -1,0 +1,80 @@
+name: Daily Torn update
+
+on:
+  schedule:
+    # Torn personal stats for other players are daily snapshots.
+    # 00:20 TCT catches an early snapshot; 03:50 TCT is the main run,
+    # after the roughly 03:30 TCT player-stats update. Times are UTC (TCT).
+    - cron: '20 0 * * *'
+    - cron: '50 3 * * *'
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: 'Test run: only check this many players (blank = full top 500)'
+        required: false
+        default: ''
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: torn-daily-update
+  cancel-in-progress: false
+
+jobs:
+  update-and-deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run tests
+        run: npm test
+
+      - name: Update leaderboard from Torn API
+        if: github.event_name != 'push'
+        env:
+          TORN_API_KEY: ${{ secrets.TORN_API_KEY }}
+          LIMIT: ${{ inputs.limit }}
+        run: node scripts/update.mjs
+
+      - name: Commit updated data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "torn-most-wanted-bot"
+          git config user.email "actions@github.com"
+          git add data/
+          if git diff --cached --quiet; then
+            echo "No data changes to commit."
+          else
+            git commit -m "Daily Torn leaderboard update"
+            git push
+          fi
+
+      - name: Build site
+        run: |
+          mkdir -p _site/data
+          cp index.html manifest.webmanifest icon.svg sw.js _site/
+          cp data/leaderboard.json _site/data/
+
+      - uses: actions/configure-pages@v5
+        with:
+          enablement: true
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+      - id: deployment
+        uses: actions/deploy-pages@v4

@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Torn's Most Wanted — Top 200 Crimes Without Jail</title>
+<meta name="description" content="The top 200 Torn players by crimes committed without jail. Updated daily after Torn's new-day stats snapshot.">
+<meta name="theme-color" content="#14100c">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+  :root{
+    --bg:#14100c; --panel:#1e1812; --panel2:#262017; --ink:#f3e9d2; --muted:#b8a888;
+    --gold:#d9a441; --red:#c0392b; --green:#7fb069; --line:#3a2f21;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:radial-gradient(1200px 500px at 50% -100px,#3a2a16 0%,var(--bg) 60%);color:var(--ink);
+    font-family:Georgia,'Times New Roman',serif;-webkit-text-size-adjust:100%}
+  .wrap{max-width:1180px;margin:0 auto;padding:20px 14px 60px}
+  header{text-align:center;padding:26px 10px 8px}
+  .kicker{letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-size:12px}
+  h1{margin:8px 0 4px;font-size:clamp(30px,6vw,52px);line-height:1.05;text-transform:uppercase}
+  h1 .red{color:#e05a4a}
+  .sub{color:var(--muted);font-style:italic;margin:6px auto 0;max-width:720px}
+  .meta{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:16px 0 4px;font-family:system-ui,sans-serif;font-size:13px}
+  .chip{background:var(--panel);border:1px solid var(--line);border-radius:999px;padding:6px 12px;color:var(--muted)}
+  .chip b{color:var(--ink)}
+  .controls{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 12px;font-family:system-ui,sans-serif}
+  .controls input,.controls select,.controls button{background:var(--panel);color:var(--ink);border:1px solid var(--line);
+    border-radius:10px;padding:12px 14px;font-size:15px;min-height:48px}
+  .controls input{flex:1 1 220px}
+  .controls button{cursor:pointer;background:var(--panel2)}
+  .controls button:hover{border-color:var(--gold)}
+  .tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:var(--panel)}
+  table{border-collapse:collapse;width:100%;min-width:860px;font-family:system-ui,sans-serif;font-size:14.5px}
+  th,td{padding:11px 12px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+  th{color:var(--gold);text-transform:uppercase;font-size:11.5px;letter-spacing:.08em;background:var(--panel2);position:sticky;top:0}
+  td:nth-child(2),th:nth-child(2){text-align:left}
+  tbody tr.player{cursor:pointer}
+  tbody tr.player:hover{background:#2a2115}
+  .rank{font-family:Georgia,serif;font-size:17px;color:var(--gold)}
+  .top3 .rank{color:#e05a4a;font-size:20px}
+  a{color:var(--ink);text-decoration:none;font-weight:600}
+  a:hover{color:var(--gold);text-decoration:underline}
+  .lvl{color:var(--muted);font-size:12.5px}
+  .score{font-weight:700;font-size:16px}
+  .badge{display:inline-block;border-radius:999px;padding:2px 9px;font-size:12px;font-weight:700}
+  .jailed{background:#4a1710;color:#ff9d8a}
+  .clean{background:#1d3319;color:#a9d69a}
+  .move-up{color:var(--green)} .move-down{color:#e05a4a} .move-flat{color:var(--muted)}
+  tr.detail td{background:#191309;text-align:left;white-space:normal;color:var(--muted);line-height:1.65}
+  tr.detail b{color:var(--ink)}
+  .empty{padding:44px 20px;text-align:center;color:var(--muted);font-family:system-ui,sans-serif}
+  footer{margin-top:22px;color:var(--muted);font-family:system-ui,sans-serif;font-size:13px;line-height:1.7;text-align:center}
+  @media (max-width:640px){ th,td{padding:10px 9px} table{min-width:780px} }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">Torn City &middot; Daily Board</div>
+    <h1>Torn's <span class="red">Most Wanted</span></h1>
+    <p class="sub">Top 200 by crimes committed without jail — offences minus times jailed,
+      checked across the top 500 offenders, refreshed every Torn day.</p>
+    <div class="meta" id="meta"></div>
+  </header>
+
+  <div class="controls">
+    <input id="search" type="search" placeholder="Search a player name…" aria-label="Search player">
+    <select id="sort" aria-label="Sort by">
+      <option value="rank">Rank (crimes without jail)</option>
+      <option value="adjusted">Adjusted score (failed busts added back)</option>
+      <option value="offences">Total offences</option>
+      <option value="jailed">Times jailed (fewest)</option>
+      <option value="cleanRate">Clean rate</option>
+      <option value="jailedDelta">Jailed yesterday (most)</option>
+    </select>
+    <button id="csv" type="button">Download CSV</button>
+  </div>
+
+  <div class="tablewrap">
+    <table>
+      <thead><tr>
+        <th>#</th><th>Player</th><th>Crimes w/o jail</th><th>Adjusted</th>
+        <th>Offences</th><th>Jailed</th><th>Failed busts</th>
+        <th>Clean rate</th><th>Yesterday</th><th>Move</th>
+      </tr></thead>
+      <tbody id="rows"><tr><td colspan="10" class="empty">Loading the board…</td></tr></tbody>
+    </table>
+  </div>
+
+  <footer id="foot"></footer>
+</div>
+
+<script>
+const fmt = n => n == null ? '—' : Number(n).toLocaleString('en-CA');
+const signed = n => n == null ? '—' : (n > 0 ? '+' + fmt(n) : fmt(n));
+let DATA = { players: [] };
+let openId = null;
+
+function crimeLabel(k){
+  return {vandalism:'Vandalism',theft:'Theft',counterfeiting:'Counterfeiting',fraud:'Fraud',
+    illicitservices:'Illicit services',cybercrime:'Cybercrime',extortion:'Extortion',
+    illegalproduction:'Illegal production',organisedcrimes:'Organised crimes'}[k] || k;
+}
+
+function detailRow(p){
+  const mix = Object.entries(p.breakdown || {}).sort((a,b)=>b[1]-a[1])
+    .map(([k,v]) => `<b>${crimeLabel(k)}</b> ${fmt(v)}`).join(' &middot; ') || 'No crime breakdown returned.';
+  const per = p.crimesPerJail ? `1 jail trip per <b>${fmt(Math.round(p.crimesPerJail))}</b> crimes` : 'Never jailed';
+  return `<tr class="detail"><td colspan="10">
+    ${per}. People busted out: <b>${fmt(p.peopleBusted)}</b> &middot;
+    People bailed: <b>${fmt(p.peopleBailed)}</b> &middot; Bail fees paid: <b>$${fmt(p.bailFees)}</b><br>
+    Crime mix: ${mix}
+  </td></tr>`;
+}
+
+function render(){
+  const q = document.getElementById('search').value.trim().toLowerCase();
+  const sort = document.getElementById('sort').value;
+  let list = DATA.players.filter(p => !q || p.name.toLowerCase().includes(q));
+  const by = {
+    rank:(a,b)=>a.rank-b.rank,
+    adjusted:(a,b)=>b.adjusted-a.adjusted,
+    offences:(a,b)=>b.offences-a.offences,
+    jailed:(a,b)=>a.jailed-b.jailed,
+    cleanRate:(a,b)=>b.cleanRate-a.cleanRate,
+    jailedDelta:(a,b)=>(b.jailedDelta??-1)-(a.jailedDelta??-1),
+  }[sort];
+  list = [...list].sort(by);
+  const rows = document.getElementById('rows');
+  if (!list.length){
+    rows.innerHTML = `<tr><td colspan="10" class="empty">${DATA.players.length
+      ? 'No player matches that search.'
+      : 'Waiting for the first daily update — the board fills in once the updater runs.'}</td></tr>`;
+    return;
+  }
+  rows.innerHTML = list.map(p => {
+    const yday = p.jailedDelta == null ? '—'
+      : p.jailedDelta > 0 ? `<span class="badge jailed">+${fmt(p.jailedDelta)} jailed</span>`
+      : `<span class="badge clean">no jail</span>`;
+    const move = p.rankDelta == null ? '<span class="move-flat">new</span>'
+      : p.rankDelta > 0 ? `<span class="move-up">▲ ${p.rankDelta}</span>`
+      : p.rankDelta < 0 ? `<span class="move-down">▼ ${-p.rankDelta}</span>`
+      : '<span class="move-flat">—</span>';
+    const main = `<tr class="player ${p.rank<=3?'top3':''}" data-id="${p.id}">
+      <td class="rank">${p.rank}</td>
+      <td><a href="${p.profile}" target="_blank" rel="noopener">${p.name}</a>
+          <span class="lvl">[${p.id}] · Lv ${p.level}</span></td>
+      <td class="score">${fmt(p.crimesWithoutJail)}</td>
+      <td>${fmt(p.adjusted)}</td>
+      <td>${fmt(p.offences)}</td>
+      <td>${fmt(p.jailed)}</td>
+      <td>${fmt(p.failedBusts)}</td>
+      <td>${(p.cleanRate*100).toFixed(2)}%</td>
+      <td>${yday}</td>
+      <td>${move}</td>
+    </tr>`;
+    return main + (openId === p.id ? detailRow(p) : '');
+  }).join('');
+  rows.querySelectorAll('tr.player').forEach(tr => {
+    tr.addEventListener('click', e => {
+      if (e.target.closest('a')) return;
+      const id = Number(tr.dataset.id);
+      openId = openId === id ? null : id;
+      render();
+    });
+  });
+}
+
+function downloadCsv(){
+  const head = ['rank','player','id','level','crimes_without_jail','adjusted','offences','jailed',
+    'failed_busts','people_busted','people_bailed','bail_fees','clean_rate','offences_yesterday','jailed_yesterday'];
+  const lines = [head.join(',')].concat(DATA.players.map(p => [
+    p.rank, `"${p.name.replaceAll('"','""')}"`, p.id, p.level, p.crimesWithoutJail, p.adjusted,
+    p.offences, p.jailed, p.failedBusts, p.peopleBusted, p.peopleBailed, p.bailFees,
+    p.cleanRate.toFixed(6), p.offencesDelta ?? '', p.jailedDelta ?? '',
+  ].join(',')));
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([lines.join('\n')], {type:'text/csv'}));
+  a.download = 'torn-most-wanted.csv';
+  a.click();
+  URL.revokeObjectURL(a.href);
+}
+
+async function load(){
+  try {
+    const res = await fetch('data/leaderboard.json', {cache:'no-cache'});
+    DATA = await res.json();
+  } catch { DATA = { players: [] }; }
+  const meta = document.getElementById('meta');
+  const when = DATA.updatedAt
+    ? new Date(DATA.updatedAt).toLocaleString('en-CA', {dateStyle:'medium', timeStyle:'short'})
+    : 'not yet';
+  meta.innerHTML = `
+    <span class="chip">Updated <b>${when}</b></span>
+    <span class="chip">Pool checked <b>${fmt(DATA.checked || 0)}</b> of top ${fmt(DATA.poolSize || 500)}</span>
+    <span class="chip">Next update <b>03:50 TCT daily</b></span>`;
+  document.getElementById('foot').innerHTML =
+    `${DATA.updateNote || ''}<br>Tap a player row for their crime mix, busts, and bail record.
+     Adjusted score adds back failed busts, since those jail trips came from busting others out.<br>
+     Fan-made board using the Torn API. Not affiliated with Torn.`;
+  render();
+}
+
+document.getElementById('search').addEventListener('input', render);
+document.getElementById('sort').addEventListener('change', render);
+document.getElementById('csv').addEventListener('click', downloadCsv);
+load();
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(()=>{});
+</script>
+</body>
+</html>

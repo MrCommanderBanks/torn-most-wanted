@@ -1,0 +1,1 @@
+{"name":"torn-most-wanted","private":true,"scripts":{"test":"node --test scripts/update.test.mjs","update":"node scripts/update.mjs"},"type":"module"}
