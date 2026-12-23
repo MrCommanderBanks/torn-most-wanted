@@ -36,18 +36,18 @@ function redact(text) {
 async function torn(pathname, params = {}) {
   const url = new URL(API + pathname);
   for (const [k, v] of Object.entries(params)) url.searchParams.set(k, String(v));
-  url.searchParams.set('key', KEY);
+  url.searchParams.set('comment', 'TornMostWanted');
   let lastErr;
   for (let attempt = 0; attempt < 4; attempt++) {
     await pace();
     try {
-      const res = await fetch(url, { headers: { accept: 'application/json' } });
+      const res = await fetch(url, { headers: { accept: 'application/json', authorization: `ApiKey ${KEY}` } });
       const body = await res.json().catch(() => null);
       if (body && body.error) {
         const code = body.error.code;
         const msg = body.error.error || 'Torn API error';
-        // 5 = too many requests, 8 = IP block / temporary: back off and retry.
-        if ((code === 5 || code === 8) && attempt < 3) {
+        // 5 = too many requests, 8 = IP block, 17 = backend error: back off and retry.
+        if ((code === 5 || code === 8 || code === 17) && attempt < 3) {
           await sleep(15000 * (attempt + 1));
           continue;
         }
@@ -57,7 +57,7 @@ async function torn(pathname, params = {}) {
       return body;
     } catch (err) {
       lastErr = err;
-      if (/Torn API error (1|2|3|4|6|7|9|10|11|12|13|14|15|16|17|18|19|20|21|22)\b/.test(err.message)) throw err;
+      if (/Torn API error (1|2|3|4|6|7|9|10|11|12|13|14|15|16|18|19|20|21|22)\b/.test(err.message)) throw err;
       if (attempt < 3) await sleep(3000 * (attempt + 1));
     }
   }
@@ -113,6 +113,28 @@ export function extractStats(body) {
     }
   };
   walk(ps);
+  // Normalize Torn API v2 nested names to the flat names scorePlayer uses.
+  const alias = {
+    times_jailed: 'jailed',
+    illicit_services: 'illicitservices',
+    illegal_production: 'illegalproduction',
+    organized_crimes: 'organisedcrimes',
+  };
+  for (const [from, to] of Object.entries(alias)) {
+    if (typeof flat[from] === 'number' && !(to in flat)) flat[to] = flat[from];
+  }
+  const jail = ps?.jail;
+  if (jail && typeof jail === 'object') {
+    if (typeof jail.busts?.success === 'number') flat.peoplebusted = jail.busts.success;
+    if (typeof jail.busts?.fails === 'number') flat.failedbusts = jail.busts.fails;
+    if (typeof jail.bails?.amount === 'number') flat.peoplebought = jail.bails.amount;
+    if (typeof jail.bails?.fees === 'number') flat.peopleboughtspent = jail.bails.fees;
+  }
+  const crimes = ps?.crimes;
+  if (crimes && typeof crimes === 'object') {
+    const total = crimes.offenses?.total ?? crimes.total;
+    if (typeof total === 'number') flat.criminaloffenses = total;
+  }
   return flat;
 }
 
@@ -210,7 +232,7 @@ async function main() {
       const base = queue.shift();
       try {
         const jail = await fetchCategory(base.id, ['jail'], 'jailed');
-        const crimes = await fetchCategory(base.id, ['criminaloffenses', 'crimes'], 'criminaloffenses')
+        const crimes = await fetchCategory(base.id, ['crimes'], 'criminaloffenses')
           .catch(async () => {
             // Some accounts return total offences only via the crimes category
             // under a different field; fall back to the Hall of Fame total.

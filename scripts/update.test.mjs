@@ -40,3 +40,20 @@ test('rankPlayers sorts and computes deltas', () => {
   assert.equal(ranked[1].offencesDelta, 100);
   assert.equal(ranked[1].jailedDelta, 1);
 });
+
+test('extractStats normalizes Torn v2 jail and crimes shapes', () => {
+  const jail = extractStats({ personalstats: { jail: {
+    times_jailed: 40, busts: { success: 300, fails: 25 }, bails: { amount: 12, fees: 900000 },
+  } } });
+  assert.equal(jail.jailed, 40);
+  assert.equal(jail.peoplebusted, 300);
+  assert.equal(jail.failedbusts, 25);
+  assert.equal(jail.peoplebought, 12);
+  assert.equal(jail.peopleboughtspent, 900000);
+  const crimes = extractStats({ personalstats: { crimes: { offenses: {
+    total: 5000, theft: 2000, illicit_services: 100, illegal_production: 50, organized_crimes: 80,
+  }, version: '2.0' } } });
+  assert.equal(crimes.criminaloffenses, 5000);
+  assert.equal(crimes.illicitservices, 100);
+  assert.equal(crimes.organisedcrimes, 80);
+});
