@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T06:36:36.993Z",
+  "updatedAt": "2026-12-23T11:19:55.777Z",
   "players": [
     {
       "rank": 1,
@@ -60,10 +60,10 @@
       "rank": 7,
       "id": 584612,
       "name": "BeastArrow",
-      "offences": 821266,
+      "offences": 821293,
       "jailed": 540,
-      "crimesWithoutJail": 820726,
-      "adjusted": 821018
+      "crimesWithoutJail": 820753,
+      "adjusted": 821045
     },
     {
       "rank": 8,
@@ -267,10 +267,10 @@
       "rank": 30,
       "id": 1714439,
       "name": "Lone_Legion",
-      "offences": 401779,
+      "offences": 401794,
       "jailed": 935,
-      "crimesWithoutJail": 400844,
-      "adjusted": 401503
+      "crimesWithoutJail": 400859,
+      "adjusted": 401518
     },
     {
       "rank": 31,
@@ -744,10 +744,10 @@
       "rank": 83,
       "id": 433474,
       "name": "Pepo_Tarado_3K5",
-      "offences": 292600,
+      "offences": 292698,
       "jailed": 5410,
-      "crimesWithoutJail": 287190,
-      "adjusted": 291895
+      "crimesWithoutJail": 287288,
+      "adjusted": 291993
     },
     {
       "rank": 84,
@@ -1635,10 +1635,10 @@
       "rank": 182,
       "id": 369677,
       "name": "GOLDWING_UK",
-      "offences": 253728,
+      "offences": 253731,
       "jailed": 1768,
-      "crimesWithoutJail": 251960,
-      "adjusted": 252469
+      "crimesWithoutJail": 251963,
+      "adjusted": 252472
     },
     {
       "rank": 183,
@@ -2436,10 +2436,10 @@
       "rank": 271,
       "id": 1969409,
       "name": "Ginum",
-      "offences": 240111,
+      "offences": 240137,
       "jailed": 475,
-      "crimesWithoutJail": 239636,
-      "adjusted": 239636
+      "crimesWithoutJail": 239662,
+      "adjusted": 239662
     },
     {
       "rank": 272,
@@ -3975,10 +3975,10 @@
       "rank": 442,
       "id": 933052,
       "name": "coisinho",
-      "offences": 223253,
+      "offences": 223288,
       "jailed": 675,
-      "crimesWithoutJail": 222578,
-      "adjusted": 222578
+      "crimesWithoutJail": 222613,
+      "adjusted": 222613
     },
     {
       "rank": 443,

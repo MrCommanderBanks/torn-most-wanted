@@ -1,6 +1,6 @@
 {
   "title": "Torn's Most Wanted — Top 500 Crimes Without Jail",
-  "updatedAt": "2026-12-23T06:36:36.993Z",
+  "updatedAt": "2026-12-23T11:19:55.777Z",
   "updateNote": "Updates daily after Torn’s new-day personal-stats snapshot (03:50 TCT). Other players’ stats are daily snapshots, so changes show day over day.",
   "poolSize": 800,
   "checked": 800,
@@ -142,7 +142,7 @@
         "organisedcrimes": 455
       },
       "rankDelta": 0,
-      "offencesDelta": 26,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 102,
       "trackingSince": "2026-12-23",
@@ -228,30 +228,30 @@
       "name": "BeastArrow",
       "level": 100,
       "profile": "https://www.torn.com/profiles.php?XID=584612",
-      "offences": 821266,
+      "offences": 821293,
       "jailed": 540,
       "failedBusts": 292,
       "peopleBusted": 1287,
       "peopleBailed": 20,
       "bailFees": 5625173,
-      "crimesWithoutJail": 820726,
-      "adjusted": 821018,
-      "cleanRate": 0.9993424785635835,
-      "crimesPerJail": 1520.862962962963,
+      "crimesWithoutJail": 820753,
+      "adjusted": 821045,
+      "cleanRate": 0.9993425001795948,
+      "crimesPerJail": 1520.9129629629629,
       "breakdown": {
         "theft": 38006,
         "fraud": 10000,
         "organisedcrimes": 0
       },
       "rankDelta": 0,
-      "offencesDelta": 79,
+      "offencesDelta": 27,
       "jailedDelta": 0,
-      "offencesSinceJail": 79,
+      "offencesSinceJail": 106,
       "trackingSince": "2026-12-23",
       "lastJailedDay": null,
       "bounty": {
-        "low": 23700,
-        "high": 189600
+        "low": 31800,
+        "high": 254400
       }
     },
     {
@@ -428,7 +428,7 @@
         "organisedcrimes": 552
       },
       "rankDelta": 0,
-      "offencesDelta": 32,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 44,
       "trackingSince": "2026-12-23",
@@ -1084,30 +1084,30 @@
       "name": "Lone_Legion",
       "level": 100,
       "profile": "https://www.torn.com/profiles.php?XID=1714439",
-      "offences": 401779,
+      "offences": 401794,
       "jailed": 935,
       "failedBusts": 659,
       "peopleBusted": 6772,
       "peopleBailed": 8,
       "bailFees": 22199905,
-      "crimesWithoutJail": 400844,
-      "adjusted": 401503,
-      "cleanRate": 0.9976728499996267,
-      "crimesPerJail": 429.71016042780747,
+      "crimesWithoutJail": 400859,
+      "adjusted": 401518,
+      "cleanRate": 0.9976729368781018,
+      "crimesPerJail": 429.72620320855617,
       "breakdown": {
-        "theft": 386215,
+        "theft": 386230,
         "fraud": 4,
         "organisedcrimes": 646
       },
       "rankDelta": 0,
-      "offencesDelta": 13,
+      "offencesDelta": 15,
       "jailedDelta": 0,
-      "offencesSinceJail": 13,
+      "offencesSinceJail": 28,
       "trackingSince": "2026-12-23",
       "lastJailedDay": "2026-12-23",
       "bounty": {
-        "low": 3900,
-        "high": 31200
+        "low": 8400,
+        "high": 67200
       }
     },
     {
@@ -3068,30 +3068,30 @@
       "name": "Pepo_Tarado_3K5",
       "level": 69,
       "profile": "https://www.torn.com/profiles.php?XID=433474",
-      "offences": 292600,
+      "offences": 292698,
       "jailed": 5410,
       "failedBusts": 4705,
       "peopleBusted": 18894,
       "peopleBailed": 1276,
       "bailFees": 103626596,
-      "crimesWithoutJail": 287190,
-      "adjusted": 291895,
-      "cleanRate": 0.9815105946684894,
-      "crimesPerJail": 54.085027726432536,
+      "crimesWithoutJail": 287288,
+      "adjusted": 291993,
+      "cleanRate": 0.9815167852188945,
+      "crimesPerJail": 54.10314232902033,
       "breakdown": {
         "theft": 17335,
         "fraud": 9901,
         "organisedcrimes": 47
       },
       "rankDelta": 0,
-      "offencesDelta": 0,
+      "offencesDelta": 98,
       "jailedDelta": 0,
-      "offencesSinceJail": 0,
+      "offencesSinceJail": 98,
       "trackingSince": "2026-12-23",
       "lastJailedDay": null,
       "bounty": {
-        "low": 0,
-        "high": 0
+        "low": 29400,
+        "high": 235200
       }
     },
     {
@@ -6818,30 +6818,30 @@
       "name": "GOLDWING_UK",
       "level": 20,
       "profile": "https://www.torn.com/profiles.php?XID=369677",
-      "offences": 253728,
+      "offences": 253731,
       "jailed": 1768,
       "failedBusts": 509,
       "peopleBusted": 2506,
       "peopleBailed": 5,
       "bailFees": 1005287,
-      "crimesWithoutJail": 251960,
-      "adjusted": 252469,
-      "cleanRate": 0.9930319081851432,
-      "crimesPerJail": 143.51131221719456,
+      "crimesWithoutJail": 251963,
+      "adjusted": 252472,
+      "cleanRate": 0.9930319905726931,
+      "crimesPerJail": 143.51300904977376,
       "breakdown": {
         "theft": 170242,
         "fraud": 10471,
         "organisedcrimes": 1120
       },
       "rankDelta": 0,
-      "offencesDelta": 0,
+      "offencesDelta": 3,
       "jailedDelta": 0,
-      "offencesSinceJail": 0,
+      "offencesSinceJail": 3,
       "trackingSince": "2026-12-23",
       "lastJailedDay": null,
       "bounty": {
-        "low": 0,
-        "high": 0
+        "low": 900,
+        "high": 7200
       }
     },
     {
@@ -10188,30 +10188,30 @@
       "name": "Ginum",
       "level": 80,
       "profile": "https://www.torn.com/profiles.php?XID=1969409",
-      "offences": 240111,
+      "offences": 240137,
       "jailed": 475,
       "failedBusts": 0,
       "peopleBusted": 0,
       "peopleBailed": 1,
       "bailFees": 85200,
-      "crimesWithoutJail": 239636,
-      "adjusted": 239636,
-      "cleanRate": 0.9980217482747562,
-      "crimesPerJail": 505.49684210526317,
+      "crimesWithoutJail": 239662,
+      "adjusted": 239662,
+      "cleanRate": 0.9980219624630939,
+      "crimesPerJail": 505.5515789473684,
       "breakdown": {
-        "theft": 233434,
+        "theft": 233460,
         "fraud": 0,
         "organisedcrimes": 0
       },
       "rankDelta": 0,
-      "offencesDelta": 0,
+      "offencesDelta": 26,
       "jailedDelta": 0,
-      "offencesSinceJail": 11,
+      "offencesSinceJail": 37,
       "trackingSince": "2026-12-23",
       "lastJailedDay": null,
       "bounty": {
-        "low": 3300,
-        "high": 26400
+        "low": 11100,
+        "high": 88800
       }
     },
     {
@@ -12395,8 +12395,8 @@
         "fraud": 10258,
         "organisedcrimes": 500
       },
-      "rankDelta": 1,
-      "offencesDelta": 18,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 47,
       "trackingSince": "2026-12-23",
@@ -12433,7 +12433,7 @@
         "illegalproduction": 0,
         "organisedcrimes": 430
       },
-      "rankDelta": -1,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 68,
@@ -15506,7 +15506,7 @@
         "organisedcrimes": 357
       },
       "rankDelta": 0,
-      "offencesDelta": 17,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 17,
       "trackingSince": "2026-12-23",
@@ -16662,30 +16662,30 @@
       "name": "coisinho",
       "level": 97,
       "profile": "https://www.torn.com/profiles.php?XID=933052",
-      "offences": 223253,
+      "offences": 223288,
       "jailed": 675,
       "failedBusts": 0,
       "peopleBusted": 1125,
       "peopleBailed": 0,
       "bailFees": 0,
-      "crimesWithoutJail": 222578,
-      "adjusted": 222578,
-      "cleanRate": 0.9969765243916096,
-      "crimesPerJail": 330.74518518518516,
+      "crimesWithoutJail": 222613,
+      "adjusted": 222613,
+      "cleanRate": 0.9969769983160761,
+      "crimesPerJail": 330.79703703703706,
       "breakdown": {
         "theft": 27509,
         "fraud": 57180,
         "organisedcrimes": 0
       },
       "rankDelta": 0,
-      "offencesDelta": 28,
+      "offencesDelta": 35,
       "jailedDelta": 0,
-      "offencesSinceJail": 28,
+      "offencesSinceJail": 63,
       "trackingSince": "2026-12-23",
       "lastJailedDay": null,
       "bounty": {
-        "low": 8400,
-        "high": 67200
+        "low": 18900,
+        "high": 151200
       }
     },
     {
