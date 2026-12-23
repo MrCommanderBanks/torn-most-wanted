@@ -1,1 +1,602 @@
-{}
+{
+  "145": {
+    "rank": 1,
+    "offences": 1199111,
+    "jailed": 861,
+    "failedBusts": 83
+  },
+  "12004": {
+    "rank": 31,
+    "offences": 399822,
+    "jailed": 1771,
+    "failedBusts": 880
+  },
+  "15346": {
+    "rank": 46,
+    "offences": 328724,
+    "jailed": 1480,
+    "failedBusts": 214
+  },
+  "15902": {
+    "rank": 28,
+    "offences": 405751,
+    "jailed": 1295,
+    "failedBusts": 59
+  },
+  "24377": {
+    "rank": 65,
+    "offences": 308271,
+    "jailed": 4683,
+    "failedBusts": 2766
+  },
+  "35198": {
+    "rank": 6,
+    "offences": 844627,
+    "jailed": 14593,
+    "failedBusts": 12664
+  },
+  "35262": {
+    "rank": 26,
+    "offences": 432397,
+    "jailed": 797,
+    "failedBusts": 275
+  },
+  "38747": {
+    "rank": 80,
+    "offences": 290791,
+    "jailed": 2345,
+    "failedBusts": 1172
+  },
+  "40876": {
+    "rank": 95,
+    "offences": 288982,
+    "jailed": 9349,
+    "failedBusts": 5982
+  },
+  "52905": {
+    "rank": 69,
+    "offences": 301179,
+    "jailed": 2629,
+    "failedBusts": 939
+  },
+  "70553": {
+    "rank": 22,
+    "offences": 458975,
+    "jailed": 1934,
+    "failedBusts": 8
+  },
+  "70644": {
+    "rank": 10,
+    "offences": 577147,
+    "jailed": 1160,
+    "failedBusts": 139
+  },
+  "70840": {
+    "rank": 63,
+    "offences": 305206,
+    "jailed": 528,
+    "failedBusts": 61
+  },
+  "74296": {
+    "rank": 8,
+    "offences": 582620,
+    "jailed": 1531,
+    "failedBusts": 266
+  },
+  "74835": {
+    "rank": 19,
+    "offences": 513344,
+    "jailed": 9627,
+    "failedBusts": 7353
+  },
+  "75827": {
+    "rank": 68,
+    "offences": 300478,
+    "jailed": 1913,
+    "failedBusts": 473
+  },
+  "76221": {
+    "rank": 9,
+    "offences": 582599,
+    "jailed": 1881,
+    "failedBusts": 943
+  },
+  "99177": {
+    "rank": 72,
+    "offences": 301021,
+    "jailed": 4370,
+    "failedBusts": 2394
+  },
+  "104708": {
+    "rank": 79,
+    "offences": 291460,
+    "jailed": 2660,
+    "failedBusts": 1413
+  },
+  "108922": {
+    "rank": 27,
+    "offences": 423861,
+    "jailed": 8956,
+    "failedBusts": 6714
+  },
+  "112811": {
+    "rank": 17,
+    "offences": 507068,
+    "jailed": 610,
+    "failedBusts": 33
+  },
+  "114496": {
+    "rank": 23,
+    "offences": 454221,
+    "jailed": 420,
+    "failedBusts": 5
+  },
+  "117259": {
+    "rank": 82,
+    "offences": 291223,
+    "jailed": 3953,
+    "failedBusts": 2354
+  },
+  "133881": {
+    "rank": 12,
+    "offences": 569806,
+    "jailed": 3361,
+    "failedBusts": 969
+  },
+  "156824": {
+    "rank": 20,
+    "offences": 462961,
+    "jailed": 345,
+    "failedBusts": 22
+  },
+  "177889": {
+    "rank": 61,
+    "offences": 308223,
+    "jailed": 1071,
+    "failedBusts": 129
+  },
+  "188031": {
+    "rank": 96,
+    "offences": 281527,
+    "jailed": 2829,
+    "failedBusts": 720
+  },
+  "194992": {
+    "rank": 77,
+    "offences": 293589,
+    "jailed": 2371,
+    "failedBusts": 590
+  },
+  "212064": {
+    "rank": 66,
+    "offences": 303613,
+    "jailed": 1501,
+    "failedBusts": 739
+  },
+  "222525": {
+    "rank": 85,
+    "offences": 289761,
+    "jailed": 4548,
+    "failedBusts": 2126
+  },
+  "228043": {
+    "rank": 25,
+    "offences": 437443,
+    "jailed": 2601,
+    "failedBusts": 190
+  },
+  "239119": {
+    "rank": 89,
+    "offences": 284825,
+    "jailed": 2509,
+    "failedBusts": 1644
+  },
+  "242574": {
+    "rank": 76,
+    "offences": 292796,
+    "jailed": 1577,
+    "failedBusts": 308
+  },
+  "248901": {
+    "rank": 51,
+    "offences": 320850,
+    "jailed": 2775,
+    "failedBusts": 990
+  },
+  "257596": {
+    "rank": 32,
+    "offences": 396745,
+    "jailed": 2943,
+    "failedBusts": 1184
+  },
+  "259767": {
+    "rank": 59,
+    "offences": 312498,
+    "jailed": 4632,
+    "failedBusts": 2851
+  },
+  "262593": {
+    "rank": 39,
+    "offences": 357023,
+    "jailed": 1669,
+    "failedBusts": 365
+  },
+  "262602": {
+    "rank": 35,
+    "offences": 386955,
+    "jailed": 2820,
+    "failedBusts": 408
+  },
+  "275731": {
+    "rank": 52,
+    "offences": 315989,
+    "jailed": 1868,
+    "failedBusts": 865
+  },
+  "279552": {
+    "rank": 91,
+    "offences": 285638,
+    "jailed": 4066,
+    "failedBusts": 2625
+  },
+  "282052": {
+    "rank": 87,
+    "offences": 287319,
+    "jailed": 3954,
+    "failedBusts": 1607
+  },
+  "296535": {
+    "rank": 47,
+    "offences": 325903,
+    "jailed": 633,
+    "failedBusts": 297
+  },
+  "307651": {
+    "rank": 43,
+    "offences": 341332,
+    "jailed": 3548,
+    "failedBusts": 1380
+  },
+  "333493": {
+    "rank": 34,
+    "offences": 386786,
+    "jailed": 1196,
+    "failedBusts": 474
+  },
+  "340031": {
+    "rank": 21,
+    "offences": 460837,
+    "jailed": 2239,
+    "failedBusts": 903
+  },
+  "342504": {
+    "rank": 3,
+    "offences": 1036577,
+    "jailed": 1324,
+    "failedBusts": 287
+  },
+  "351290": {
+    "rank": 67,
+    "offences": 303388,
+    "jailed": 2642,
+    "failedBusts": 1422
+  },
+  "375606": {
+    "rank": 98,
+    "offences": 280949,
+    "jailed": 2860,
+    "failedBusts": 707
+  },
+  "376991": {
+    "rank": 81,
+    "offences": 293348,
+    "jailed": 5011,
+    "failedBusts": 2171
+  },
+  "422033": {
+    "rank": 94,
+    "offences": 282094,
+    "jailed": 2347,
+    "failedBusts": 1295
+  },
+  "422375": {
+    "rank": 70,
+    "offences": 300496,
+    "jailed": 1948,
+    "failedBusts": 515
+  },
+  "424265": {
+    "rank": 15,
+    "offences": 539850,
+    "jailed": 2954,
+    "failedBusts": 1351
+  },
+  "424998": {
+    "rank": 100,
+    "offences": 279897,
+    "jailed": 8910,
+    "failedBusts": 6250
+  },
+  "433474": {
+    "rank": 83,
+    "offences": 292600,
+    "jailed": 5410,
+    "failedBusts": 4705
+  },
+  "456010": {
+    "rank": 2,
+    "offences": 1139640,
+    "jailed": 2194,
+    "failedBusts": 823
+  },
+  "471591": {
+    "rank": 99,
+    "offences": 279902,
+    "jailed": 4703,
+    "failedBusts": 2271
+  },
+  "511272": {
+    "rank": 88,
+    "offences": 285303,
+    "jailed": 2753,
+    "failedBusts": 1955
+  },
+  "538353": {
+    "rank": 16,
+    "offences": 520454,
+    "jailed": 3972,
+    "failedBusts": 2196
+  },
+  "561067": {
+    "rank": 75,
+    "offences": 293731,
+    "jailed": 768,
+    "failedBusts": 95
+  },
+  "581915": {
+    "rank": 5,
+    "offences": 882222,
+    "jailed": 876,
+    "failedBusts": 450
+  },
+  "583823": {
+    "rank": 84,
+    "offences": 287216,
+    "jailed": 1964,
+    "failedBusts": 1167
+  },
+  "584612": {
+    "rank": 7,
+    "offences": 821187,
+    "jailed": 540,
+    "failedBusts": 292
+  },
+  "660397": {
+    "rank": 57,
+    "offences": 309791,
+    "jailed": 1186,
+    "failedBusts": 235
+  },
+  "671797": {
+    "rank": 41,
+    "offences": 350655,
+    "jailed": 1302,
+    "failedBusts": 776
+  },
+  "677066": {
+    "rank": 4,
+    "offences": 915497,
+    "jailed": 594,
+    "failedBusts": 132
+  },
+  "684633": {
+    "rank": 24,
+    "offences": 437381,
+    "jailed": 2412,
+    "failedBusts": 1410
+  },
+  "687643": {
+    "rank": 93,
+    "offences": 282700,
+    "jailed": 1588,
+    "failedBusts": 854
+  },
+  "725768": {
+    "rank": 78,
+    "offences": 292052,
+    "jailed": 2225,
+    "failedBusts": 1346
+  },
+  "786585": {
+    "rank": 36,
+    "offences": 377645,
+    "jailed": 1620,
+    "failedBusts": 153
+  },
+  "795412": {
+    "rank": 50,
+    "offences": 321283,
+    "jailed": 1780,
+    "failedBusts": 895
+  },
+  "812478": {
+    "rank": 53,
+    "offences": 314316,
+    "jailed": 1082,
+    "failedBusts": 319
+  },
+  "864830": {
+    "rank": 14,
+    "offences": 548365,
+    "jailed": 1126,
+    "failedBusts": 515
+  },
+  "868095": {
+    "rank": 74,
+    "offences": 295695,
+    "jailed": 1159,
+    "failedBusts": 218
+  },
+  "872103": {
+    "rank": 13,
+    "offences": 554936,
+    "jailed": 1248,
+    "failedBusts": 781
+  },
+  "873083": {
+    "rank": 11,
+    "offences": 574442,
+    "jailed": 832,
+    "failedBusts": 57
+  },
+  "878252": {
+    "rank": 18,
+    "offences": 506938,
+    "jailed": 2685,
+    "failedBusts": 2142
+  },
+  "878377": {
+    "rank": 90,
+    "offences": 283281,
+    "jailed": 1289,
+    "failedBusts": 530
+  },
+  "941179": {
+    "rank": 92,
+    "offences": 282440,
+    "jailed": 1121,
+    "failedBusts": 176
+  },
+  "997655": {
+    "rank": 37,
+    "offences": 378657,
+    "jailed": 3003,
+    "failedBusts": 1595
+  },
+  "1015037": {
+    "rank": 73,
+    "offences": 297844,
+    "jailed": 2875,
+    "failedBusts": 2219
+  },
+  "1075643": {
+    "rank": 54,
+    "offences": 314063,
+    "jailed": 1327,
+    "failedBusts": 615
+  },
+  "1283405": {
+    "rank": 29,
+    "offences": 403875,
+    "jailed": 976,
+    "failedBusts": 407
+  },
+  "1286893": {
+    "rank": 45,
+    "offences": 330498,
+    "jailed": 2828,
+    "failedBusts": 1907
+  },
+  "1295794": {
+    "rank": 40,
+    "offences": 354238,
+    "jailed": 1530,
+    "failedBusts": 572
+  },
+  "1314740": {
+    "rank": 49,
+    "offences": 325711,
+    "jailed": 952,
+    "failedBusts": 321
+  },
+  "1324651": {
+    "rank": 97,
+    "offences": 286252,
+    "jailed": 7844,
+    "failedBusts": 7071
+  },
+  "1339512": {
+    "rank": 58,
+    "offences": 310785,
+    "jailed": 2646,
+    "failedBusts": 806
+  },
+  "1352251": {
+    "rank": 48,
+    "offences": 327686,
+    "jailed": 2919,
+    "failedBusts": 2152
+  },
+  "1414429": {
+    "rank": 33,
+    "offences": 393060,
+    "jailed": 1277,
+    "failedBusts": 523
+  },
+  "1459358": {
+    "rank": 71,
+    "offences": 297812,
+    "jailed": 850,
+    "failedBusts": 220
+  },
+  "1517799": {
+    "rank": 56,
+    "offences": 312213,
+    "jailed": 1358,
+    "failedBusts": 668
+  },
+  "1554958": {
+    "rank": 42,
+    "offences": 348430,
+    "jailed": 2374,
+    "failedBusts": 1688
+  },
+  "1670630": {
+    "rank": 38,
+    "offences": 369525,
+    "jailed": 1577,
+    "failedBusts": 864
+  },
+  "1690195": {
+    "rank": 62,
+    "offences": 307844,
+    "jailed": 1438,
+    "failedBusts": 752
+  },
+  "1702413": {
+    "rank": 64,
+    "offences": 305839,
+    "jailed": 2239,
+    "failedBusts": 1630
+  },
+  "1703499": {
+    "rank": 44,
+    "offences": 337024,
+    "jailed": 2786,
+    "failedBusts": 723
+  },
+  "1714439": {
+    "rank": 30,
+    "offences": 401730,
+    "jailed": 934,
+    "failedBusts": 659
+  },
+  "1915184": {
+    "rank": 55,
+    "offences": 311774,
+    "jailed": 469,
+    "failedBusts": 99
+  },
+  "2000454": {
+    "rank": 60,
+    "offences": 308096,
+    "jailed": 446,
+    "failedBusts": 242
+  },
+  "2246891": {
+    "rank": 86,
+    "offences": 284043,
+    "jailed": 419,
+    "failedBusts": 70
+  }
+}
