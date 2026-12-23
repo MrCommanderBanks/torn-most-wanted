@@ -193,17 +193,45 @@ export function scorePlayer(base, jail, crimes) {
   };
 }
 
-export function rankPlayers(players, previous = {}) {
+// Arrest (wanted) reward estimate: about 20% of crime profit since the
+// player was last jailed; any jail trip resets it. Profit per crime is
+// hidden, so use a wide $1,500-$12,000 range and label it an estimate.
+// Tracking starts the first day we see a player and resets on a jailed day,
+// so early figures are a floor, not the full bounty.
+export function bountyEstimate(offencesSinceJail) {
+  return {
+    low: Math.round(offencesSinceJail * 1500 * 0.2),
+    high: Math.round(offencesSinceJail * 12000 * 0.2),
+  };
+}
+
+export function rankPlayers(players, previous = {}, today = new Date().toISOString().slice(0, 10)) {
   const sorted = [...players].sort((a, b) =>
     b.crimesWithoutJail - a.crimesWithoutJail || b.offences - a.offences || a.jailed - b.jailed);
   return sorted.map((p, i) => {
     const prev = previous[p.id];
+    const offencesDelta = prev ? p.offences - prev.offences : null;
+    const jailedDelta = prev ? p.jailed - prev.jailed : null;
+    let offencesSinceJail, trackingSince, lastJailedDay;
+    if (jailedDelta > 0) {
+      offencesSinceJail = 0;
+      trackingSince = today;
+      lastJailedDay = today;
+    } else {
+      offencesSinceJail = (prev?.offencesSinceJail ?? 0) + Math.max(0, offencesDelta ?? 0);
+      trackingSince = prev?.trackingSince ?? today;
+      lastJailedDay = prev?.lastJailedDay ?? null;
+    }
     return {
       rank: i + 1,
       ...p,
       rankDelta: prev?.rank ? prev.rank - (i + 1) : null,
-      offencesDelta: prev ? p.offences - prev.offences : null,
-      jailedDelta: prev ? p.jailed - prev.jailed : null,
+      offencesDelta,
+      jailedDelta,
+      offencesSinceJail,
+      trackingSince,
+      lastJailedDay,
+      bounty: bountyEstimate(offencesSinceJail),
     };
   });
 }
@@ -276,6 +304,9 @@ async function main() {
       offences: p.offences,
       jailed: p.jailed,
       failedBusts: p.failedBusts,
+      offencesSinceJail: p.offencesSinceJail,
+      trackingSince: p.trackingSince,
+      lastJailedDay: p.lastJailedDay,
     };
   }
 

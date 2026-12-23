@@ -3,3000 +3,4500 @@
     "rank": null,
     "offences": 226500,
     "jailed": 1045,
-    "failedBusts": 238
+    "failedBusts": 238,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "145": {
     "rank": 1,
     "offences": 1199111,
     "jailed": 861,
-    "failedBusts": 83
+    "failedBusts": 83,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "336": {
     "rank": null,
     "offences": 244578,
     "jailed": 3788,
-    "failedBusts": 2356
+    "failedBusts": 2356,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "776": {
     "rank": 145,
     "offences": 260804,
     "jailed": 1467,
-    "failedBusts": 427
+    "failedBusts": 427,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2757": {
     "rank": null,
     "offences": 236039,
     "jailed": 2380,
-    "failedBusts": 1355
+    "failedBusts": 1355,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "3967": {
     "rank": null,
     "offences": 221353,
     "jailed": 2550,
-    "failedBusts": 854
+    "failedBusts": 854,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "5075": {
     "rank": null,
     "offences": 245061,
     "jailed": 1947,
-    "failedBusts": 853
+    "failedBusts": 853,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "5918": {
     "rank": null,
     "offences": 243607,
     "jailed": 1713,
-    "failedBusts": 883
+    "failedBusts": 883,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "12004": {
     "rank": 31,
     "offences": 399822,
     "jailed": 1771,
-    "failedBusts": 880
+    "failedBusts": 880,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "13096": {
     "rank": null,
     "offences": 226952,
     "jailed": 2687,
-    "failedBusts": 1327
+    "failedBusts": 1327,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "14297": {
     "rank": 140,
     "offences": 262552,
     "jailed": 2739,
-    "failedBusts": 1529
+    "failedBusts": 1529,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "15346": {
     "rank": 46,
     "offences": 328724,
     "jailed": 1480,
-    "failedBusts": 214
+    "failedBusts": 214,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "15699": {
     "rank": 111,
     "offences": 274296,
     "jailed": 5108,
-    "failedBusts": 2579
+    "failedBusts": 2579,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "15902": {
     "rank": 28,
     "offences": 405751,
     "jailed": 1295,
-    "failedBusts": 59
+    "failedBusts": 59,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "20228": {
     "rank": null,
     "offences": 232160,
     "jailed": 2604,
-    "failedBusts": 1327
+    "failedBusts": 1327,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "23278": {
     "rank": null,
     "offences": 229175,
     "jailed": 2851,
-    "failedBusts": 539
+    "failedBusts": 539,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "23315": {
     "rank": null,
     "offences": 241629,
     "jailed": 2850,
-    "failedBusts": 834
+    "failedBusts": 834,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "24377": {
     "rank": 65,
     "offences": 308271,
     "jailed": 4683,
-    "failedBusts": 2766
+    "failedBusts": 2766,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "24557": {
     "rank": null,
     "offences": 231747,
     "jailed": 2961,
-    "failedBusts": 1520
+    "failedBusts": 1520,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "24780": {
     "rank": 179,
     "offences": 254306,
     "jailed": 1663,
-    "failedBusts": 679
+    "failedBusts": 679,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "27581": {
     "rank": 121,
     "offences": 267968,
     "jailed": 2430,
-    "failedBusts": 794
+    "failedBusts": 794,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "28825": {
     "rank": 144,
     "offences": 264119,
     "jailed": 4702,
-    "failedBusts": 3460
+    "failedBusts": 3460,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "30264": {
     "rank": null,
     "offences": 230440,
     "jailed": 2726,
-    "failedBusts": 1163
+    "failedBusts": 1163,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "35198": {
     "rank": 6,
     "offences": 844627,
     "jailed": 14593,
-    "failedBusts": 12664
+    "failedBusts": 12664,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "35262": {
     "rank": 26,
     "offences": 432397,
     "jailed": 797,
-    "failedBusts": 275
+    "failedBusts": 275,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "38747": {
     "rank": 80,
     "offences": 290791,
     "jailed": 2345,
-    "failedBusts": 1172
+    "failedBusts": 1172,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "40876": {
     "rank": 95,
     "offences": 288982,
     "jailed": 9349,
-    "failedBusts": 5982
+    "failedBusts": 5982,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "41035": {
     "rank": null,
     "offences": 228905,
     "jailed": 2417,
-    "failedBusts": 869
+    "failedBusts": 869,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "42179": {
     "rank": 130,
     "offences": 265026,
     "jailed": 2543,
-    "failedBusts": 1085
+    "failedBusts": 1085,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "45367": {
     "rank": null,
     "offences": 240217,
     "jailed": 1750,
-    "failedBusts": 488
+    "failedBusts": 488,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "47186": {
     "rank": 176,
     "offences": 255445,
     "jailed": 2108,
-    "failedBusts": 1039
+    "failedBusts": 1039,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "52055": {
     "rank": null,
     "offences": 220911,
     "jailed": 1203,
-    "failedBusts": 617
+    "failedBusts": 617,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "52905": {
     "rank": 69,
     "offences": 301179,
     "jailed": 2629,
-    "failedBusts": 939
+    "failedBusts": 939,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "55651": {
     "rank": null,
     "offences": 246237,
     "jailed": 3773,
-    "failedBusts": 1434
+    "failedBusts": 1434,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "58802": {
     "rank": null,
     "offences": 233808,
     "jailed": 3864,
-    "failedBusts": 985
+    "failedBusts": 985,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "59922": {
     "rank": null,
     "offences": 233795,
     "jailed": 20133,
-    "failedBusts": 14434
+    "failedBusts": 14434,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "61399": {
     "rank": null,
     "offences": 234227,
     "jailed": 1935,
-    "failedBusts": 622
+    "failedBusts": 622,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "62912": {
     "rank": 194,
     "offences": 250344,
     "jailed": 1083,
-    "failedBusts": 123
+    "failedBusts": 123,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "64263": {
     "rank": null,
     "offences": 243085,
     "jailed": 1176,
-    "failedBusts": 318
+    "failedBusts": 318,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "67340": {
     "rank": 116,
     "offences": 270684,
     "jailed": 3453,
-    "failedBusts": 1252
+    "failedBusts": 1252,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "68232": {
     "rank": 184,
     "offences": 252960,
     "jailed": 1441,
-    "failedBusts": 260
+    "failedBusts": 260,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "69986": {
     "rank": null,
     "offences": 243160,
     "jailed": 1959,
-    "failedBusts": 655
+    "failedBusts": 655,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "70091": {
     "rank": null,
     "offences": 231374,
     "jailed": 8760,
-    "failedBusts": 6945
+    "failedBusts": 6945,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "70553": {
     "rank": 22,
     "offences": 458975,
     "jailed": 1934,
-    "failedBusts": 8
+    "failedBusts": 8,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "70644": {
     "rank": 10,
     "offences": 577147,
     "jailed": 1160,
-    "failedBusts": 139
+    "failedBusts": 139,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "70840": {
     "rank": 63,
     "offences": 305206,
     "jailed": 528,
-    "failedBusts": 61
+    "failedBusts": 61,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "71337": {
     "rank": null,
     "offences": 220309,
     "jailed": 2193,
-    "failedBusts": 497
+    "failedBusts": 497,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "72178": {
     "rank": null,
     "offences": 220624,
     "jailed": 3162,
-    "failedBusts": 1279
+    "failedBusts": 1279,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "72386": {
     "rank": null,
     "offences": 244990,
     "jailed": 1478,
-    "failedBusts": 235
+    "failedBusts": 235,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "74099": {
     "rank": null,
     "offences": 251691,
     "jailed": 5502,
-    "failedBusts": 2683
+    "failedBusts": 2683,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "74296": {
     "rank": 8,
     "offences": 582620,
     "jailed": 1531,
-    "failedBusts": 266
+    "failedBusts": 266,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "74835": {
     "rank": 19,
     "offences": 513344,
     "jailed": 9627,
-    "failedBusts": 7353
+    "failedBusts": 7353,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "75827": {
     "rank": 68,
     "offences": 300478,
     "jailed": 1913,
-    "failedBusts": 473
+    "failedBusts": 473,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "76221": {
     "rank": 9,
     "offences": 582599,
     "jailed": 1881,
-    "failedBusts": 943
+    "failedBusts": 943,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "79649": {
     "rank": null,
     "offences": 222749,
     "jailed": 1272,
-    "failedBusts": 99
+    "failedBusts": 99,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "80648": {
     "rank": null,
     "offences": 221439,
     "jailed": 2641,
-    "failedBusts": 277
+    "failedBusts": 277,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "83210": {
     "rank": null,
     "offences": 247222,
     "jailed": 1763,
-    "failedBusts": 375
+    "failedBusts": 375,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "85088": {
     "rank": 198,
     "offences": 250158,
     "jailed": 1232,
-    "failedBusts": 172
+    "failedBusts": 172,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "89581": {
     "rank": null,
     "offences": 239079,
     "jailed": 7670,
-    "failedBusts": 3388
+    "failedBusts": 3388,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "90431": {
     "rank": null,
     "offences": 218871,
     "jailed": 1863,
-    "failedBusts": 275
+    "failedBusts": 275,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "94977": {
     "rank": null,
     "offences": 249056,
     "jailed": 981,
-    "failedBusts": 59
+    "failedBusts": 59,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "99177": {
     "rank": 72,
     "offences": 301021,
     "jailed": 4370,
-    "failedBusts": 2394
+    "failedBusts": 2394,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "104708": {
     "rank": 79,
     "offences": 291460,
     "jailed": 2660,
-    "failedBusts": 1413
+    "failedBusts": 1413,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "107444": {
     "rank": 106,
     "offences": 276219,
     "jailed": 3377,
-    "failedBusts": 2114
+    "failedBusts": 2114,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "108922": {
     "rank": 27,
     "offences": 423861,
     "jailed": 8956,
-    "failedBusts": 6714
+    "failedBusts": 6714,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "112811": {
     "rank": 17,
     "offences": 507068,
     "jailed": 610,
-    "failedBusts": 33
+    "failedBusts": 33,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "114496": {
     "rank": 23,
     "offences": 454221,
     "jailed": 420,
-    "failedBusts": 5
+    "failedBusts": 5,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "116028": {
     "rank": 167,
     "offences": 256929,
     "jailed": 2412,
-    "failedBusts": 1150
+    "failedBusts": 1150,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "117259": {
     "rank": 82,
     "offences": 291223,
     "jailed": 3953,
-    "failedBusts": 2354
+    "failedBusts": 2354,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "117976": {
     "rank": null,
     "offences": 229839,
     "jailed": 4652,
-    "failedBusts": 3483
+    "failedBusts": 3483,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "118943": {
     "rank": 163,
     "offences": 257882,
     "jailed": 2946,
-    "failedBusts": 1126
+    "failedBusts": 1126,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "122870": {
     "rank": 120,
     "offences": 269695,
     "jailed": 3980,
-    "failedBusts": 1776
+    "failedBusts": 1776,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "123265": {
     "rank": null,
     "offences": 232788,
     "jailed": 895,
-    "failedBusts": 129
+    "failedBusts": 129,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "129990": {
     "rank": 148,
     "offences": 260210,
     "jailed": 1604,
-    "failedBusts": 580
+    "failedBusts": 580,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "130919": {
     "rank": 126,
     "offences": 265082,
     "jailed": 1827,
-    "failedBusts": 507
+    "failedBusts": 507,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "131289": {
     "rank": 150,
     "offences": 261834,
     "jailed": 3939,
-    "failedBusts": 1772
+    "failedBusts": 1772,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "132684": {
     "rank": null,
     "offences": 234322,
     "jailed": 8286,
-    "failedBusts": 3353
+    "failedBusts": 3353,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "133881": {
     "rank": 12,
     "offences": 569806,
     "jailed": 3361,
-    "failedBusts": 969
+    "failedBusts": 969,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "138737": {
     "rank": null,
     "offences": 244826,
     "jailed": 3975,
-    "failedBusts": 2448
+    "failedBusts": 2448,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "143613": {
     "rank": null,
     "offences": 240806,
     "jailed": 509,
-    "failedBusts": 16
+    "failedBusts": 16,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "146014": {
     "rank": null,
     "offences": 233663,
     "jailed": 3622,
-    "failedBusts": 1603
+    "failedBusts": 1603,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "146763": {
     "rank": null,
     "offences": 237846,
     "jailed": 3836,
-    "failedBusts": 1243
+    "failedBusts": 1243,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "152511": {
     "rank": null,
     "offences": 223883,
     "jailed": 1233,
-    "failedBusts": 284
+    "failedBusts": 284,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "154044": {
     "rank": 105,
     "offences": 273964,
     "jailed": 1046,
-    "failedBusts": 191
+    "failedBusts": 191,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "155541": {
     "rank": null,
     "offences": 223567,
     "jailed": 1763,
-    "failedBusts": 716
+    "failedBusts": 716,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "156824": {
     "rank": 20,
     "offences": 462961,
     "jailed": 345,
-    "failedBusts": 22
+    "failedBusts": 22,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "163466": {
     "rank": null,
     "offences": 219190,
     "jailed": 791,
-    "failedBusts": 107
+    "failedBusts": 107,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "163596": {
     "rank": null,
     "offences": 222662,
     "jailed": 1957,
-    "failedBusts": 1132
+    "failedBusts": 1132,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "169777": {
     "rank": 143,
     "offences": 263728,
     "jailed": 4240,
-    "failedBusts": 843
+    "failedBusts": 843,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "172806": {
     "rank": 158,
     "offences": 266048,
     "jailed": 9747,
-    "failedBusts": 7221
+    "failedBusts": 7221,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "174020": {
     "rank": null,
     "offences": 226305,
     "jailed": 2364,
-    "failedBusts": 1178
+    "failedBusts": 1178,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "174660": {
     "rank": 110,
     "offences": 271769,
     "jailed": 1911,
-    "failedBusts": 753
+    "failedBusts": 753,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "176739": {
     "rank": null,
     "offences": 246429,
     "jailed": 1187,
-    "failedBusts": 279
+    "failedBusts": 279,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "177889": {
     "rank": 61,
     "offences": 308223,
     "jailed": 1071,
-    "failedBusts": 129
+    "failedBusts": 129,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "177901": {
     "rank": null,
     "offences": 234413,
     "jailed": 2955,
-    "failedBusts": 877
+    "failedBusts": 877,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "178736": {
     "rank": null,
     "offences": 226814,
     "jailed": 1103,
-    "failedBusts": 577
+    "failedBusts": 577,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "180173": {
     "rank": null,
     "offences": 242007,
     "jailed": 2339,
-    "failedBusts": 583
+    "failedBusts": 583,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "185567": {
     "rank": null,
     "offences": 223187,
     "jailed": 1858,
-    "failedBusts": 523
+    "failedBusts": 523,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "187329": {
     "rank": null,
     "offences": 237635,
     "jailed": 514,
-    "failedBusts": 120
+    "failedBusts": 120,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "188031": {
     "rank": 96,
     "offences": 281527,
     "jailed": 2829,
-    "failedBusts": 720
+    "failedBusts": 720,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "194992": {
     "rank": 77,
     "offences": 293589,
     "jailed": 2371,
-    "failedBusts": 590
+    "failedBusts": 590,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "195437": {
     "rank": null,
     "offences": 225985,
     "jailed": 4429,
-    "failedBusts": 1967
+    "failedBusts": 1967,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "196532": {
     "rank": null,
     "offences": 222567,
     "jailed": 3077,
-    "failedBusts": 1748
+    "failedBusts": 1748,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "202258": {
     "rank": null,
     "offences": 220291,
     "jailed": 2748,
-    "failedBusts": 1321
+    "failedBusts": 1321,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "202551": {
     "rank": null,
     "offences": 220608,
     "jailed": 1183,
-    "failedBusts": 273
+    "failedBusts": 273,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "204836": {
     "rank": 185,
     "offences": 254072,
     "jailed": 2568,
-    "failedBusts": 1874
+    "failedBusts": 1874,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "206537": {
     "rank": null,
     "offences": 219740,
     "jailed": 5382,
-    "failedBusts": 714
+    "failedBusts": 714,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "209070": {
     "rank": null,
     "offences": 225674,
     "jailed": 5499,
-    "failedBusts": 3789
+    "failedBusts": 3789,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "210720": {
     "rank": 139,
     "offences": 261732,
     "jailed": 1714,
-    "failedBusts": 676
+    "failedBusts": 676,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "212064": {
     "rank": 66,
     "offences": 303613,
     "jailed": 1501,
-    "failedBusts": 739
+    "failedBusts": 739,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "213538": {
     "rank": null,
     "offences": 252322,
     "jailed": 4581,
-    "failedBusts": 30
+    "failedBusts": 30,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "216599": {
     "rank": 132,
     "offences": 262864,
     "jailed": 863,
-    "failedBusts": 316
+    "failedBusts": 316,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "220855": {
     "rank": 151,
     "offences": 258274,
     "jailed": 928,
-    "failedBusts": 247
+    "failedBusts": 247,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "222525": {
     "rank": 85,
     "offences": 289761,
     "jailed": 4548,
-    "failedBusts": 2126
+    "failedBusts": 2126,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "227224": {
     "rank": 160,
     "offences": 260545,
     "jailed": 4611,
-    "failedBusts": 2470
+    "failedBusts": 2470,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "227744": {
     "rank": null,
     "offences": 226872,
     "jailed": 2513,
-    "failedBusts": 1452
+    "failedBusts": 1452,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "228043": {
     "rank": 25,
     "offences": 437443,
     "jailed": 2601,
-    "failedBusts": 190
+    "failedBusts": 190,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "236947": {
     "rank": 118,
     "offences": 268994,
     "jailed": 2105,
-    "failedBusts": 810
+    "failedBusts": 810,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "238477": {
     "rank": null,
     "offences": 253063,
     "jailed": 4415,
-    "failedBusts": 1073
+    "failedBusts": 1073,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "239119": {
     "rank": 89,
     "offences": 284825,
     "jailed": 2509,
-    "failedBusts": 1644
+    "failedBusts": 1644,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "242574": {
     "rank": 76,
     "offences": 292796,
     "jailed": 1577,
-    "failedBusts": 308
+    "failedBusts": 308,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "247024": {
     "rank": null,
     "offences": 240582,
     "jailed": 3740,
-    "failedBusts": 546
+    "failedBusts": 546,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "247048": {
     "rank": 183,
     "offences": 252823,
     "jailed": 1020,
-    "failedBusts": 375
+    "failedBusts": 375,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "247674": {
     "rank": null,
     "offences": 222909,
     "jailed": 11123,
-    "failedBusts": 7005
+    "failedBusts": 7005,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "248901": {
     "rank": 51,
     "offences": 320850,
     "jailed": 2775,
-    "failedBusts": 990
+    "failedBusts": 990,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "250508": {
     "rank": null,
     "offences": 226595,
     "jailed": 1628,
-    "failedBusts": 1056
+    "failedBusts": 1056,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "253773": {
     "rank": null,
     "offences": 238076,
     "jailed": 4732,
-    "failedBusts": 2949
+    "failedBusts": 2949,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "253934": {
     "rank": 164,
     "offences": 257221,
     "jailed": 2307,
-    "failedBusts": 436
+    "failedBusts": 436,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "255858": {
     "rank": 162,
     "offences": 256744,
     "jailed": 1013,
-    "failedBusts": 303
+    "failedBusts": 303,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "257596": {
     "rank": 32,
     "offences": 396745,
     "jailed": 2943,
-    "failedBusts": 1184
+    "failedBusts": 1184,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "259767": {
     "rank": 59,
     "offences": 312498,
     "jailed": 4632,
-    "failedBusts": 2851
+    "failedBusts": 2851,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "260199": {
     "rank": null,
     "offences": 227941,
     "jailed": 445,
-    "failedBusts": 155
+    "failedBusts": 155,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "262223": {
     "rank": null,
     "offences": 235204,
     "jailed": 22454,
-    "failedBusts": 18515
+    "failedBusts": 18515,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "262593": {
     "rank": 39,
     "offences": 357023,
     "jailed": 1669,
-    "failedBusts": 365
+    "failedBusts": 365,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "262602": {
     "rank": 35,
     "offences": 386955,
     "jailed": 2820,
-    "failedBusts": 408
+    "failedBusts": 408,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "267061": {
     "rank": null,
     "offences": 224316,
     "jailed": 2659,
-    "failedBusts": 1123
+    "failedBusts": 1123,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "270923": {
     "rank": null,
     "offences": 239937,
     "jailed": 933,
-    "failedBusts": 88
+    "failedBusts": 88,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "275731": {
     "rank": 52,
     "offences": 315989,
     "jailed": 1868,
-    "failedBusts": 865
+    "failedBusts": 865,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "277473": {
     "rank": null,
     "offences": 242010,
     "jailed": 1555,
-    "failedBusts": 617
+    "failedBusts": 617,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "279552": {
     "rank": 91,
     "offences": 285638,
     "jailed": 4066,
-    "failedBusts": 2625
+    "failedBusts": 2625,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "279616": {
     "rank": 155,
     "offences": 258753,
     "jailed": 1813,
-    "failedBusts": 913
+    "failedBusts": 913,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "282052": {
     "rank": 87,
     "offences": 287319,
     "jailed": 3954,
-    "failedBusts": 1607
+    "failedBusts": 1607,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "291862": {
     "rank": null,
     "offences": 244599,
     "jailed": 12870,
-    "failedBusts": 11037
+    "failedBusts": 11037,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "292171": {
     "rank": 165,
     "offences": 257205,
     "jailed": 2341,
-    "failedBusts": 590
+    "failedBusts": 590,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "296535": {
     "rank": 47,
     "offences": 325903,
     "jailed": 633,
-    "failedBusts": 297
+    "failedBusts": 297,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "304168": {
     "rank": null,
     "offences": 222447,
     "jailed": 5704,
-    "failedBusts": 3497
+    "failedBusts": 3497,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "304285": {
     "rank": 129,
     "offences": 266523,
     "jailed": 3666,
-    "failedBusts": 852
+    "failedBusts": 852,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "307651": {
     "rank": 43,
     "offences": 341332,
     "jailed": 3548,
-    "failedBusts": 1380
+    "failedBusts": 1380,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "314567": {
     "rank": null,
     "offences": 235299,
     "jailed": 1385,
-    "failedBusts": 312
+    "failedBusts": 312,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "315134": {
     "rank": null,
     "offences": 224284,
     "jailed": 2294,
-    "failedBusts": 843
+    "failedBusts": 843,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "318855": {
     "rank": null,
     "offences": 247103,
     "jailed": 2927,
-    "failedBusts": 1540
+    "failedBusts": 1540,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "327135": {
     "rank": null,
     "offences": 223197,
     "jailed": 1630,
-    "failedBusts": 675
+    "failedBusts": 675,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "330973": {
     "rank": 169,
     "offences": 256621,
     "jailed": 2391,
-    "failedBusts": 681
+    "failedBusts": 681,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "333493": {
     "rank": 34,
     "offences": 386786,
     "jailed": 1196,
-    "failedBusts": 474
+    "failedBusts": 474,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "340031": {
     "rank": 21,
     "offences": 460837,
     "jailed": 2239,
-    "failedBusts": 903
+    "failedBusts": 903,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "340191": {
     "rank": null,
     "offences": 229023,
     "jailed": 3623,
-    "failedBusts": 1051
+    "failedBusts": 1051,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "342504": {
     "rank": 3,
     "offences": 1036577,
     "jailed": 1324,
-    "failedBusts": 287
+    "failedBusts": 287,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "343124": {
     "rank": null,
     "offences": 250743,
     "jailed": 3635,
-    "failedBusts": 2683
+    "failedBusts": 2683,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "344411": {
     "rank": null,
     "offences": 236643,
     "jailed": 3413,
-    "failedBusts": 1815
+    "failedBusts": 1815,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "350071": {
     "rank": null,
     "offences": 234287,
     "jailed": 4422,
-    "failedBusts": 878
+    "failedBusts": 878,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "351290": {
     "rank": 67,
     "offences": 303388,
     "jailed": 2642,
-    "failedBusts": 1422
+    "failedBusts": 1422,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "351634": {
     "rank": 178,
     "offences": 254056,
     "jailed": 1255,
-    "failedBusts": 429
+    "failedBusts": 429,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "352574": {
     "rank": null,
     "offences": 226469,
     "jailed": 2518,
-    "failedBusts": 660
+    "failedBusts": 660,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "358730": {
     "rank": null,
     "offences": 223385,
     "jailed": 1535,
-    "failedBusts": 521
+    "failedBusts": 521,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "363281": {
     "rank": 147,
     "offences": 261970,
     "jailed": 3351,
-    "failedBusts": 1772
+    "failedBusts": 1772,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "363768": {
     "rank": null,
     "offences": 237294,
     "jailed": 3817,
-    "failedBusts": 2097
+    "failedBusts": 2097,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "366744": {
     "rank": null,
     "offences": 243797,
     "jailed": 451,
-    "failedBusts": 60
+    "failedBusts": 60,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "367543": {
     "rank": null,
     "offences": 232826,
     "jailed": 1072,
-    "failedBusts": 173
+    "failedBusts": 173,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "369677": {
     "rank": 181,
     "offences": 253728,
     "jailed": 1768,
-    "failedBusts": 509
+    "failedBusts": 509,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "375606": {
     "rank": 98,
     "offences": 280949,
     "jailed": 2860,
-    "failedBusts": 707
+    "failedBusts": 707,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "376991": {
     "rank": 81,
     "offences": 293348,
     "jailed": 5011,
-    "failedBusts": 2171
+    "failedBusts": 2171,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "379891": {
     "rank": 157,
     "offences": 258181,
     "jailed": 1587,
-    "failedBusts": 556
+    "failedBusts": 556,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "381044": {
     "rank": 200,
     "offences": 250808,
     "jailed": 1960,
-    "failedBusts": 543
+    "failedBusts": 543,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "381758": {
     "rank": null,
     "offences": 233697,
     "jailed": 1064,
-    "failedBusts": 519
+    "failedBusts": 519,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "383385": {
     "rank": 104,
     "offences": 274215,
     "jailed": 1214,
-    "failedBusts": 249
+    "failedBusts": 249,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "387282": {
     "rank": null,
     "offences": 241267,
     "jailed": 718,
-    "failedBusts": 140
+    "failedBusts": 140,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "390615": {
     "rank": null,
     "offences": 230034,
     "jailed": 5096,
-    "failedBusts": 2987
+    "failedBusts": 2987,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "420210": {
     "rank": null,
     "offences": 242020,
     "jailed": 1103,
-    "failedBusts": 217
+    "failedBusts": 217,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "420862": {
     "rank": null,
     "offences": 230181,
     "jailed": 629,
-    "failedBusts": 4
+    "failedBusts": 4,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "420965": {
     "rank": null,
     "offences": 218580,
     "jailed": 4664,
-    "failedBusts": 3293
+    "failedBusts": 3293,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "422033": {
     "rank": 94,
     "offences": 282094,
     "jailed": 2347,
-    "failedBusts": 1295
+    "failedBusts": 1295,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "422375": {
     "rank": 70,
     "offences": 300496,
     "jailed": 1948,
-    "failedBusts": 515
+    "failedBusts": 515,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "423015": {
     "rank": null,
     "offences": 244915,
     "jailed": 3674,
-    "failedBusts": 2586
+    "failedBusts": 2586,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "424017": {
     "rank": 103,
     "offences": 276289,
     "jailed": 1593,
-    "failedBusts": 445
+    "failedBusts": 445,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "424265": {
     "rank": 15,
     "offences": 539850,
     "jailed": 2954,
-    "failedBusts": 1351
+    "failedBusts": 1351,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "424998": {
     "rank": 108,
     "offences": 279897,
     "jailed": 8910,
-    "failedBusts": 6250
+    "failedBusts": 6250,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "426126": {
     "rank": null,
     "offences": 225390,
     "jailed": 1191,
-    "failedBusts": 159
+    "failedBusts": 159,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "427189": {
     "rank": null,
     "offences": 225711,
     "jailed": 2532,
-    "failedBusts": 861
+    "failedBusts": 861,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "433474": {
     "rank": 83,
     "offences": 292600,
     "jailed": 5410,
-    "failedBusts": 4705
+    "failedBusts": 4705,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "434912": {
     "rank": null,
     "offences": 221840,
     "jailed": 3069,
-    "failedBusts": 1470
+    "failedBusts": 1470,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "437431": {
     "rank": null,
     "offences": 225296,
     "jailed": 1484,
-    "failedBusts": 637
+    "failedBusts": 637,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "448041": {
     "rank": null,
     "offences": 229482,
     "jailed": 1414,
-    "failedBusts": 682
+    "failedBusts": 682,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "448376": {
     "rank": null,
     "offences": 228138,
     "jailed": 1760,
-    "failedBusts": 530
+    "failedBusts": 530,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "456010": {
     "rank": 2,
     "offences": 1139640,
     "jailed": 2194,
-    "failedBusts": 823
+    "failedBusts": 823,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "459981": {
     "rank": 128,
     "offences": 265495,
     "jailed": 2429,
-    "failedBusts": 1375
+    "failedBusts": 1375,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "463722": {
     "rank": 154,
     "offences": 260392,
     "jailed": 3450,
-    "failedBusts": 1686
+    "failedBusts": 1686,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "465462": {
     "rank": null,
     "offences": 227616,
     "jailed": 2386,
-    "failedBusts": 1377
+    "failedBusts": 1377,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "471188": {
     "rank": null,
     "offences": 243457,
     "jailed": 3065,
-    "failedBusts": 1778
+    "failedBusts": 1778,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "471591": {
     "rank": 102,
     "offences": 279902,
     "jailed": 4703,
-    "failedBusts": 2271
+    "failedBusts": 2271,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "479620": {
     "rank": null,
     "offences": 239362,
     "jailed": 1521,
-    "failedBusts": 611
+    "failedBusts": 611,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "488099": {
     "rank": null,
     "offences": 242575,
     "jailed": 3236,
-    "failedBusts": 1109
+    "failedBusts": 1109,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "496062": {
     "rank": 122,
     "offences": 269586,
     "jailed": 4400,
-    "failedBusts": 3110
+    "failedBusts": 3110,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "502036": {
     "rank": null,
     "offences": 245281,
     "jailed": 1267,
-    "failedBusts": 483
+    "failedBusts": 483,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "502377": {
     "rank": null,
     "offences": 249413,
     "jailed": 792,
-    "failedBusts": 310
+    "failedBusts": 310,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "507888": {
     "rank": null,
     "offences": 250645,
     "jailed": 2736,
-    "failedBusts": 1179
+    "failedBusts": 1179,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "509465": {
     "rank": null,
     "offences": 225115,
     "jailed": 4887,
-    "failedBusts": 3160
+    "failedBusts": 3160,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "511272": {
     "rank": 88,
     "offences": 285303,
     "jailed": 2753,
-    "failedBusts": 1955
+    "failedBusts": 1955,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "512706": {
     "rank": 166,
     "offences": 256387,
     "jailed": 1760,
-    "failedBusts": 345
+    "failedBusts": 345,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "512975": {
     "rank": null,
     "offences": 226167,
     "jailed": 2182,
-    "failedBusts": 1352
+    "failedBusts": 1352,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "513794": {
     "rank": null,
     "offences": 239725,
     "jailed": 1068,
-    "failedBusts": 491
+    "failedBusts": 491,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "518314": {
     "rank": 191,
     "offences": 252505,
     "jailed": 2221,
-    "failedBusts": 1373
+    "failedBusts": 1373,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "519115": {
     "rank": null,
     "offences": 232932,
     "jailed": 2708,
-    "failedBusts": 1963
+    "failedBusts": 1963,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "525932": {
     "rank": null,
     "offences": 241902,
     "jailed": 583,
-    "failedBusts": 165
+    "failedBusts": 165,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "528781": {
     "rank": null,
     "offences": 251577,
     "jailed": 2772,
-    "failedBusts": 2078
+    "failedBusts": 2078,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "537506": {
     "rank": null,
     "offences": 247393,
     "jailed": 2059,
-    "failedBusts": 529
+    "failedBusts": 529,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "538353": {
     "rank": 16,
     "offences": 520454,
     "jailed": 3972,
-    "failedBusts": 2196
+    "failedBusts": 2196,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "541636": {
     "rank": null,
     "offences": 252079,
     "jailed": 4969,
-    "failedBusts": 2945
+    "failedBusts": 2945,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "546989": {
     "rank": null,
     "offences": 245614,
     "jailed": 4873,
-    "failedBusts": 3426
+    "failedBusts": 3426,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "557912": {
     "rank": null,
     "offences": 233845,
     "jailed": 1768,
-    "failedBusts": 454
+    "failedBusts": 454,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "561067": {
     "rank": 75,
     "offences": 293731,
     "jailed": 768,
-    "failedBusts": 95
+    "failedBusts": 95,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "573747": {
     "rank": null,
     "offences": 220791,
     "jailed": 2993,
-    "failedBusts": 1532
+    "failedBusts": 1532,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "577807": {
     "rank": null,
     "offences": 221225,
     "jailed": 2223,
-    "failedBusts": 964
+    "failedBusts": 964,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "579725": {
     "rank": null,
     "offences": 246934,
     "jailed": 1398,
-    "failedBusts": 338
+    "failedBusts": 338,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "581915": {
     "rank": 5,
     "offences": 882222,
     "jailed": 876,
-    "failedBusts": 450
+    "failedBusts": 450,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "583088": {
     "rank": null,
     "offences": 232138,
     "jailed": 1688,
-    "failedBusts": 1003
+    "failedBusts": 1003,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "583823": {
     "rank": 84,
     "offences": 287216,
     "jailed": 1964,
-    "failedBusts": 1167
+    "failedBusts": 1167,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "584612": {
     "rank": 7,
     "offences": 821187,
     "jailed": 540,
-    "failedBusts": 292
+    "failedBusts": 292,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "585087": {
     "rank": null,
     "offences": 227516,
     "jailed": 2408,
-    "failedBusts": 563
+    "failedBusts": 563,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "585277": {
     "rank": null,
     "offences": 229031,
     "jailed": 1588,
-    "failedBusts": 781
+    "failedBusts": 781,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "594063": {
     "rank": null,
     "offences": 250230,
     "jailed": 1607,
-    "failedBusts": 301
+    "failedBusts": 301,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "616505": {
     "rank": null,
     "offences": 250700,
     "jailed": 5336,
-    "failedBusts": 3807
+    "failedBusts": 3807,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "627688": {
     "rank": null,
     "offences": 246906,
     "jailed": 8541,
-    "failedBusts": 5959
+    "failedBusts": 5959,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "634985": {
     "rank": null,
     "offences": 228968,
     "jailed": 1750,
-    "failedBusts": 3
+    "failedBusts": 3,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "651055": {
     "rank": 131,
     "offences": 264044,
     "jailed": 1726,
-    "failedBusts": 168
+    "failedBusts": 168,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "652644": {
     "rank": null,
     "offences": 237293,
     "jailed": 1245,
-    "failedBusts": 432
+    "failedBusts": 432,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "654408": {
     "rank": null,
     "offences": 248295,
     "jailed": 1402,
-    "failedBusts": 101
+    "failedBusts": 101,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "657565": {
     "rank": 196,
     "offences": 250020,
     "jailed": 918,
-    "failedBusts": 377
+    "failedBusts": 377,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "660397": {
     "rank": 57,
     "offences": 309791,
     "jailed": 1186,
-    "failedBusts": 235
+    "failedBusts": 235,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "662077": {
     "rank": null,
     "offences": 233354,
     "jailed": 2028,
-    "failedBusts": 766
+    "failedBusts": 766,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "663075": {
     "rank": 133,
     "offences": 265430,
     "jailed": 3444,
-    "failedBusts": 1836
+    "failedBusts": 1836,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "667086": {
     "rank": null,
     "offences": 237017,
     "jailed": 1938,
-    "failedBusts": 1050
+    "failedBusts": 1050,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "671797": {
     "rank": 41,
     "offences": 350655,
     "jailed": 1302,
-    "failedBusts": 776
+    "failedBusts": 776,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "675785": {
     "rank": null,
     "offences": 220247,
     "jailed": 1434,
-    "failedBusts": 274
+    "failedBusts": 274,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "677066": {
     "rank": 4,
     "offences": 915497,
     "jailed": 594,
-    "failedBusts": 132
+    "failedBusts": 132,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "684633": {
     "rank": 24,
     "offences": 437381,
     "jailed": 2412,
-    "failedBusts": 1410
+    "failedBusts": 1410,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "687643": {
     "rank": 93,
     "offences": 282700,
     "jailed": 1588,
-    "failedBusts": 854
+    "failedBusts": 854,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "712861": {
     "rank": null,
     "offences": 224373,
     "jailed": 2465,
-    "failedBusts": 1227
+    "failedBusts": 1227,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "725768": {
     "rank": 78,
     "offences": 292052,
     "jailed": 2225,
-    "failedBusts": 1346
+    "failedBusts": 1346,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "730674": {
     "rank": null,
     "offences": 235456,
     "jailed": 3022,
-    "failedBusts": 1603
+    "failedBusts": 1603,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "734331": {
     "rank": 175,
     "offences": 254943,
     "jailed": 1526,
-    "failedBusts": 291
+    "failedBusts": 291,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "748022": {
     "rank": null,
     "offences": 227597,
     "jailed": 2467,
-    "failedBusts": 875
+    "failedBusts": 875,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "759427": {
     "rank": null,
     "offences": 233931,
     "jailed": 2230,
-    "failedBusts": 1011
+    "failedBusts": 1011,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "760224": {
     "rank": null,
     "offences": 248237,
     "jailed": 1936,
-    "failedBusts": 838
+    "failedBusts": 838,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "761145": {
     "rank": 199,
     "offences": 251491,
     "jailed": 2592,
-    "failedBusts": 1284
+    "failedBusts": 1284,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "770641": {
     "rank": null,
     "offences": 247695,
     "jailed": 1298,
-    "failedBusts": 448
+    "failedBusts": 448,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "779368": {
     "rank": 113,
     "offences": 271056,
     "jailed": 2153,
-    "failedBusts": 843
+    "failedBusts": 843,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "784338": {
     "rank": 134,
     "offences": 264764,
     "jailed": 2956,
-    "failedBusts": 1790
+    "failedBusts": 1790,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "786585": {
     "rank": 36,
     "offences": 377645,
     "jailed": 1620,
-    "failedBusts": 153
+    "failedBusts": 153,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "794548": {
     "rank": 127,
     "offences": 266394,
     "jailed": 3318,
-    "failedBusts": 1966
+    "failedBusts": 1966,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "795412": {
     "rank": 50,
     "offences": 321283,
     "jailed": 1780,
-    "failedBusts": 895
+    "failedBusts": 895,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "796552": {
     "rank": 193,
     "offences": 250547,
     "jailed": 490,
-    "failedBusts": 15
+    "failedBusts": 15,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "796969": {
     "rank": null,
     "offences": 248470,
     "jailed": 1520,
-    "failedBusts": 704
+    "failedBusts": 704,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "812478": {
     "rank": 53,
     "offences": 314316,
     "jailed": 1082,
-    "failedBusts": 319
+    "failedBusts": 319,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "852964": {
     "rank": null,
     "offences": 235828,
     "jailed": 2239,
-    "failedBusts": 1365
+    "failedBusts": 1365,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "860829": {
     "rank": null,
     "offences": 231249,
     "jailed": 1532,
-    "failedBusts": 418
+    "failedBusts": 418,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "864830": {
     "rank": 14,
     "offences": 548365,
     "jailed": 1126,
-    "failedBusts": 515
+    "failedBusts": 515,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "865186": {
     "rank": null,
     "offences": 224794,
     "jailed": 13851,
-    "failedBusts": 12141
+    "failedBusts": 12141,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "865555": {
     "rank": 174,
     "offences": 258653,
     "jailed": 5102,
-    "failedBusts": 3731
+    "failedBusts": 3731,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "868095": {
     "rank": 74,
     "offences": 295695,
     "jailed": 1159,
-    "failedBusts": 218
+    "failedBusts": 218,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "871983": {
     "rank": null,
     "offences": 239601,
     "jailed": 5098,
-    "failedBusts": 3825
+    "failedBusts": 3825,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "872103": {
     "rank": 13,
     "offences": 554936,
     "jailed": 1248,
-    "failedBusts": 781
+    "failedBusts": 781,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "873083": {
     "rank": 11,
     "offences": 574442,
     "jailed": 832,
-    "failedBusts": 57
+    "failedBusts": 57,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "878252": {
     "rank": 18,
     "offences": 507007,
     "jailed": 2685,
-    "failedBusts": 2142
+    "failedBusts": 2142,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "878377": {
     "rank": 90,
     "offences": 283281,
     "jailed": 1289,
-    "failedBusts": 530
+    "failedBusts": 530,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "887003": {
     "rank": null,
     "offences": 219401,
     "jailed": 1160,
-    "failedBusts": 171
+    "failedBusts": 171,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "902946": {
     "rank": 99,
     "offences": 277775,
     "jailed": 596,
-    "failedBusts": 140
+    "failedBusts": 140,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "904573": {
     "rank": 117,
     "offences": 269000,
     "jailed": 1910,
-    "failedBusts": 1138
+    "failedBusts": 1138,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "906148": {
     "rank": 137,
     "offences": 263603,
     "jailed": 2982,
-    "failedBusts": 1604
+    "failedBusts": 1604,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "912780": {
     "rank": null,
     "offences": 231696,
     "jailed": 7912,
-    "failedBusts": 6970
+    "failedBusts": 6970,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "921233": {
     "rank": null,
     "offences": 229060,
     "jailed": 832,
-    "failedBusts": 2
+    "failedBusts": 2,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "922212": {
     "rank": null,
     "offences": 235146,
     "jailed": 2808,
-    "failedBusts": 1553
+    "failedBusts": 1553,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "923382": {
     "rank": 138,
     "offences": 263029,
     "jailed": 2753,
-    "failedBusts": 1808
+    "failedBusts": 1808,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "924581": {
     "rank": null,
     "offences": 225188,
     "jailed": 1179,
-    "failedBusts": 521
+    "failedBusts": 521,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "927477": {
     "rank": null,
     "offences": 240380,
     "jailed": 2129,
-    "failedBusts": 1145
+    "failedBusts": 1145,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "933052": {
     "rank": null,
     "offences": 223225,
     "jailed": 675,
-    "failedBusts": 0
+    "failedBusts": 0,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "941179": {
     "rank": 92,
     "offences": 282440,
     "jailed": 1121,
-    "failedBusts": 176
+    "failedBusts": 176,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "944515": {
     "rank": 123,
     "offences": 265703,
     "jailed": 1259,
-    "failedBusts": 453
+    "failedBusts": 453,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "965235": {
     "rank": null,
     "offences": 227952,
     "jailed": 2620,
-    "failedBusts": 1917
+    "failedBusts": 1917,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "968180": {
     "rank": null,
     "offences": 231772,
     "jailed": 2469,
-    "failedBusts": 982
+    "failedBusts": 982,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "972654": {
     "rank": null,
     "offences": 248049,
     "jailed": 2448,
-    "failedBusts": 1437
+    "failedBusts": 1437,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "974502": {
     "rank": null,
     "offences": 237801,
     "jailed": 1376,
-    "failedBusts": 623
+    "failedBusts": 623,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "983221": {
     "rank": 172,
     "offences": 260708,
     "jailed": 6907,
-    "failedBusts": 6042
+    "failedBusts": 6042,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "984522": {
     "rank": null,
     "offences": 227926,
     "jailed": 933,
-    "failedBusts": 468
+    "failedBusts": 468,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "992219": {
     "rank": null,
     "offences": 228332,
     "jailed": 1798,
-    "failedBusts": 943
+    "failedBusts": 943,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "997655": {
     "rank": 37,
     "offences": 378657,
     "jailed": 3003,
-    "failedBusts": 1595
+    "failedBusts": 1595,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "999086": {
     "rank": null,
     "offences": 233522,
     "jailed": 1072,
-    "failedBusts": 296
+    "failedBusts": 296,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1009539": {
     "rank": null,
     "offences": 226922,
     "jailed": 1192,
-    "failedBusts": 492
+    "failedBusts": 492,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1014257": {
     "rank": null,
     "offences": 254521,
     "jailed": 6125,
-    "failedBusts": 4432
+    "failedBusts": 4432,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1015037": {
     "rank": 73,
     "offences": 297844,
     "jailed": 2875,
-    "failedBusts": 2219
+    "failedBusts": 2219,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1015147": {
     "rank": null,
     "offences": 218789,
     "jailed": 1494,
-    "failedBusts": 854
+    "failedBusts": 854,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1019019": {
     "rank": null,
     "offences": 219748,
     "jailed": 1285,
-    "failedBusts": 267
+    "failedBusts": 267,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1019193": {
     "rank": null,
     "offences": 240474,
     "jailed": 2090,
-    "failedBusts": 401
+    "failedBusts": 401,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1021276": {
     "rank": 190,
     "offences": 253989,
     "jailed": 3346,
-    "failedBusts": 2197
+    "failedBusts": 2197,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1022655": {
     "rank": null,
     "offences": 232943,
     "jailed": 1041,
-    "failedBusts": 367
+    "failedBusts": 367,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1026424": {
     "rank": null,
     "offences": 239966,
     "jailed": 807,
-    "failedBusts": 162
+    "failedBusts": 162,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1030698": {
     "rank": 188,
     "offences": 254410,
     "jailed": 3427,
-    "failedBusts": 2500
+    "failedBusts": 2500,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1030826": {
     "rank": null,
     "offences": 248765,
     "jailed": 1421,
-    "failedBusts": 637
+    "failedBusts": 637,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1036235": {
     "rank": null,
     "offences": 243291,
     "jailed": 2441,
-    "failedBusts": 1472
+    "failedBusts": 1472,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1064389": {
     "rank": null,
     "offences": 249507,
     "jailed": 2924,
-    "failedBusts": 2094
+    "failedBusts": 2094,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1075643": {
     "rank": 54,
     "offences": 314063,
     "jailed": 1327,
-    "failedBusts": 615
+    "failedBusts": 615,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1088323": {
     "rank": 177,
     "offences": 255191,
     "jailed": 2292,
-    "failedBusts": 542
+    "failedBusts": 542,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1097863": {
     "rank": 119,
     "offences": 271090,
     "jailed": 4699,
-    "failedBusts": 2078
+    "failedBusts": 2078,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1103695": {
     "rank": 197,
     "offences": 250074,
     "jailed": 1029,
-    "failedBusts": 230
+    "failedBusts": 230,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1130241": {
     "rank": null,
     "offences": 241033,
     "jailed": 1984,
-    "failedBusts": 611
+    "failedBusts": 611,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1132337": {
     "rank": null,
     "offences": 227147,
     "jailed": 1275,
-    "failedBusts": 618
+    "failedBusts": 618,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1145056": {
     "rank": null,
     "offences": 229807,
     "jailed": 2792,
-    "failedBusts": 1498
+    "failedBusts": 1498,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1147611": {
     "rank": 136,
     "offences": 263513,
     "jailed": 1930,
-    "failedBusts": 861
+    "failedBusts": 861,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1148150": {
     "rank": null,
     "offences": 219028,
     "jailed": 1270,
-    "failedBusts": 395
+    "failedBusts": 395,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1160594": {
     "rank": null,
     "offences": 243743,
     "jailed": 4365,
-    "failedBusts": 1532
+    "failedBusts": 1532,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1171741": {
     "rank": null,
     "offences": 238587,
     "jailed": 2122,
-    "failedBusts": 918
+    "failedBusts": 918,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1172344": {
     "rank": 146,
     "offences": 261357,
     "jailed": 2306,
-    "failedBusts": 583
+    "failedBusts": 583,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1174171": {
     "rank": null,
     "offences": 233994,
     "jailed": 918,
-    "failedBusts": 239
+    "failedBusts": 239,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1187574": {
     "rank": 124,
     "offences": 267638,
     "jailed": 3941,
-    "failedBusts": 2852
+    "failedBusts": 2852,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1192157": {
     "rank": null,
     "offences": 230247,
     "jailed": 4054,
-    "failedBusts": 3186
+    "failedBusts": 3186,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1211375": {
     "rank": 135,
     "offences": 262273,
     "jailed": 684,
-    "failedBusts": 137
+    "failedBusts": 137,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1255656": {
     "rank": null,
     "offences": 224482,
     "jailed": 2440,
-    "failedBusts": 594
+    "failedBusts": 594,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1260044": {
     "rank": null,
     "offences": 231782,
     "jailed": 1689,
-    "failedBusts": 992
+    "failedBusts": 992,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1263853": {
     "rank": null,
     "offences": 230409,
     "jailed": 906,
-    "failedBusts": 285
+    "failedBusts": 285,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1283405": {
     "rank": 29,
     "offences": 403875,
     "jailed": 976,
-    "failedBusts": 407
+    "failedBusts": 407,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1286893": {
     "rank": 45,
     "offences": 330498,
     "jailed": 2828,
-    "failedBusts": 1907
+    "failedBusts": 1907,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1294600": {
     "rank": null,
     "offences": 234183,
     "jailed": 1284,
-    "failedBusts": 369
+    "failedBusts": 369,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1295794": {
     "rank": 40,
     "offences": 354238,
     "jailed": 1530,
-    "failedBusts": 572
+    "failedBusts": 572,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1297449": {
     "rank": null,
     "offences": 237030,
     "jailed": 727,
-    "failedBusts": 313
+    "failedBusts": 313,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1307106": {
     "rank": null,
     "offences": 246779,
     "jailed": 1790,
-    "failedBusts": 988
+    "failedBusts": 988,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1307523": {
     "rank": null,
     "offences": 252843,
     "jailed": 4810,
-    "failedBusts": 4019
+    "failedBusts": 4019,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1314740": {
     "rank": 49,
     "offences": 325711,
     "jailed": 952,
-    "failedBusts": 321
+    "failedBusts": 321,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1322847": {
     "rank": null,
     "offences": 239160,
     "jailed": 819,
-    "failedBusts": 256
+    "failedBusts": 256,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1324651": {
     "rank": 97,
     "offences": 286252,
     "jailed": 7844,
-    "failedBusts": 7071
+    "failedBusts": 7071,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1326851": {
     "rank": null,
     "offences": 230478,
     "jailed": 1985,
-    "failedBusts": 770
+    "failedBusts": 770,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1335182": {
     "rank": null,
     "offences": 232549,
     "jailed": 883,
-    "failedBusts": 221
+    "failedBusts": 221,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1337407": {
     "rank": null,
     "offences": 235537,
     "jailed": 5131,
-    "failedBusts": 2232
+    "failedBusts": 2232,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1338102": {
     "rank": null,
     "offences": 219401,
     "jailed": 1685,
-    "failedBusts": 868
+    "failedBusts": 868,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1338804": {
     "rank": null,
     "offences": 237465,
     "jailed": 2747,
-    "failedBusts": 1568
+    "failedBusts": 1568,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1339512": {
     "rank": 58,
     "offences": 310785,
     "jailed": 2646,
-    "failedBusts": 806
+    "failedBusts": 806,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1347030": {
     "rank": null,
     "offences": 225675,
     "jailed": 1887,
-    "failedBusts": 979
+    "failedBusts": 979,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1348164": {
     "rank": null,
     "offences": 229200,
     "jailed": 1689,
-    "failedBusts": 167
+    "failedBusts": 167,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1351786": {
     "rank": null,
     "offences": 226398,
     "jailed": 1507,
-    "failedBusts": 784
+    "failedBusts": 784,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1352251": {
     "rank": 48,
     "offences": 327686,
     "jailed": 2919,
-    "failedBusts": 2152
+    "failedBusts": 2152,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1370692": {
     "rank": null,
     "offences": 227059,
     "jailed": 466,
-    "failedBusts": 62
+    "failedBusts": 62,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1381291": {
     "rank": 125,
     "offences": 267282,
     "jailed": 3783,
-    "failedBusts": 2317
+    "failedBusts": 2317,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1399159": {
     "rank": 149,
     "offences": 260158,
     "jailed": 1701,
-    "failedBusts": 758
+    "failedBusts": 758,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1403604": {
     "rank": null,
     "offences": 226949,
     "jailed": 3293,
-    "failedBusts": 2262
+    "failedBusts": 2262,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1414372": {
     "rank": null,
     "offences": 227493,
     "jailed": 2141,
-    "failedBusts": 1242
+    "failedBusts": 1242,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1414429": {
     "rank": 33,
     "offences": 393060,
     "jailed": 1277,
-    "failedBusts": 523
+    "failedBusts": 523,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1425134": {
     "rank": null,
     "offences": 246181,
     "jailed": 1294,
-    "failedBusts": 681
+    "failedBusts": 681,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1425527": {
     "rank": null,
     "offences": 224778,
     "jailed": 1994,
-    "failedBusts": 770
+    "failedBusts": 770,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1432642": {
     "rank": null,
     "offences": 225760,
     "jailed": 1951,
-    "failedBusts": 192
+    "failedBusts": 192,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1433317": {
     "rank": null,
     "offences": 222076,
     "jailed": 1650,
-    "failedBusts": 759
+    "failedBusts": 759,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1437753": {
     "rank": null,
     "offences": 234161,
     "jailed": 5568,
-    "failedBusts": 4813
+    "failedBusts": 4813,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1455160": {
     "rank": null,
     "offences": 230259,
     "jailed": 3407,
-    "failedBusts": 502
+    "failedBusts": 502,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1455582": {
     "rank": null,
     "offences": 225705,
     "jailed": 811,
-    "failedBusts": 161
+    "failedBusts": 161,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1455847": {
     "rank": 101,
     "offences": 278885,
     "jailed": 2044,
-    "failedBusts": 1028
+    "failedBusts": 1028,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1459358": {
     "rank": 71,
     "offences": 297812,
     "jailed": 850,
-    "failedBusts": 220
+    "failedBusts": 220,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1461614": {
     "rank": null,
     "offences": 222505,
     "jailed": 838,
-    "failedBusts": 277
+    "failedBusts": 277,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1468841": {
     "rank": null,
     "offences": 219133,
     "jailed": 990,
-    "failedBusts": 256
+    "failedBusts": 256,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1496632": {
     "rank": null,
     "offences": 232580,
     "jailed": 3625,
-    "failedBusts": 3124
+    "failedBusts": 3124,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1510633": {
     "rank": null,
     "offences": 239076,
     "jailed": 1962,
-    "failedBusts": 1420
+    "failedBusts": 1420,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1513594": {
     "rank": null,
     "offences": 230068,
     "jailed": 1442,
-    "failedBusts": 649
+    "failedBusts": 649,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1515506": {
     "rank": null,
     "offences": 224467,
     "jailed": 654,
-    "failedBusts": 177
+    "failedBusts": 177,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1517799": {
     "rank": 56,
     "offences": 312213,
     "jailed": 1358,
-    "failedBusts": 668
+    "failedBusts": 668,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1523812": {
     "rank": 186,
     "offences": 252425,
     "jailed": 1057,
-    "failedBusts": 487
+    "failedBusts": 487,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1525056": {
     "rank": null,
     "offences": 232291,
     "jailed": 2267,
-    "failedBusts": 1571
+    "failedBusts": 1571,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1525609": {
     "rank": 141,
     "offences": 260842,
     "jailed": 1103,
-    "failedBusts": 514
+    "failedBusts": 514,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1531835": {
     "rank": 115,
     "offences": 269417,
     "jailed": 1662,
-    "failedBusts": 1247
+    "failedBusts": 1247,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1532551": {
     "rank": null,
     "offences": 227241,
     "jailed": 997,
-    "failedBusts": 60
+    "failedBusts": 60,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1542618": {
     "rank": null,
     "offences": 246179,
     "jailed": 2822,
-    "failedBusts": 2043
+    "failedBusts": 2043,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1544514": {
     "rank": null,
     "offences": 240920,
     "jailed": 1649,
-    "failedBusts": 912
+    "failedBusts": 912,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1547715": {
     "rank": null,
     "offences": 239610,
     "jailed": 2499,
-    "failedBusts": 569
+    "failedBusts": 569,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1550150": {
     "rank": null,
     "offences": 238735,
     "jailed": 1306,
-    "failedBusts": 458
+    "failedBusts": 458,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1554958": {
     "rank": 42,
     "offences": 348430,
     "jailed": 2374,
-    "failedBusts": 1688
+    "failedBusts": 1688,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1557404": {
     "rank": 112,
     "offences": 271121,
     "jailed": 1961,
-    "failedBusts": 1200
+    "failedBusts": 1200,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1558328": {
     "rank": null,
     "offences": 231332,
     "jailed": 2033,
-    "failedBusts": 1379
+    "failedBusts": 1379,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1568593": {
     "rank": null,
     "offences": 222073,
     "jailed": 3207,
-    "failedBusts": 1256
+    "failedBusts": 1256,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1573265": {
     "rank": null,
     "offences": 228043,
     "jailed": 1961,
-    "failedBusts": 1075
+    "failedBusts": 1075,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1577887": {
     "rank": 170,
     "offences": 256451,
     "jailed": 2243,
-    "failedBusts": 1300
+    "failedBusts": 1300,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1578924": {
     "rank": 114,
     "offences": 271673,
     "jailed": 2919,
-    "failedBusts": 596
+    "failedBusts": 596,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1580868": {
     "rank": null,
     "offences": 221373,
     "jailed": 870,
-    "failedBusts": 296
+    "failedBusts": 296,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1583290": {
     "rank": 107,
     "offences": 275970,
     "jailed": 3161,
-    "failedBusts": 2166
+    "failedBusts": 2166,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1584674": {
     "rank": null,
     "offences": 243325,
     "jailed": 2879,
-    "failedBusts": 2083
+    "failedBusts": 2083,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1586263": {
     "rank": null,
     "offences": 224328,
     "jailed": 4744,
-    "failedBusts": 4233
+    "failedBusts": 4233,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1586277": {
     "rank": 159,
     "offences": 256889,
     "jailed": 921,
-    "failedBusts": 581
+    "failedBusts": 581,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1591316": {
     "rank": null,
     "offences": 239112,
     "jailed": 695,
-    "failedBusts": 144
+    "failedBusts": 144,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1591396": {
     "rank": null,
     "offences": 219350,
     "jailed": 1164,
-    "failedBusts": 264
+    "failedBusts": 264,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1593698": {
     "rank": null,
     "offences": 233404,
     "jailed": 618,
-    "failedBusts": 88
+    "failedBusts": 88,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1595497": {
     "rank": null,
     "offences": 227238,
     "jailed": 2409,
-    "failedBusts": 789
+    "failedBusts": 789,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1595823": {
     "rank": 168,
     "offences": 255428,
     "jailed": 946,
-    "failedBusts": 457
+    "failedBusts": 457,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1599136": {
     "rank": null,
     "offences": 241514,
     "jailed": 1306,
-    "failedBusts": 736
+    "failedBusts": 736,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1608058": {
     "rank": null,
     "offences": 228812,
     "jailed": 1240,
-    "failedBusts": 577
+    "failedBusts": 577,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1626270": {
     "rank": 156,
     "offences": 258046,
     "jailed": 1324,
-    "failedBusts": 503
+    "failedBusts": 503,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1629756": {
     "rank": null,
     "offences": 241745,
     "jailed": 2322,
-    "failedBusts": 1451
+    "failedBusts": 1451,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1631303": {
     "rank": null,
     "offences": 229077,
     "jailed": 471,
-    "failedBusts": 138
+    "failedBusts": 138,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1632988": {
     "rank": null,
     "offences": 238464,
     "jailed": 1892,
-    "failedBusts": 1379
+    "failedBusts": 1379,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1636201": {
     "rank": 109,
     "offences": 273067,
     "jailed": 2341,
-    "failedBusts": 1500
+    "failedBusts": 1500,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1637448": {
     "rank": 100,
     "offences": 277832,
     "jailed": 871,
-    "failedBusts": 272
+    "failedBusts": 272,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1644935": {
     "rank": 173,
     "offences": 255054,
     "jailed": 1275,
-    "failedBusts": 699
+    "failedBusts": 699,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1663189": {
     "rank": null,
     "offences": 227646,
     "jailed": 848,
-    "failedBusts": 362
+    "failedBusts": 362,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1664584": {
     "rank": null,
     "offences": 223890,
     "jailed": 551,
-    "failedBusts": 158
+    "failedBusts": 158,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1669519": {
     "rank": null,
     "offences": 226754,
     "jailed": 1012,
-    "failedBusts": 519
+    "failedBusts": 519,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1670630": {
     "rank": 38,
     "offences": 369525,
     "jailed": 1577,
-    "failedBusts": 864
+    "failedBusts": 864,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1690195": {
     "rank": 62,
     "offences": 307844,
     "jailed": 1438,
-    "failedBusts": 752
+    "failedBusts": 752,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1702413": {
     "rank": 64,
     "offences": 305839,
     "jailed": 2239,
-    "failedBusts": 1630
+    "failedBusts": 1630,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1703499": {
     "rank": 44,
     "offences": 337024,
     "jailed": 2786,
-    "failedBusts": 723
+    "failedBusts": 723,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1703824": {
     "rank": 192,
     "offences": 253374,
     "jailed": 3244,
-    "failedBusts": 1843
+    "failedBusts": 1843,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1711521": {
     "rank": 189,
     "offences": 251658,
     "jailed": 836,
-    "failedBusts": 316
+    "failedBusts": 316,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1714439": {
     "rank": 30,
     "offences": 401730,
     "jailed": 934,
-    "failedBusts": 659
+    "failedBusts": 659,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1725402": {
     "rank": null,
     "offences": 231655,
     "jailed": 618,
-    "failedBusts": 115
+    "failedBusts": 115,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1728077": {
     "rank": null,
     "offences": 237558,
     "jailed": 1600,
-    "failedBusts": 297
+    "failedBusts": 297,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1728529": {
     "rank": null,
     "offences": 224791,
     "jailed": 973,
-    "failedBusts": 132
+    "failedBusts": 132,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1740734": {
     "rank": null,
     "offences": 226001,
     "jailed": 3003,
-    "failedBusts": 2261
+    "failedBusts": 2261,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1745481": {
     "rank": null,
     "offences": 220388,
     "jailed": 1249,
-    "failedBusts": 688
+    "failedBusts": 688,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1751079": {
     "rank": null,
     "offences": 226361,
     "jailed": 1262,
-    "failedBusts": 363
+    "failedBusts": 363,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1762008": {
     "rank": null,
     "offences": 223010,
     "jailed": 946,
-    "failedBusts": 157
+    "failedBusts": 157,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1763498": {
     "rank": null,
     "offences": 227092,
     "jailed": 4346,
-    "failedBusts": 3166
+    "failedBusts": 3166,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1770695": {
     "rank": null,
     "offences": 245663,
     "jailed": 565,
-    "failedBusts": 371
+    "failedBusts": 371,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1798019": {
     "rank": null,
     "offences": 223318,
     "jailed": 1619,
-    "failedBusts": 948
+    "failedBusts": 948,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1811921": {
     "rank": null,
     "offences": 238477,
     "jailed": 593,
-    "failedBusts": 302
+    "failedBusts": 302,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1818867": {
     "rank": null,
     "offences": 241515,
     "jailed": 1032,
-    "failedBusts": 59
+    "failedBusts": 59,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1823867": {
     "rank": null,
     "offences": 236569,
     "jailed": 2098,
-    "failedBusts": 936
+    "failedBusts": 936,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1829029": {
     "rank": null,
     "offences": 226740,
     "jailed": 1349,
-    "failedBusts": 834
+    "failedBusts": 834,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1836734": {
     "rank": null,
     "offences": 219320,
     "jailed": 927,
-    "failedBusts": 207
+    "failedBusts": 207,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1842699": {
     "rank": null,
     "offences": 243593,
     "jailed": 1427,
-    "failedBusts": 660
+    "failedBusts": 660,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1843716": {
     "rank": null,
     "offences": 231482,
     "jailed": 2269,
-    "failedBusts": 670
+    "failedBusts": 670,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1864006": {
     "rank": null,
     "offences": 241090,
     "jailed": 1497,
-    "failedBusts": 857
+    "failedBusts": 857,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1865291": {
     "rank": null,
     "offences": 228076,
     "jailed": 791,
-    "failedBusts": 100
+    "failedBusts": 100,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1873490": {
     "rank": null,
     "offences": 235011,
     "jailed": 1773,
-    "failedBusts": 846
+    "failedBusts": 846,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1874355": {
     "rank": 161,
     "offences": 256548,
     "jailed": 802,
-    "failedBusts": 266
+    "failedBusts": 266,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1875702": {
     "rank": 180,
     "offences": 252818,
     "jailed": 719,
-    "failedBusts": 74
+    "failedBusts": 74,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1876013": {
     "rank": null,
     "offences": 227820,
     "jailed": 1246,
-    "failedBusts": 440
+    "failedBusts": 440,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1886860": {
     "rank": null,
     "offences": 227565,
     "jailed": 1123,
-    "failedBusts": 437
+    "failedBusts": 437,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1888994": {
     "rank": null,
     "offences": 218546,
     "jailed": 900,
-    "failedBusts": 257
+    "failedBusts": 257,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1889980": {
     "rank": null,
     "offences": 243513,
     "jailed": 491,
-    "failedBusts": 168
+    "failedBusts": 168,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1896181": {
     "rank": null,
     "offences": 220235,
     "jailed": 740,
-    "failedBusts": 397
+    "failedBusts": 397,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1898019": {
     "rank": null,
     "offences": 238741,
     "jailed": 2201,
-    "failedBusts": 1518
+    "failedBusts": 1518,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1906030": {
     "rank": null,
     "offences": 232959,
     "jailed": 590,
-    "failedBusts": 8
+    "failedBusts": 8,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1915184": {
     "rank": 55,
     "offences": 311774,
     "jailed": 469,
-    "failedBusts": 99
+    "failedBusts": 99,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1925069": {
     "rank": null,
     "offences": 232962,
     "jailed": 629,
-    "failedBusts": 192
+    "failedBusts": 192,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1927463": {
     "rank": null,
     "offences": 238719,
     "jailed": 1740,
-    "failedBusts": 872
+    "failedBusts": 872,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1932248": {
     "rank": null,
     "offences": 218637,
     "jailed": 803,
-    "failedBusts": 216
+    "failedBusts": 216,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1938920": {
     "rank": null,
     "offences": 233306,
     "jailed": 1435,
-    "failedBusts": 863
+    "failedBusts": 863,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1949530": {
     "rank": null,
     "offences": 225394,
     "jailed": 809,
-    "failedBusts": 177
+    "failedBusts": 177,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1953860": {
     "rank": null,
     "offences": 236246,
     "jailed": 1364,
-    "failedBusts": 738
+    "failedBusts": 738,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1954421": {
     "rank": null,
     "offences": 232586,
     "jailed": 817,
-    "failedBusts": 133
+    "failedBusts": 133,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1958780": {
     "rank": null,
     "offences": 243483,
     "jailed": 772,
-    "failedBusts": 297
+    "failedBusts": 297,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1961768": {
     "rank": 182,
     "offences": 253386,
     "jailed": 1457,
-    "failedBusts": 629
+    "failedBusts": 629,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1967545": {
     "rank": null,
     "offences": 242866,
     "jailed": 499,
-    "failedBusts": 299
+    "failedBusts": 299,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1969409": {
     "rank": null,
     "offences": 240100,
     "jailed": 475,
-    "failedBusts": 0
+    "failedBusts": 0,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1971836": {
     "rank": null,
     "offences": 229508,
     "jailed": 1024,
-    "failedBusts": 507
+    "failedBusts": 507,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1980069": {
     "rank": null,
     "offences": 223014,
     "jailed": 2134,
-    "failedBusts": 1284
+    "failedBusts": 1284,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1982831": {
     "rank": null,
     "offences": 240966,
     "jailed": 1461,
-    "failedBusts": 754
+    "failedBusts": 754,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1985257": {
     "rank": null,
     "offences": 238835,
     "jailed": 642,
-    "failedBusts": 474
+    "failedBusts": 474,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1990913": {
     "rank": null,
     "offences": 236048,
     "jailed": 631,
-    "failedBusts": 273
+    "failedBusts": 273,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1993598": {
     "rank": null,
     "offences": 243281,
     "jailed": 1865,
-    "failedBusts": 529
+    "failedBusts": 529,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "1997011": {
     "rank": null,
     "offences": 224892,
     "jailed": 559,
-    "failedBusts": 244
+    "failedBusts": 244,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2000454": {
     "rank": 60,
     "offences": 308096,
     "jailed": 446,
-    "failedBusts": 242
+    "failedBusts": 242,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2002288": {
     "rank": null,
     "offences": 230259,
     "jailed": 2522,
-    "failedBusts": 2000
+    "failedBusts": 2000,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2032116": {
     "rank": null,
     "offences": 232089,
     "jailed": 2043,
-    "failedBusts": 1584
+    "failedBusts": 1584,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2032117": {
     "rank": null,
     "offences": 222557,
     "jailed": 1116,
-    "failedBusts": 233
+    "failedBusts": 233,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2036317": {
     "rank": 142,
     "offences": 260582,
     "jailed": 902,
-    "failedBusts": 225
+    "failedBusts": 225,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2044869": {
     "rank": null,
     "offences": 222804,
     "jailed": 984,
-    "failedBusts": 662
+    "failedBusts": 662,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2049814": {
     "rank": null,
     "offences": 224285,
     "jailed": 314,
-    "failedBusts": 8
+    "failedBusts": 8,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2061512": {
     "rank": null,
     "offences": 232730,
     "jailed": 498,
-    "failedBusts": 80
+    "failedBusts": 80,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2076124": {
     "rank": null,
     "offences": 233562,
     "jailed": 1215,
-    "failedBusts": 310
+    "failedBusts": 310,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2083559": {
     "rank": null,
     "offences": 247047,
     "jailed": 990,
-    "failedBusts": 487
+    "failedBusts": 487,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2084007": {
     "rank": null,
     "offences": 242007,
     "jailed": 818,
-    "failedBusts": 343
+    "failedBusts": 343,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2098726": {
     "rank": null,
     "offences": 228339,
     "jailed": 787,
-    "failedBusts": 174
+    "failedBusts": 174,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2107527": {
     "rank": 187,
     "offences": 252127,
     "jailed": 906,
-    "failedBusts": 192
+    "failedBusts": 192,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2169986": {
     "rank": null,
     "offences": 245855,
     "jailed": 823,
-    "failedBusts": 124
+    "failedBusts": 124,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2171310": {
     "rank": 171,
     "offences": 255260,
     "jailed": 1287,
-    "failedBusts": 124
+    "failedBusts": 124,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2200729": {
     "rank": 153,
     "offences": 257912,
     "jailed": 931,
-    "failedBusts": 444
+    "failedBusts": 444,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2213277": {
     "rank": null,
     "offences": 242736,
     "jailed": 849,
-    "failedBusts": 243
+    "failedBusts": 243,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2229502": {
     "rank": null,
     "offences": 234833,
     "jailed": 608,
-    "failedBusts": 28
+    "failedBusts": 28,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2232592": {
     "rank": null,
     "offences": 229828,
     "jailed": 531,
-    "failedBusts": 37
+    "failedBusts": 37,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2235955": {
     "rank": null,
     "offences": 244796,
     "jailed": 527,
-    "failedBusts": 85
+    "failedBusts": 85,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2244275": {
     "rank": null,
     "offences": 237758,
     "jailed": 1460,
-    "failedBusts": 28
+    "failedBusts": 28,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2246891": {
     "rank": 86,
     "offences": 284043,
     "jailed": 419,
-    "failedBusts": 70
+    "failedBusts": 70,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2281408": {
     "rank": null,
     "offences": 244093,
     "jailed": 744,
-    "failedBusts": 291
+    "failedBusts": 291,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2305281": {
     "rank": 152,
     "offences": 258186,
     "jailed": 928,
-    "failedBusts": 377
+    "failedBusts": 377,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2316379": {
     "rank": null,
     "offences": 234784,
     "jailed": 435,
-    "failedBusts": 60
+    "failedBusts": 60,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2321986": {
     "rank": 195,
     "offences": 249497,
     "jailed": 379,
-    "failedBusts": 31
+    "failedBusts": 31,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2334174": {
     "rank": null,
     "offences": 242692,
     "jailed": 1597,
-    "failedBusts": 1012
+    "failedBusts": 1012,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2413651": {
     "rank": null,
     "offences": 237758,
     "jailed": 587,
-    "failedBusts": 224
+    "failedBusts": 224,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2515764": {
     "rank": null,
     "offences": 243112,
     "jailed": 1230,
-    "failedBusts": 439
+    "failedBusts": 439,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2534256": {
     "rank": null,
     "offences": 227531,
     "jailed": 1378,
-    "failedBusts": 1016
+    "failedBusts": 1016,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2559181": {
     "rank": null,
     "offences": 220292,
     "jailed": 724,
-    "failedBusts": 127
+    "failedBusts": 127,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2576870": {
     "rank": null,
     "offences": 244024,
     "jailed": 1292,
-    "failedBusts": 942
+    "failedBusts": 942,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2596958": {
     "rank": null,
     "offences": 243781,
     "jailed": 939,
-    "failedBusts": 297
+    "failedBusts": 297,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2620120": {
     "rank": null,
     "offences": 228230,
     "jailed": 413,
-    "failedBusts": 21
+    "failedBusts": 21,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2622580": {
     "rank": null,
     "offences": 249455,
     "jailed": 655,
-    "failedBusts": 199
+    "failedBusts": 199,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2678622": {
     "rank": null,
     "offences": 235553,
     "jailed": 649,
-    "failedBusts": 262
+    "failedBusts": 262,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   },
   "2803522": {
     "rank": null,
     "offences": 220505,
     "jailed": 428,
-    "failedBusts": 55
+    "failedBusts": 55,
+    "offencesSinceJail": 0,
+    "trackingSince": "2026-12-23",
+    "lastJailedDay": null
   }
 }

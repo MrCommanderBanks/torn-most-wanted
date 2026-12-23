@@ -74,18 +74,27 @@
       <option value="jailed">Times jailed (fewest)</option>
       <option value="cleanRate">Clean rate</option>
       <option value="jailedDelta">Jailed yesterday (most)</option>
+      <option value="bounty">Arrest bounty est. (highest)</option>
+      <option value="stats">Stat range (highest, needs key)</option>
     </select>
     <button id="csv" type="button">Download CSV</button>
   </div>
+  <div class="controls" style="margin-top:0">
+    <input id="ffkey" type="password" autocomplete="off"
+      placeholder="Optional: your FFScouter-registered Torn key for stat ranges + spies"
+      aria-label="FFScouter Torn API key">
+    <button id="ffload" type="button">Load stat ranges</button>
+  </div>
+  <div class="meta" id="ffmeta"></div>
 
   <div class="tablewrap">
     <table>
       <thead><tr>
         <th>#</th><th>Player</th><th>Crimes w/o jail</th><th>Adjusted</th>
         <th>Offences</th><th>Jailed</th><th>Failed busts</th>
-        <th>Clean rate</th><th>Yesterday</th><th>Move</th>
+        <th>Clean rate</th><th>Bounty est.</th><th>Stat range</th><th>Yesterday</th><th>Move</th>
       </tr></thead>
-      <tbody id="rows"><tr><td colspan="10" class="empty">Loading the board…</td></tr></tbody>
+      <tbody id="rows"><tr><td colspan="12" class="empty">Loading the board…</td></tr></tbody>
     </table>
   </div>
 
@@ -97,6 +106,30 @@ const fmt = n => n == null ? '—' : Number(n).toLocaleString('en-CA');
 const signed = n => n == null ? '—' : (n > 0 ? '+' + fmt(n) : fmt(n));
 let DATA = { players: [] };
 let openId = null;
+let STATS = {}; // id -> FFScouter result, loaded with the viewer's own key
+const money = n => n == null ? '—' : '$' + (n >= 1e6 ? (n/1e6).toFixed(2).replace(/\.00$/,'') + 'm'
+  : n >= 1e3 ? Math.round(n/1e3) + 'k' : fmt(n));
+const statFmt = n => n == null ? '—' : n >= 1e9 ? (n/1e9).toFixed(2).replace(/\.00$/,'') + 'b'
+  : n >= 1e6 ? (n/1e6).toFixed(1).replace(/\.0$/,'') + 'm' : fmt(Math.round(n));
+
+function statCell(p){
+  const st = STATS[p.id];
+  if (!st) return '<span class="lvl">key needed</span>';
+  if (st.spies && st.spies.length){
+    const spy = st.spies[0];
+    return `<b>${statFmt(spy.total)}</b> <span class="badge clean">spy</span>`;
+  }
+  if (st.bs_estimate){
+    const lo = st.bs_estimate * 0.75, hi = st.bs_estimate * 1.25;
+    return `${statFmt(lo)}–${statFmt(hi)} <span class="lvl">est.</span>`;
+  }
+  return '<span class="lvl">no data</span>';
+}
+
+function bountyCell(p){
+  if (!p.bounty || !p.offencesSinceJail) return '<span class="lvl">tracking…</span>';
+  return `${money(p.bounty.low)}–${money(p.bounty.high)}`;
+}
 
 function crimeLabel(k){
   return {vandalism:'Vandalism',theft:'Theft',counterfeiting:'Counterfeiting',fraud:'Fraud',
@@ -108,9 +141,24 @@ function detailRow(p){
   const mix = Object.entries(p.breakdown || {}).sort((a,b)=>b[1]-a[1])
     .map(([k,v]) => `<b>${crimeLabel(k)}</b> ${fmt(v)}`).join(' &middot; ') || 'No crime breakdown returned.';
   const per = p.crimesPerJail ? `1 jail trip per <b>${fmt(Math.round(p.crimesPerJail))}</b> crimes` : 'Never jailed';
-  return `<tr class="detail"><td colspan="10">
+  const st = STATS[p.id];
+  let statLine = 'Stat range: load FFScouter ranges with your own key above.';
+  if (st && st.spies && st.spies.length){
+    const y = st.spies[0];
+    const when = y.last_updated ? new Date(y.last_updated * 1000).toLocaleDateString('en-CA') : 'unknown date';
+    statLine = `Spy (${when}, via FFScouter): <b>STR ${statFmt(y.strength)}</b> &middot; <b>SPD ${statFmt(y.speed)}</b> &middot; <b>DEF ${statFmt(y.defense)}</b> &middot; <b>DEX ${statFmt(y.dexterity)}</b> &middot; total <b>${statFmt(y.total)}</b>`;
+  } else if (st && st.bs_estimate){
+    statLine = `Stat estimate (FFScouter, not a spy): about <b>${statFmt(st.bs_estimate)}</b> total, range ${statFmt(st.bs_estimate*0.75)}–${statFmt(st.bs_estimate*1.25)}`;
+  } else if (st) {
+    statLine = 'Stat range: FFScouter has no estimate for this player yet.';
+  }
+  const bountyLine = p.offencesSinceJail
+    ? `Arrest bounty estimate: <b>${money(p.bounty.low)}–${money(p.bounty.high)}</b> from <b>${fmt(p.offencesSinceJail)}</b> offences tracked since ${p.trackingSince} with no jail trip (about 20% of crime profit; rough range, resets when jailed).`
+    : `Arrest bounty estimate: tracking from ${p.trackingSince || 'today'} — builds as offences accumulate with no jail trip, resets when jailed.`;
+  return `<tr class="detail"><td colspan="12">
     ${per}. People busted out: <b>${fmt(p.peopleBusted)}</b> &middot;
     People bailed: <b>${fmt(p.peopleBailed)}</b> &middot; Bail fees paid: <b>$${fmt(p.bailFees)}</b><br>
+    ${bountyLine}<br>${statLine}<br>
     Crime mix: ${mix}
   </td></tr>`;
 }
@@ -126,11 +174,14 @@ function render(){
     jailed:(a,b)=>a.jailed-b.jailed,
     cleanRate:(a,b)=>b.cleanRate-a.cleanRate,
     jailedDelta:(a,b)=>(b.jailedDelta??-1)-(a.jailedDelta??-1),
+    bounty:(a,b)=>(b.bounty?.high??0)-(a.bounty?.high??0),
+    stats:(a,b)=>((STATS[b.id]?.spies?.[0]?.total ?? STATS[b.id]?.bs_estimate ?? 0)
+      - (STATS[a.id]?.spies?.[0]?.total ?? STATS[a.id]?.bs_estimate ?? 0)),
   }[sort];
   list = [...list].sort(by);
   const rows = document.getElementById('rows');
   if (!list.length){
-    rows.innerHTML = `<tr><td colspan="10" class="empty">${DATA.players.length
+    rows.innerHTML = `<tr><td colspan="12" class="empty">${DATA.players.length
       ? 'No player matches that search.'
       : 'Waiting for the first daily update — the board fills in once the updater runs.'}</td></tr>`;
     return;
@@ -153,6 +204,8 @@ function render(){
       <td>${fmt(p.jailed)}</td>
       <td>${fmt(p.failedBusts)}</td>
       <td>${(p.cleanRate*100).toFixed(2)}%</td>
+      <td>${bountyCell(p)}</td>
+      <td>${statCell(p)}</td>
       <td>${yday}</td>
       <td>${move}</td>
     </tr>`;
@@ -170,11 +223,14 @@ function render(){
 
 function downloadCsv(){
   const head = ['rank','player','id','level','crimes_without_jail','adjusted','offences','jailed',
-    'failed_busts','people_busted','people_bailed','bail_fees','clean_rate','offences_yesterday','jailed_yesterday'];
+    'failed_busts','people_busted','people_bailed','bail_fees','clean_rate','offences_yesterday','jailed_yesterday',
+    'offences_since_jail','bounty_est_low','bounty_est_high','stat_estimate_or_spy_total'];
   const lines = [head.join(',')].concat(DATA.players.map(p => [
     p.rank, `"${p.name.replaceAll('"','""')}"`, p.id, p.level, p.crimesWithoutJail, p.adjusted,
     p.offences, p.jailed, p.failedBusts, p.peopleBusted, p.peopleBailed, p.bailFees,
     p.cleanRate.toFixed(6), p.offencesDelta ?? '', p.jailedDelta ?? '',
+    p.offencesSinceJail ?? '', p.bounty?.low ?? '', p.bounty?.high ?? '',
+    STATS[p.id]?.spies?.[0]?.total ?? STATS[p.id]?.bs_estimate ?? '',
   ].join(',')));
   const a = document.createElement('a');
   a.href = URL.createObjectURL(new Blob([lines.join('\n')], {type:'text/csv'}));
@@ -199,10 +255,38 @@ async function load(){
   document.getElementById('foot').innerHTML =
     `${DATA.updateNote || ''}<br>Tap a player row for their crime mix, busts, and bail record.
      Adjusted score adds back failed busts, since those jail trips came from busting others out.<br>
+     Bounty est. is a rough range: about 20% of estimated crime profit since the last tracked jail trip; it resets when a player is jailed and sharpens as daily tracking builds.<br>
+     Stat ranges and spies come from <a href="https://ffscouter.com" target="_blank" rel="noopener">FFScouter</a> using your own registered key, kept only in this browser. Estimates are not spy reports unless marked spy.<br>
      Fan-made board using the Torn API. Not affiliated with Torn.`;
   render();
 }
 
+async function loadStats(){
+  const key = document.getElementById('ffkey').value.trim();
+  const meta = document.getElementById('ffmeta');
+  if (!/^[A-Za-z0-9]{16}$/.test(key)){
+    meta.innerHTML = '<span class="chip">Enter a 16-character Torn key registered at ffscouter.com first.</span>';
+    return;
+  }
+  localStorage.setItem('ffscouter-key', key);
+  meta.innerHTML = '<span class="chip">Loading stat ranges from FFScouter…</span>';
+  try {
+    const ids = DATA.players.map(p => p.id).join(',');
+    const res = await fetch(`https://ffscouter.com/api/v1/get-stats?key=${encodeURIComponent(key)}&targets=${ids}`);
+    const body = await res.json();
+    if (!res.ok || !Array.isArray(body)) throw new Error(body.error || ('HTTP ' + res.status));
+    STATS = Object.fromEntries(body.map(r => [r.player_id, r]));
+    const spies = body.filter(r => r.spies && r.spies.length).length;
+    const ests = body.filter(r => !(r.spies && r.spies.length) && r.bs_estimate).length;
+    meta.innerHTML = `<span class="chip">FFScouter loaded: <b>${spies}</b> spies, <b>${ests}</b> estimates, <b>${body.length - spies - ests}</b> no data</span>`;
+  } catch (e) {
+    meta.innerHTML = `<span class="chip">FFScouter load failed: ${e.message}. Is the key registered at ffscouter.com?</span>`;
+  }
+  render();
+}
+const savedKey = localStorage.getItem('ffscouter-key');
+if (savedKey) document.getElementById('ffkey').value = savedKey;
+document.getElementById('ffload').addEventListener('click', loadStats);
 document.getElementById('search').addEventListener('input', render);
 document.getElementById('sort').addEventListener('change', render);
 document.getElementById('csv').addEventListener('click', downloadCsv);

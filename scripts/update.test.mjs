@@ -57,3 +57,26 @@ test('extractStats normalizes Torn v2 jail and crimes shapes', () => {
   assert.equal(crimes.illicitservices, 100);
   assert.equal(crimes.organisedcrimes, 80);
 });
+
+test('bounty tracking accumulates and resets on a jailed day', () => {
+  const mk = (offences, jailed) => scorePlayer(
+    { id: 9, name: 'Iota', level: 50, offences }, { jailed }, { criminaloffenses: offences });
+  // Day 1: first sighting, floor estimate.
+  let r = rankPlayers([mk(10000, 10)], {}, '2026-12-23')[0];
+  assert.equal(r.offencesSinceJail, 0);
+  assert.equal(r.trackingSince, '2026-12-23');
+  // Day 2: +120 offences, no jail -> bounty range builds.
+  r = rankPlayers([mk(10120, 10)],
+    { 9: { rank: 1, offences: 10000, jailed: 10, offencesSinceJail: 0, trackingSince: '2026-12-23' } },
+    '2026-12-24')[0];
+  assert.equal(r.offencesSinceJail, 120);
+  assert.equal(r.bounty.low, 36000);
+  assert.equal(r.bounty.high, 288000);
+  // Day 3: jailed -> reset.
+  r = rankPlayers([mk(10200, 11)],
+    { 9: { rank: 1, offences: 10120, jailed: 10, offencesSinceJail: 120, trackingSince: '2026-12-23' } },
+    '2026-12-25')[0];
+  assert.equal(r.offencesSinceJail, 0);
+  assert.equal(r.lastJailedDay, '2026-12-25');
+  assert.equal(r.bounty.high, 0);
+});

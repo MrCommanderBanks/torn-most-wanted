@@ -1,7 +1,7 @@
 {
-  "title": "Torn's Most Wanted — Top 200 Crimes Without Jail",
+  "title": "Torn's Most Wanted \u2014 Top 200 Crimes Without Jail",
   "updatedAt": "2026-12-23T00:20:18.655Z",
-  "updateNote": "Updates daily after Torn’s new-day personal-stats snapshot (03:50 TCT). Other players’ stats are daily snapshots, so changes show day over day.",
+  "updateNote": "Updates daily after Torn\u2019s new-day personal-stats snapshot (03:50 TCT). Other players\u2019 stats are daily snapshots, so changes show day over day.",
   "poolSize": 500,
   "checked": 500,
   "method": "Top pool by criminal offences; ranked by offences minus times jailed. Adjusted score adds back failed busts.",
@@ -35,7 +35,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 2,
@@ -66,7 +73,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 3,
@@ -97,7 +111,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 4,
@@ -122,7 +143,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 5,
@@ -147,7 +175,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 6,
@@ -178,7 +213,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 7,
@@ -203,7 +245,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 8,
@@ -234,7 +283,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 9,
@@ -265,7 +321,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 10,
@@ -296,7 +359,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 11,
@@ -327,7 +397,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 12,
@@ -352,7 +429,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 13,
@@ -383,7 +467,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 14,
@@ -414,7 +505,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 15,
@@ -445,7 +543,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 16,
@@ -476,7 +581,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 17,
@@ -507,7 +619,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 18,
@@ -538,7 +657,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 69,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 19,
@@ -569,7 +695,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 20,
@@ -600,7 +733,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 21,
@@ -631,7 +771,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 22,
@@ -662,7 +809,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 23,
@@ -687,7 +841,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 24,
@@ -718,7 +879,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 25,
@@ -749,7 +917,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 26,
@@ -780,7 +955,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 27,
@@ -811,7 +993,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 28,
@@ -842,7 +1031,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 29,
@@ -873,7 +1069,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 30,
@@ -898,7 +1101,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 31,
@@ -929,7 +1139,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 32,
@@ -960,7 +1177,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 33,
@@ -991,7 +1215,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 34,
@@ -1022,7 +1253,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 35,
@@ -1053,7 +1291,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 36,
@@ -1084,7 +1329,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 37,
@@ -1115,7 +1367,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 38,
@@ -1146,7 +1405,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 39,
@@ -1177,7 +1443,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 40,
@@ -1208,7 +1481,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 41,
@@ -1239,7 +1519,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 42,
@@ -1270,7 +1557,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 43,
@@ -1301,7 +1595,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 44,
@@ -1332,7 +1633,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 45,
@@ -1363,7 +1671,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 46,
@@ -1394,7 +1709,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 47,
@@ -1425,7 +1747,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 48,
@@ -1456,7 +1785,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 49,
@@ -1487,7 +1823,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 50,
@@ -1518,7 +1861,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 51,
@@ -1549,7 +1899,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 52,
@@ -1574,7 +1931,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 53,
@@ -1605,7 +1969,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 54,
@@ -1636,7 +2007,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 55,
@@ -1667,7 +2045,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 56,
@@ -1698,7 +2083,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 57,
@@ -1723,7 +2115,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 58,
@@ -1754,7 +2153,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 59,
@@ -1785,7 +2191,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 60,
@@ -1816,7 +2229,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 61,
@@ -1841,7 +2261,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 62,
@@ -1872,7 +2299,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 63,
@@ -1903,7 +2337,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 64,
@@ -1934,7 +2375,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 65,
@@ -1965,7 +2413,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 66,
@@ -1990,7 +2445,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 67,
@@ -2021,7 +2483,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 68,
@@ -2052,7 +2521,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 69,
@@ -2083,7 +2559,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 70,
@@ -2114,7 +2597,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 71,
@@ -2145,7 +2635,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 72,
@@ -2176,7 +2673,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 73,
@@ -2207,7 +2711,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 74,
@@ -2238,7 +2749,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 75,
@@ -2269,7 +2787,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 76,
@@ -2300,7 +2825,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 77,
@@ -2331,7 +2863,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 78,
@@ -2362,7 +2901,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 79,
@@ -2393,7 +2939,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 80,
@@ -2424,7 +2977,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 81,
@@ -2455,7 +3015,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 82,
@@ -2486,7 +3053,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 83,
@@ -2511,7 +3085,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 84,
@@ -2542,7 +3123,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 85,
@@ -2573,7 +3161,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 86,
@@ -2604,7 +3199,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 87,
@@ -2635,7 +3237,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 88,
@@ -2666,7 +3275,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 89,
@@ -2697,7 +3313,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 90,
@@ -2728,7 +3351,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 91,
@@ -2759,7 +3389,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 92,
@@ -2790,7 +3427,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 93,
@@ -2821,7 +3465,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 94,
@@ -2852,7 +3503,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 95,
@@ -2883,7 +3541,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 96,
@@ -2914,7 +3579,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 97,
@@ -2945,7 +3617,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 98,
@@ -2976,7 +3655,14 @@
       },
       "rankDelta": 0,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 99,
@@ -3007,7 +3693,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 100,
@@ -3038,7 +3731,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 101,
@@ -3069,7 +3769,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 102,
@@ -3100,7 +3807,14 @@
       },
       "rankDelta": -3,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 103,
@@ -3131,7 +3845,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 104,
@@ -3162,7 +3883,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 105,
@@ -3193,7 +3921,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 106,
@@ -3224,7 +3959,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 107,
@@ -3255,7 +3997,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 108,
@@ -3286,7 +4035,14 @@
       },
       "rankDelta": -8,
       "offencesDelta": 0,
-      "jailedDelta": 0
+      "jailedDelta": 0,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 109,
@@ -3317,7 +4073,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 110,
@@ -3348,7 +4111,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 111,
@@ -3379,7 +4149,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 112,
@@ -3410,7 +4187,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 113,
@@ -3441,7 +4225,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 114,
@@ -3472,7 +4263,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 115,
@@ -3503,7 +4301,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 116,
@@ -3534,7 +4339,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 117,
@@ -3565,7 +4377,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 118,
@@ -3596,7 +4415,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 119,
@@ -3627,7 +4453,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 120,
@@ -3658,7 +4491,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 121,
@@ -3689,7 +4529,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 122,
@@ -3720,7 +4567,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 123,
@@ -3751,7 +4605,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 124,
@@ -3782,7 +4643,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 125,
@@ -3813,7 +4681,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 126,
@@ -3838,7 +4713,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 127,
@@ -3869,7 +4751,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 128,
@@ -3900,7 +4789,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 129,
@@ -3931,7 +4827,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 130,
@@ -3962,7 +4865,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 131,
@@ -3993,7 +4903,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 132,
@@ -4024,7 +4941,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 133,
@@ -4055,7 +4979,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 134,
@@ -4086,7 +5017,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 135,
@@ -4117,7 +5055,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 136,
@@ -4148,7 +5093,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 137,
@@ -4179,7 +5131,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 138,
@@ -4210,7 +5169,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 139,
@@ -4241,7 +5207,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 140,
@@ -4272,7 +5245,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 141,
@@ -4303,7 +5283,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 142,
@@ -4334,7 +5321,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 143,
@@ -4365,7 +5359,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 144,
@@ -4396,7 +5397,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 145,
@@ -4427,7 +5435,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 146,
@@ -4458,7 +5473,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 147,
@@ -4489,7 +5511,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 148,
@@ -4520,7 +5549,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 149,
@@ -4551,7 +5587,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 150,
@@ -4582,7 +5625,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 151,
@@ -4613,7 +5663,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 152,
@@ -4644,7 +5701,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 153,
@@ -4675,7 +5739,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 154,
@@ -4706,7 +5777,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 155,
@@ -4737,7 +5815,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 156,
@@ -4768,7 +5853,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 157,
@@ -4799,7 +5891,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 158,
@@ -4830,7 +5929,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 159,
@@ -4861,7 +5967,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 160,
@@ -4892,7 +6005,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 161,
@@ -4923,7 +6043,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 162,
@@ -4954,7 +6081,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 163,
@@ -4985,7 +6119,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 164,
@@ -5016,7 +6157,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 165,
@@ -5047,7 +6195,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 166,
@@ -5078,7 +6233,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 167,
@@ -5109,7 +6271,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 168,
@@ -5140,7 +6309,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 169,
@@ -5171,7 +6347,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 170,
@@ -5202,7 +6385,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 171,
@@ -5233,7 +6423,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 172,
@@ -5264,7 +6461,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 173,
@@ -5295,7 +6499,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 174,
@@ -5326,7 +6537,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 175,
@@ -5357,7 +6575,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 176,
@@ -5388,7 +6613,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 177,
@@ -5419,7 +6651,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 178,
@@ -5450,7 +6689,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 179,
@@ -5481,7 +6727,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 180,
@@ -5512,7 +6765,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 181,
@@ -5537,7 +6797,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 182,
@@ -5568,7 +6835,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 183,
@@ -5599,7 +6873,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 184,
@@ -5630,7 +6911,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 185,
@@ -5661,7 +6949,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 186,
@@ -5692,7 +6987,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 187,
@@ -5723,7 +7025,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 188,
@@ -5754,7 +7063,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 189,
@@ -5785,7 +7101,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 190,
@@ -5816,7 +7139,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 191,
@@ -5847,7 +7177,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 192,
@@ -5878,7 +7215,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 193,
@@ -5909,7 +7253,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 194,
@@ -5940,7 +7291,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 195,
@@ -5971,7 +7329,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 196,
@@ -6002,7 +7367,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 197,
@@ -6033,7 +7405,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 198,
@@ -6064,7 +7443,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 199,
@@ -6095,7 +7481,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     },
     {
       "rank": 200,
@@ -6126,7 +7519,14 @@
       },
       "rankDelta": null,
       "offencesDelta": null,
-      "jailedDelta": null
+      "jailedDelta": null,
+      "offencesSinceJail": 0,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 0,
+        "high": 0
+      }
     }
   ]
 }
