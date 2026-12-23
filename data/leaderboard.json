@@ -1,9 +1,9 @@
 {
   "title": "Torn's Most Wanted — Top 200 Crimes Without Jail",
-  "updatedAt": "2026-12-23T00:05:59.302Z",
+  "updatedAt": "2026-12-23T00:20:18.655Z",
   "updateNote": "Updates daily after Torn’s new-day personal-stats snapshot (03:50 TCT). Other players’ stats are daily snapshots, so changes show day over day.",
-  "poolSize": 100,
-  "checked": 100,
+  "poolSize": 500,
+  "checked": 500,
   "method": "Top pool by criminal offences; ranked by offences minus times jailed. Adjusted score adds back failed busts.",
   "players": [
     {
@@ -33,9 +33,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 544
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 2,
@@ -64,9 +64,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 478
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 3,
@@ -95,9 +95,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 477
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 4,
@@ -120,9 +120,9 @@
         "fraud": 2505,
         "organisedcrimes": 455
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 5,
@@ -145,9 +145,9 @@
         "fraud": 6033,
         "organisedcrimes": 374
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 6,
@@ -176,9 +176,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 449
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 7,
@@ -201,9 +201,9 @@
         "fraud": 10000,
         "organisedcrimes": 0
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 8,
@@ -232,9 +232,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 574
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 9,
@@ -263,9 +263,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 520
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 10,
@@ -294,9 +294,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 282
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 11,
@@ -325,9 +325,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 599
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 12,
@@ -350,9 +350,9 @@
         "fraud": 25000,
         "organisedcrimes": 552
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 13,
@@ -381,9 +381,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 509
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 14,
@@ -412,9 +412,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 423
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 15,
@@ -443,9 +443,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 551
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 16,
@@ -474,9 +474,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 635
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 17,
@@ -505,9 +505,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 459
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 18,
@@ -515,30 +515,30 @@
       "name": "Naryus",
       "level": 100,
       "profile": "https://www.torn.com/profiles.php?XID=878252",
-      "offences": 506938,
+      "offences": 507007,
       "jailed": 2685,
       "failedBusts": 2142,
       "peopleBusted": 10063,
       "peopleBailed": 11,
       "bailFees": 2086125,
-      "crimesWithoutJail": 504253,
-      "adjusted": 506395,
-      "cleanRate": 0.994703494312914,
-      "crimesPerJail": 188.80372439478586,
+      "crimesWithoutJail": 504322,
+      "adjusted": 506464,
+      "cleanRate": 0.9947042151291797,
+      "crimesPerJail": 188.8294227188082,
       "breakdown": {
         "vandalism": 12055,
-        "theft": 434728,
+        "theft": 434775,
         "counterfeiting": 19651,
         "fraud": 24842,
         "illicitservices": 1188,
-        "cybercrime": 14474,
+        "cybercrime": 14496,
         "extortion": 0,
         "illegalproduction": 0,
         "organisedcrimes": 456
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 69,
+      "jailedDelta": 0
     },
     {
       "rank": 19,
@@ -567,9 +567,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 393
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 20,
@@ -598,9 +598,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 408
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 21,
@@ -629,9 +629,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 554
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 22,
@@ -660,9 +660,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 2150
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 23,
@@ -685,9 +685,9 @@
         "fraud": 14061,
         "organisedcrimes": 0
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 24,
@@ -716,9 +716,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 403
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 25,
@@ -747,9 +747,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 580
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 26,
@@ -778,9 +778,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 738
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 27,
@@ -809,9 +809,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 519
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 28,
@@ -840,9 +840,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 407
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 29,
@@ -871,9 +871,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 486
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 30,
@@ -896,9 +896,9 @@
         "fraud": 4,
         "organisedcrimes": 645
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 31,
@@ -927,9 +927,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 531
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 32,
@@ -958,9 +958,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 539
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 33,
@@ -989,9 +989,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 490
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 34,
@@ -1020,9 +1020,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 403
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 35,
@@ -1051,9 +1051,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 552
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 36,
@@ -1082,9 +1082,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 585
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 37,
@@ -1113,9 +1113,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 465
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 38,
@@ -1144,9 +1144,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 458
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 39,
@@ -1175,9 +1175,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 498
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 40,
@@ -1206,9 +1206,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 609
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 41,
@@ -1237,9 +1237,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 669
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 42,
@@ -1268,9 +1268,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 475
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 43,
@@ -1299,9 +1299,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 488
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 44,
@@ -1330,9 +1330,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 732
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 45,
@@ -1361,9 +1361,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 499
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 46,
@@ -1392,9 +1392,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 561
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 47,
@@ -1423,9 +1423,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 493
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 48,
@@ -1454,9 +1454,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 508
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 49,
@@ -1485,9 +1485,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 568
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 50,
@@ -1516,9 +1516,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 567
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 51,
@@ -1547,9 +1547,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 591
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 52,
@@ -1572,9 +1572,9 @@
         "fraud": 10000,
         "organisedcrimes": 276
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 53,
@@ -1603,9 +1603,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 514
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 54,
@@ -1634,9 +1634,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 542
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 55,
@@ -1665,9 +1665,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 766
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 56,
@@ -1696,9 +1696,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 486
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 57,
@@ -1721,9 +1721,9 @@
         "fraud": 32384,
         "organisedcrimes": 61
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 58,
@@ -1752,9 +1752,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 681
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 59,
@@ -1783,9 +1783,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 513
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 60,
@@ -1814,9 +1814,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 466
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 61,
@@ -1839,9 +1839,9 @@
         "fraud": 12228,
         "organisedcrimes": 362
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 62,
@@ -1870,9 +1870,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 489
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 63,
@@ -1901,9 +1901,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 11
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 64,
@@ -1932,9 +1932,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 510
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 65,
@@ -1963,9 +1963,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 485
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 66,
@@ -1988,9 +1988,9 @@
         "fraud": 28852,
         "organisedcrimes": 210
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 67,
@@ -2019,9 +2019,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 480
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 68,
@@ -2050,9 +2050,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 510
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 69,
@@ -2081,9 +2081,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 521
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 70,
@@ -2112,9 +2112,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 607
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 71,
@@ -2143,9 +2143,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 492
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 72,
@@ -2174,9 +2174,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 455
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 73,
@@ -2205,9 +2205,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 432
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 74,
@@ -2236,9 +2236,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 541
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 75,
@@ -2267,9 +2267,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 351
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 76,
@@ -2298,9 +2298,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 520
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 77,
@@ -2329,9 +2329,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 505
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 78,
@@ -2360,9 +2360,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 509
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 79,
@@ -2391,9 +2391,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 482
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 80,
@@ -2422,9 +2422,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 479
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 81,
@@ -2453,9 +2453,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 474
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 82,
@@ -2484,9 +2484,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 428
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 83,
@@ -2509,9 +2509,9 @@
         "fraud": 9901,
         "organisedcrimes": 47
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 84,
@@ -2540,9 +2540,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 494
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 85,
@@ -2571,9 +2571,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 635
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 86,
@@ -2602,9 +2602,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 517
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 87,
@@ -2633,9 +2633,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 676
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 88,
@@ -2664,9 +2664,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 1094
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 89,
@@ -2695,9 +2695,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 527
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 90,
@@ -2726,9 +2726,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 513
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 91,
@@ -2757,9 +2757,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 503
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 92,
@@ -2788,9 +2788,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 699
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 93,
@@ -2819,9 +2819,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 478
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 94,
@@ -2850,9 +2850,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 409
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 95,
@@ -2881,9 +2881,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 505
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 96,
@@ -2912,9 +2912,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 489
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 97,
@@ -2943,9 +2943,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 489
       },
-      "rankDelta": null,
-      "offencesDelta": null,
-      "jailedDelta": null
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
     },
     {
       "rank": 98,
@@ -2974,12 +2974,105 @@
         "illegalproduction": 0,
         "organisedcrimes": 563
       },
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0
+    },
+    {
+      "rank": 99,
+      "id": 902946,
+      "name": "Silent-Dragon",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=902946",
+      "offences": 277775,
+      "jailed": 596,
+      "failedBusts": 140,
+      "peopleBusted": 4399,
+      "peopleBailed": 1651,
+      "bailFees": 844139357,
+      "crimesWithoutJail": 277179,
+      "adjusted": 277319,
+      "cleanRate": 0.9978543785437854,
+      "crimesPerJail": 466.0654362416107,
+      "breakdown": {
+        "vandalism": 22608,
+        "theft": 104895,
+        "counterfeiting": 82925,
+        "fraud": 37078,
+        "illicitservices": 11163,
+        "cybercrime": 19106,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 498
+      },
       "rankDelta": null,
       "offencesDelta": null,
       "jailedDelta": null
     },
     {
-      "rank": 99,
+      "rank": 100,
+      "id": 1637448,
+      "name": "Nightmare",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1637448",
+      "offences": 277832,
+      "jailed": 871,
+      "failedBusts": 272,
+      "peopleBusted": 2051,
+      "peopleBailed": 65,
+      "bailFees": 15479760,
+      "crimesWithoutJail": 276961,
+      "adjusted": 277233,
+      "cleanRate": 0.9968650119496675,
+      "crimesPerJail": 318.98048220436283,
+      "breakdown": {
+        "vandalism": 10660,
+        "theft": 53512,
+        "counterfeiting": 73326,
+        "fraud": 113536,
+        "illicitservices": 13081,
+        "cybercrime": 13717,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 486
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 101,
+      "id": 1455847,
+      "name": "Para",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1455847",
+      "offences": 278885,
+      "jailed": 2044,
+      "failedBusts": 1028,
+      "peopleBusted": 7199,
+      "peopleBailed": 534,
+      "bailFees": 52671574,
+      "crimesWithoutJail": 276841,
+      "adjusted": 277869,
+      "cleanRate": 0.9926708141348585,
+      "crimesPerJail": 136.4408023483366,
+      "breakdown": {
+        "vandalism": 39791,
+        "theft": 116766,
+        "counterfeiting": 22934,
+        "fraud": 61650,
+        "illicitservices": 23211,
+        "cybercrime": 14533,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 543
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 102,
       "id": 471591,
       "name": "Andyman",
       "level": 100,
@@ -3005,12 +3098,167 @@
         "illegalproduction": 0,
         "organisedcrimes": 439
       },
+      "rankDelta": -3,
+      "offencesDelta": 0,
+      "jailedDelta": 0
+    },
+    {
+      "rank": 103,
+      "id": 424017,
+      "name": "Ohadik",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=424017",
+      "offences": 276289,
+      "jailed": 1593,
+      "failedBusts": 445,
+      "peopleBusted": 8045,
+      "peopleBailed": 549,
+      "bailFees": 129049606,
+      "crimesWithoutJail": 274696,
+      "adjusted": 275141,
+      "cleanRate": 0.9942342981443344,
+      "crimesPerJail": 173.43942247332077,
+      "breakdown": {
+        "vandalism": 20474,
+        "theft": 101675,
+        "counterfeiting": 35075,
+        "fraud": 69277,
+        "illicitservices": 29702,
+        "cybercrime": 20086,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 506
+      },
       "rankDelta": null,
       "offencesDelta": null,
       "jailedDelta": null
     },
     {
-      "rank": 100,
+      "rank": 104,
+      "id": 383385,
+      "name": "psycotik",
+      "level": 80,
+      "profile": "https://www.torn.com/profiles.php?XID=383385",
+      "offences": 274215,
+      "jailed": 1214,
+      "failedBusts": 249,
+      "peopleBusted": 2355,
+      "peopleBailed": 55,
+      "bailFees": 138180833,
+      "crimesWithoutJail": 273001,
+      "adjusted": 273250,
+      "cleanRate": 0.9955728169502033,
+      "crimesPerJail": 225.87726523887974,
+      "breakdown": {
+        "vandalism": 17864,
+        "theft": 162710,
+        "counterfeiting": 15297,
+        "fraud": 54768,
+        "illicitservices": 10716,
+        "cybercrime": 12860,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 454
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 105,
+      "id": 154044,
+      "name": "Str_Madman",
+      "level": 76,
+      "profile": "https://www.torn.com/profiles.php?XID=154044",
+      "offences": 273964,
+      "jailed": 1046,
+      "failedBusts": 191,
+      "peopleBusted": 1028,
+      "peopleBailed": 558,
+      "bailFees": 54274941,
+      "crimesWithoutJail": 272918,
+      "adjusted": 273109,
+      "cleanRate": 0.9961819801141756,
+      "crimesPerJail": 261.91586998087956,
+      "breakdown": {
+        "vandalism": 25789,
+        "theft": 101490,
+        "counterfeiting": 38534,
+        "fraud": 63665,
+        "illicitservices": 21479,
+        "cybercrime": 23007,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 533
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 106,
+      "id": 107444,
+      "name": "Westend",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=107444",
+      "offences": 276219,
+      "jailed": 3377,
+      "failedBusts": 2114,
+      "peopleBusted": 15770,
+      "peopleBailed": 62,
+      "bailFees": 58043832,
+      "crimesWithoutJail": 272842,
+      "adjusted": 274956,
+      "cleanRate": 0.9877741936651715,
+      "crimesPerJail": 81.79419603198104,
+      "breakdown": {
+        "vandalism": 16066,
+        "theft": 104171,
+        "counterfeiting": 35355,
+        "fraud": 78666,
+        "illicitservices": 22489,
+        "cybercrime": 19472,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 521
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 107,
+      "id": 1583290,
+      "name": "Green_Revolver",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1583290",
+      "offences": 275970,
+      "jailed": 3161,
+      "failedBusts": 2166,
+      "peopleBusted": 10177,
+      "peopleBailed": 1439,
+      "bailFees": 687291845,
+      "crimesWithoutJail": 272809,
+      "adjusted": 274975,
+      "cleanRate": 0.9885458564336703,
+      "crimesPerJail": 87.30465042708003,
+      "breakdown": {
+        "vandalism": 41453,
+        "theft": 72207,
+        "counterfeiting": 20336,
+        "fraud": 58489,
+        "illicitservices": 27038,
+        "cybercrime": 56447,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 506
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 108,
       "id": 424998,
       "name": "UBIK",
       "level": 100,
@@ -3035,6 +3283,2846 @@
         "extortion": 0,
         "illegalproduction": 0,
         "organisedcrimes": 423
+      },
+      "rankDelta": -8,
+      "offencesDelta": 0,
+      "jailedDelta": 0
+    },
+    {
+      "rank": 109,
+      "id": 1636201,
+      "name": "CloudJumper",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1636201",
+      "offences": 273067,
+      "jailed": 2341,
+      "failedBusts": 1500,
+      "peopleBusted": 10000,
+      "peopleBailed": 594,
+      "bailFees": 70098844,
+      "crimesWithoutJail": 270726,
+      "adjusted": 272226,
+      "cleanRate": 0.9914270124181978,
+      "crimesPerJail": 116.6454506621102,
+      "breakdown": {
+        "vandalism": 17936,
+        "theft": 89460,
+        "counterfeiting": 25426,
+        "fraud": 100181,
+        "illicitservices": 22099,
+        "cybercrime": 17965,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 508
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 110,
+      "id": 174660,
+      "name": "MaLaB",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=174660",
+      "offences": 271769,
+      "jailed": 1911,
+      "failedBusts": 753,
+      "peopleBusted": 5271,
+      "peopleBailed": 507,
+      "bailFees": 78660999,
+      "crimesWithoutJail": 269858,
+      "adjusted": 270611,
+      "cleanRate": 0.9929682929252417,
+      "crimesPerJail": 142.21297749869177,
+      "breakdown": {
+        "vandalism": 17996,
+        "theft": 109998,
+        "counterfeiting": 15983,
+        "fraud": 70829,
+        "illicitservices": 14118,
+        "cybercrime": 42845,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 403
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 111,
+      "id": 15699,
+      "name": "L4suicide",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=15699",
+      "offences": 274296,
+      "jailed": 5108,
+      "failedBusts": 2579,
+      "peopleBusted": 10669,
+      "peopleBailed": 554,
+      "bailFees": 67783800,
+      "crimesWithoutJail": 269188,
+      "adjusted": 271767,
+      "cleanRate": 0.9813777816665208,
+      "crimesPerJail": 53.69929522317933,
+      "breakdown": {
+        "vandalism": 19550,
+        "theft": 100625,
+        "counterfeiting": 18555,
+        "fraud": 57350,
+        "illicitservices": 22477,
+        "cybercrime": 55739,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 544
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 112,
+      "id": 1557404,
+      "name": "KPCSlor",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1557404",
+      "offences": 271121,
+      "jailed": 1961,
+      "failedBusts": 1200,
+      "peopleBusted": 10140,
+      "peopleBailed": 512,
+      "bailFees": 25915102,
+      "crimesWithoutJail": 269160,
+      "adjusted": 270360,
+      "cleanRate": 0.9927670671028803,
+      "crimesPerJail": 138.25650178480367,
+      "breakdown": {
+        "vandalism": 27707,
+        "theft": 76104,
+        "counterfeiting": 39837,
+        "fraud": 73003,
+        "illicitservices": 22020,
+        "cybercrime": 32450,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 577
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 113,
+      "id": 779368,
+      "name": "ShuKa",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=779368",
+      "offences": 271056,
+      "jailed": 2153,
+      "failedBusts": 843,
+      "peopleBusted": 8569,
+      "peopleBailed": 547,
+      "bailFees": 82482793,
+      "crimesWithoutJail": 268903,
+      "adjusted": 269746,
+      "cleanRate": 0.9920569919131103,
+      "crimesPerJail": 125.89688806316768,
+      "breakdown": {
+        "vandalism": 37642,
+        "theft": 89924,
+        "counterfeiting": 13480,
+        "fraud": 70474,
+        "illicitservices": 21445,
+        "cybercrime": 38091,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 506
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 114,
+      "id": 1578924,
+      "name": "flowerpot",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1578924",
+      "offences": 271673,
+      "jailed": 2919,
+      "failedBusts": 596,
+      "peopleBusted": 10938,
+      "peopleBailed": 926,
+      "bailFees": 407803439,
+      "crimesWithoutJail": 268754,
+      "adjusted": 269350,
+      "cleanRate": 0.9892554652100135,
+      "crimesPerJail": 93.07057211373758,
+      "breakdown": {
+        "vandalism": 17919,
+        "theft": 63133,
+        "counterfeiting": 137345,
+        "fraud": 32482,
+        "illicitservices": 10016,
+        "cybercrime": 10778,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 500
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 115,
+      "id": 1531835,
+      "name": "Jammed",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1531835",
+      "offences": 269417,
+      "jailed": 1662,
+      "failedBusts": 1247,
+      "peopleBusted": 7346,
+      "peopleBailed": 178,
+      "bailFees": 94977199,
+      "crimesWithoutJail": 267755,
+      "adjusted": 269002,
+      "cleanRate": 0.9938311242423455,
+      "crimesPerJail": 162.10409145607701,
+      "breakdown": {
+        "vandalism": 20732,
+        "theft": 161134,
+        "counterfeiting": 11431,
+        "fraud": 56707,
+        "illicitservices": 5040,
+        "cybercrime": 14373,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 539
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 116,
+      "id": 67340,
+      "name": "Mickey",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=67340",
+      "offences": 270684,
+      "jailed": 3453,
+      "failedBusts": 1252,
+      "peopleBusted": 10003,
+      "peopleBailed": 543,
+      "bailFees": 36255509,
+      "crimesWithoutJail": 267231,
+      "adjusted": 268483,
+      "cleanRate": 0.9872434277607838,
+      "crimesPerJail": 78.39096437880104,
+      "breakdown": {
+        "vandalism": 36795,
+        "theft": 89862,
+        "counterfeiting": 69469,
+        "fraud": 36188,
+        "illicitservices": 11626,
+        "cybercrime": 26744,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 522
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 117,
+      "id": 904573,
+      "name": "Delyrium",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=904573",
+      "offences": 269000,
+      "jailed": 1910,
+      "failedBusts": 1138,
+      "peopleBusted": 4025,
+      "peopleBailed": 905,
+      "bailFees": 187599413,
+      "crimesWithoutJail": 267090,
+      "adjusted": 268228,
+      "cleanRate": 0.9928996282527881,
+      "crimesPerJail": 140.83769633507853,
+      "breakdown": {
+        "vandalism": 23996,
+        "theft": 131990,
+        "counterfeiting": 12998,
+        "fraud": 72916,
+        "illicitservices": 1376,
+        "cybercrime": 25724,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 474
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 118,
+      "id": 236947,
+      "name": "Munnu",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=236947",
+      "offences": 268994,
+      "jailed": 2105,
+      "failedBusts": 810,
+      "peopleBusted": 18066,
+      "peopleBailed": 514,
+      "bailFees": 38633353,
+      "crimesWithoutJail": 266889,
+      "adjusted": 267699,
+      "cleanRate": 0.992174546644163,
+      "crimesPerJail": 127.78812351543942,
+      "breakdown": {
+        "vandalism": 16559,
+        "theft": 166757,
+        "counterfeiting": 18821,
+        "fraud": 33238,
+        "illicitservices": 12358,
+        "cybercrime": 21261,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 603
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 119,
+      "id": 1097863,
+      "name": "Poleslider",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1097863",
+      "offences": 271090,
+      "jailed": 4699,
+      "failedBusts": 2078,
+      "peopleBusted": 9610,
+      "peopleBailed": 517,
+      "bailFees": 38700008,
+      "crimesWithoutJail": 266391,
+      "adjusted": 268469,
+      "cleanRate": 0.9826662731934044,
+      "crimesPerJail": 57.69099808469887,
+      "breakdown": {
+        "vandalism": 22638,
+        "theft": 114565,
+        "counterfeiting": 53623,
+        "fraud": 37381,
+        "illicitservices": 20994,
+        "cybercrime": 21889,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 654
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 120,
+      "id": 122870,
+      "name": "Tonk",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=122870",
+      "offences": 269695,
+      "jailed": 3980,
+      "failedBusts": 1776,
+      "peopleBusted": 17501,
+      "peopleBailed": 521,
+      "bailFees": 30815758,
+      "crimesWithoutJail": 265715,
+      "adjusted": 267491,
+      "cleanRate": 0.985242588850368,
+      "crimesPerJail": 67.76256281407035,
+      "breakdown": {
+        "vandalism": 24373,
+        "theft": 81632,
+        "counterfeiting": 20135,
+        "fraud": 85704,
+        "illicitservices": 23551,
+        "cybercrime": 34300,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 551
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 121,
+      "id": 27581,
+      "name": "Hell_Fire",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=27581",
+      "offences": 267968,
+      "jailed": 2430,
+      "failedBusts": 794,
+      "peopleBusted": 8782,
+      "peopleBailed": 574,
+      "bailFees": 18717610,
+      "crimesWithoutJail": 265538,
+      "adjusted": 266332,
+      "cleanRate": 0.9909317530451397,
+      "crimesPerJail": 110.27489711934156,
+      "breakdown": {
+        "vandalism": 31735,
+        "theft": 72099,
+        "counterfeiting": 16422,
+        "fraud": 107051,
+        "illicitservices": 21856,
+        "cybercrime": 18805,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 525
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 122,
+      "id": 496062,
+      "name": "TED",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=496062",
+      "offences": 269586,
+      "jailed": 4400,
+      "failedBusts": 3110,
+      "peopleBusted": 11295,
+      "peopleBailed": 997,
+      "bailFees": 186153230,
+      "crimesWithoutJail": 265186,
+      "adjusted": 268296,
+      "cleanRate": 0.9836786776761405,
+      "crimesPerJail": 61.26954545454546,
+      "breakdown": {
+        "vandalism": 21797,
+        "theft": 154617,
+        "counterfeiting": 23022,
+        "fraud": 35357,
+        "illicitservices": 21044,
+        "cybercrime": 13749,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 486
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 123,
+      "id": 944515,
+      "name": "Private",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=944515",
+      "offences": 265703,
+      "jailed": 1259,
+      "failedBusts": 453,
+      "peopleBusted": 6621,
+      "peopleBailed": 501,
+      "bailFees": 24007482,
+      "crimesWithoutJail": 264444,
+      "adjusted": 264897,
+      "cleanRate": 0.9952616267034998,
+      "crimesPerJail": 211.04289118347896,
+      "breakdown": {
+        "vandalism": 54600,
+        "theft": 80060,
+        "counterfeiting": 21744,
+        "fraud": 52756,
+        "illicitservices": 21232,
+        "cybercrime": 35311,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 489
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 124,
+      "id": 1187574,
+      "name": "S-I-S",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1187574",
+      "offences": 267638,
+      "jailed": 3941,
+      "failedBusts": 2852,
+      "peopleBusted": 11926,
+      "peopleBailed": 567,
+      "bailFees": 118646728,
+      "crimesWithoutJail": 263697,
+      "adjusted": 266549,
+      "cleanRate": 0.9852748862269185,
+      "crimesPerJail": 67.91119005328596,
+      "breakdown": {
+        "vandalism": 29446,
+        "theft": 79920,
+        "counterfeiting": 25292,
+        "fraud": 75319,
+        "illicitservices": 30150,
+        "cybercrime": 27511,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 529
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 125,
+      "id": 1381291,
+      "name": "ARMOUR",
+      "level": 79,
+      "profile": "https://www.torn.com/profiles.php?XID=1381291",
+      "offences": 267282,
+      "jailed": 3783,
+      "failedBusts": 2317,
+      "peopleBusted": 7939,
+      "peopleBailed": 507,
+      "bailFees": 41509114,
+      "crimesWithoutJail": 263499,
+      "adjusted": 265816,
+      "cleanRate": 0.9858464094102858,
+      "crimesPerJail": 70.65344964314036,
+      "breakdown": {
+        "vandalism": 56356,
+        "theft": 105196,
+        "counterfeiting": 19387,
+        "fraud": 46441,
+        "illicitservices": 24002,
+        "cybercrime": 15900,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 556
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 126,
+      "id": 130919,
+      "name": "-KC",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=130919",
+      "offences": 265082,
+      "jailed": 1827,
+      "failedBusts": 507,
+      "peopleBusted": 4777,
+      "peopleBailed": 591,
+      "bailFees": 12957214,
+      "crimesWithoutJail": 263255,
+      "adjusted": 263762,
+      "cleanRate": 0.9931077930602606,
+      "crimesPerJail": 145.09140667761358,
+      "breakdown": {
+        "theft": 91995,
+        "fraud": 19633,
+        "organisedcrimes": 234
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 127,
+      "id": 794548,
+      "name": "Evil_Hamster",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=794548",
+      "offences": 266394,
+      "jailed": 3318,
+      "failedBusts": 1966,
+      "peopleBusted": 10024,
+      "peopleBailed": 1917,
+      "bailFees": 1073147953,
+      "crimesWithoutJail": 263076,
+      "adjusted": 265042,
+      "cleanRate": 0.9875447645217235,
+      "crimesPerJail": 80.2875226039783,
+      "breakdown": {
+        "vandalism": 63971,
+        "theft": 95108,
+        "counterfeiting": 16246,
+        "fraud": 66205,
+        "illicitservices": 11003,
+        "cybercrime": 13861,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 499
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 128,
+      "id": 459981,
+      "name": "Solaris",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=459981",
+      "offences": 265495,
+      "jailed": 2429,
+      "failedBusts": 1375,
+      "peopleBusted": 14348,
+      "peopleBailed": 735,
+      "bailFees": 92627119,
+      "crimesWithoutJail": 263066,
+      "adjusted": 264441,
+      "cleanRate": 0.9908510518088853,
+      "crimesPerJail": 109.30218196788802,
+      "breakdown": {
+        "vandalism": 54489,
+        "theft": 77284,
+        "counterfeiting": 24143,
+        "fraud": 51487,
+        "illicitservices": 25231,
+        "cybercrime": 32861,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 499
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 129,
+      "id": 304285,
+      "name": "dvatt",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=304285",
+      "offences": 266523,
+      "jailed": 3666,
+      "failedBusts": 852,
+      "peopleBusted": 9982,
+      "peopleBailed": 73,
+      "bailFees": 64996276,
+      "crimesWithoutJail": 262857,
+      "adjusted": 263709,
+      "cleanRate": 0.9862450895419907,
+      "crimesPerJail": 72.7013093289689,
+      "breakdown": {
+        "vandalism": 33405,
+        "theft": 113956,
+        "counterfeiting": 15130,
+        "fraud": 73407,
+        "illicitservices": 15870,
+        "cybercrime": 14755,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 491
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 130,
+      "id": 42179,
+      "name": "A_B34R",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=42179",
+      "offences": 265026,
+      "jailed": 2543,
+      "failedBusts": 1085,
+      "peopleBusted": 10511,
+      "peopleBailed": 502,
+      "bailFees": 20021609,
+      "crimesWithoutJail": 262483,
+      "adjusted": 263568,
+      "cleanRate": 0.9904047150090934,
+      "crimesPerJail": 104.2178529296107,
+      "breakdown": {
+        "vandalism": 36623,
+        "theft": 76267,
+        "counterfeiting": 13575,
+        "fraud": 80382,
+        "illicitservices": 23333,
+        "cybercrime": 34846,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 527
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 131,
+      "id": 651055,
+      "name": "KillerKlown",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=651055",
+      "offences": 264044,
+      "jailed": 1726,
+      "failedBusts": 168,
+      "peopleBusted": 1500,
+      "peopleBailed": 247,
+      "bailFees": 53731833,
+      "crimesWithoutJail": 262318,
+      "adjusted": 262486,
+      "cleanRate": 0.9934632106770084,
+      "crimesPerJail": 152.9803012746234,
+      "breakdown": {
+        "vandalism": 19593,
+        "theft": 55096,
+        "counterfeiting": 14886,
+        "fraud": 107024,
+        "illicitservices": 21593,
+        "cybercrime": 45852,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 515
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 132,
+      "id": 216599,
+      "name": "Giphy",
+      "level": 40,
+      "profile": "https://www.torn.com/profiles.php?XID=216599",
+      "offences": 262864,
+      "jailed": 863,
+      "failedBusts": 316,
+      "peopleBusted": 3525,
+      "peopleBailed": 506,
+      "bailFees": 16192700,
+      "crimesWithoutJail": 262001,
+      "adjusted": 262317,
+      "cleanRate": 0.9967169334713007,
+      "crimesPerJail": 304.5932792584009,
+      "breakdown": {
+        "vandalism": 58574,
+        "theft": 65131,
+        "counterfeiting": 15334,
+        "fraud": 76236,
+        "illicitservices": 12078,
+        "cybercrime": 35511,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 527
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 133,
+      "id": 663075,
+      "name": "Adversary",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=663075",
+      "offences": 265430,
+      "jailed": 3444,
+      "failedBusts": 1836,
+      "peopleBusted": 9689,
+      "peopleBailed": 401,
+      "bailFees": 33888606,
+      "crimesWithoutJail": 261986,
+      "adjusted": 263822,
+      "cleanRate": 0.987024827638172,
+      "crimesPerJail": 77.07026713124274,
+      "breakdown": {
+        "vandalism": 22446,
+        "theft": 121021,
+        "counterfeiting": 21355,
+        "fraud": 56154,
+        "illicitservices": 20850,
+        "cybercrime": 23604,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 476
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 134,
+      "id": 784338,
+      "name": "Crystalz",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=784338",
+      "offences": 264764,
+      "jailed": 2956,
+      "failedBusts": 1790,
+      "peopleBusted": 18715,
+      "peopleBailed": 1683,
+      "bailFees": 93336310,
+      "crimesWithoutJail": 261808,
+      "adjusted": 263598,
+      "cleanRate": 0.9888353401519844,
+      "crimesPerJail": 89.56833558863329,
+      "breakdown": {
+        "vandalism": 23154,
+        "theft": 125561,
+        "counterfeiting": 15794,
+        "fraud": 52913,
+        "illicitservices": 24676,
+        "cybercrime": 22666,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 522
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 135,
+      "id": 1211375,
+      "name": "TerraZone",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1211375",
+      "offences": 262273,
+      "jailed": 684,
+      "failedBusts": 137,
+      "peopleBusted": 4595,
+      "peopleBailed": 502,
+      "bailFees": 53674848,
+      "crimesWithoutJail": 261589,
+      "adjusted": 261726,
+      "cleanRate": 0.9973920304415628,
+      "crimesPerJail": 383.4400584795322,
+      "breakdown": {
+        "vandalism": 55644,
+        "theft": 116463,
+        "counterfeiting": 17397,
+        "fraud": 46521,
+        "illicitservices": 12893,
+        "cybercrime": 13355,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 571
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 136,
+      "id": 1147611,
+      "name": "HT-Tittentei",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1147611",
+      "offences": 263513,
+      "jailed": 1930,
+      "failedBusts": 861,
+      "peopleBusted": 10041,
+      "peopleBailed": 553,
+      "bailFees": 61058036,
+      "crimesWithoutJail": 261583,
+      "adjusted": 262444,
+      "cleanRate": 0.9926758831632595,
+      "crimesPerJail": 136.53523316062177,
+      "breakdown": {
+        "vandalism": 19888,
+        "theft": 165602,
+        "counterfeiting": 15490,
+        "fraud": 30205,
+        "illicitservices": 11578,
+        "cybercrime": 20750,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 513
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 137,
+      "id": 906148,
+      "name": "Yukio",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=906148",
+      "offences": 263603,
+      "jailed": 2982,
+      "failedBusts": 1604,
+      "peopleBusted": 10070,
+      "peopleBailed": 508,
+      "bailFees": 161963063,
+      "crimesWithoutJail": 260621,
+      "adjusted": 262225,
+      "cleanRate": 0.9886875339051528,
+      "crimesPerJail": 88.39805499664655,
+      "breakdown": {
+        "vandalism": 28037,
+        "theft": 112400,
+        "counterfeiting": 26183,
+        "fraud": 33615,
+        "illicitservices": 22210,
+        "cybercrime": 41158,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 507
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 138,
+      "id": 923382,
+      "name": "CPrinceC",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=923382",
+      "offences": 263029,
+      "jailed": 2753,
+      "failedBusts": 1808,
+      "peopleBusted": 8676,
+      "peopleBailed": 678,
+      "bailFees": 272258641,
+      "crimesWithoutJail": 260276,
+      "adjusted": 262084,
+      "cleanRate": 0.9895334734953181,
+      "crimesPerJail": 95.5426807119506,
+      "breakdown": {
+        "vandalism": 26654,
+        "theft": 54790,
+        "counterfeiting": 120601,
+        "fraud": 33844,
+        "illicitservices": 15058,
+        "cybercrime": 12082,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 499
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 139,
+      "id": 210720,
+      "name": "MrHat",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=210720",
+      "offences": 261732,
+      "jailed": 1714,
+      "failedBusts": 676,
+      "peopleBusted": 12478,
+      "peopleBailed": 500,
+      "bailFees": 22120463,
+      "crimesWithoutJail": 260018,
+      "adjusted": 260694,
+      "cleanRate": 0.9934513166139409,
+      "crimesPerJail": 152.7024504084014,
+      "breakdown": {
+        "vandalism": 70192,
+        "theft": 55245,
+        "counterfeiting": 13457,
+        "fraud": 90744,
+        "illicitservices": 13481,
+        "cybercrime": 18613,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 438
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 140,
+      "id": 14297,
+      "name": "-Atlas-",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=14297",
+      "offences": 262552,
+      "jailed": 2739,
+      "failedBusts": 1529,
+      "peopleBusted": 7933,
+      "peopleBailed": 590,
+      "bailFees": 94728350,
+      "crimesWithoutJail": 259813,
+      "adjusted": 261342,
+      "cleanRate": 0.9895677808586489,
+      "crimesPerJail": 95.85688207374955,
+      "breakdown": {
+        "vandalism": 35978,
+        "theft": 97009,
+        "counterfeiting": 22084,
+        "fraud": 71344,
+        "illicitservices": 11760,
+        "cybercrime": 24377,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 532
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 141,
+      "id": 1525609,
+      "name": "RefleX_",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1525609",
+      "offences": 260842,
+      "jailed": 1103,
+      "failedBusts": 514,
+      "peopleBusted": 10276,
+      "peopleBailed": 510,
+      "bailFees": 51575373,
+      "crimesWithoutJail": 259739,
+      "adjusted": 260253,
+      "cleanRate": 0.9957713865098412,
+      "crimesPerJail": 236.48413417951042,
+      "breakdown": {
+        "vandalism": 44349,
+        "theft": 79282,
+        "counterfeiting": 25247,
+        "fraud": 59560,
+        "illicitservices": 17933,
+        "cybercrime": 34471,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 518
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 142,
+      "id": 2036317,
+      "name": "JackScott",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=2036317",
+      "offences": 260582,
+      "jailed": 902,
+      "failedBusts": 225,
+      "peopleBusted": 10716,
+      "peopleBailed": 500,
+      "bailFees": 22810331,
+      "crimesWithoutJail": 259680,
+      "adjusted": 259905,
+      "cleanRate": 0.9965385176259296,
+      "crimesPerJail": 288.89356984478934,
+      "breakdown": {
+        "vandalism": 16860,
+        "theft": 49420,
+        "counterfeiting": 15725,
+        "fraud": 148815,
+        "illicitservices": 14344,
+        "cybercrime": 15418,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 541
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 143,
+      "id": 169777,
+      "name": "daCampa",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=169777",
+      "offences": 263728,
+      "jailed": 4240,
+      "failedBusts": 843,
+      "peopleBusted": 4886,
+      "peopleBailed": 516,
+      "bailFees": 40352683,
+      "crimesWithoutJail": 259488,
+      "adjusted": 260331,
+      "cleanRate": 0.9839228295819936,
+      "crimesPerJail": 62.2,
+      "breakdown": {
+        "vandalism": 21932,
+        "theft": 69907,
+        "counterfeiting": 16378,
+        "fraud": 111346,
+        "illicitservices": 21897,
+        "cybercrime": 22268,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 450
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 144,
+      "id": 28825,
+      "name": "Belgarath",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=28825",
+      "offences": 264119,
+      "jailed": 4702,
+      "failedBusts": 3460,
+      "peopleBusted": 20939,
+      "peopleBailed": 1627,
+      "bailFees": 425974853,
+      "crimesWithoutJail": 259417,
+      "adjusted": 262877,
+      "cleanRate": 0.9821974185878335,
+      "crimesPerJail": 56.171629094002554,
+      "breakdown": {
+        "vandalism": 17330,
+        "theft": 121226,
+        "counterfeiting": 25387,
+        "fraud": 69150,
+        "illicitservices": 16482,
+        "cybercrime": 14544,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 472
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 145,
+      "id": 776,
+      "name": "IceBlueFire",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=776",
+      "offences": 260804,
+      "jailed": 1467,
+      "failedBusts": 427,
+      "peopleBusted": 7893,
+      "peopleBailed": 546,
+      "bailFees": 45739971,
+      "crimesWithoutJail": 259337,
+      "adjusted": 259764,
+      "cleanRate": 0.9943750862716829,
+      "crimesPerJail": 177.7805044308112,
+      "breakdown": {
+        "vandalism": 44442,
+        "theft": 66627,
+        "counterfeiting": 27387,
+        "fraud": 66220,
+        "illicitservices": 27895,
+        "cybercrime": 28233,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 445
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 146,
+      "id": 1172344,
+      "name": "loonie",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1172344",
+      "offences": 261357,
+      "jailed": 2306,
+      "failedBusts": 583,
+      "peopleBusted": 1999,
+      "peopleBailed": 348,
+      "bailFees": 129935824,
+      "crimesWithoutJail": 259051,
+      "adjusted": 259634,
+      "cleanRate": 0.9911768194461981,
+      "crimesPerJail": 113.33781439722463,
+      "breakdown": {
+        "vandalism": 25193,
+        "theft": 111505,
+        "counterfeiting": 15446,
+        "fraud": 55844,
+        "illicitservices": 26772,
+        "cybercrime": 26597,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 504
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 147,
+      "id": 363281,
+      "name": "goobs",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=363281",
+      "offences": 261970,
+      "jailed": 3351,
+      "failedBusts": 1772,
+      "peopleBusted": 10015,
+      "peopleBailed": 500,
+      "bailFees": 29807428,
+      "crimesWithoutJail": 258619,
+      "adjusted": 260391,
+      "cleanRate": 0.9872084589838531,
+      "crimesPerJail": 78.17666368248284,
+      "breakdown": {
+        "vandalism": 32378,
+        "theft": 127042,
+        "counterfeiting": 20527,
+        "fraud": 36186,
+        "illicitservices": 22374,
+        "cybercrime": 23463,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 522
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 148,
+      "id": 129990,
+      "name": "King_David",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=129990",
+      "offences": 260210,
+      "jailed": 1604,
+      "failedBusts": 580,
+      "peopleBusted": 4991,
+      "peopleBailed": 570,
+      "bailFees": 70973748,
+      "crimesWithoutJail": 258606,
+      "adjusted": 259186,
+      "cleanRate": 0.9938357480496522,
+      "crimesPerJail": 162.22568578553617,
+      "breakdown": {
+        "vandalism": 4675,
+        "theft": 167207,
+        "counterfeiting": 15912,
+        "fraud": 54223,
+        "illicitservices": 3062,
+        "cybercrime": 15131,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 361
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 149,
+      "id": 1399159,
+      "name": "CRaZyGMaMa",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1399159",
+      "offences": 260158,
+      "jailed": 1701,
+      "failedBusts": 758,
+      "peopleBusted": 4894,
+      "peopleBailed": 439,
+      "bailFees": 249591338,
+      "crimesWithoutJail": 258457,
+      "adjusted": 259215,
+      "cleanRate": 0.9934616656032104,
+      "crimesPerJail": 152.94415049970607,
+      "breakdown": {
+        "vandalism": 33867,
+        "theft": 78433,
+        "counterfeiting": 24840,
+        "fraud": 78774,
+        "illicitservices": 13186,
+        "cybercrime": 31058,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 577
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 150,
+      "id": 131289,
+      "name": "MIA",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=131289",
+      "offences": 261834,
+      "jailed": 3939,
+      "failedBusts": 1772,
+      "peopleBusted": 12613,
+      "peopleBailed": 505,
+      "bailFees": 24655623,
+      "crimesWithoutJail": 257895,
+      "adjusted": 259667,
+      "cleanRate": 0.9849561172345838,
+      "crimesPerJail": 66.47220106626047,
+      "breakdown": {
+        "vandalism": 36069,
+        "theft": 71617,
+        "counterfeiting": 27483,
+        "fraud": 65538,
+        "illicitservices": 24221,
+        "cybercrime": 36906,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 530
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 151,
+      "id": 220855,
+      "name": "kardel",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=220855",
+      "offences": 258274,
+      "jailed": 928,
+      "failedBusts": 247,
+      "peopleBusted": 3939,
+      "peopleBailed": 263,
+      "bailFees": 12105336,
+      "crimesWithoutJail": 257346,
+      "adjusted": 257593,
+      "cleanRate": 0.9964069166853806,
+      "crimesPerJail": 278.3125,
+      "breakdown": {
+        "vandalism": 17941,
+        "theft": 62989,
+        "counterfeiting": 14155,
+        "fraud": 133452,
+        "illicitservices": 12061,
+        "cybercrime": 17676,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 482
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 152,
+      "id": 2305281,
+      "name": "Loona",
+      "level": 15,
+      "profile": "https://www.torn.com/profiles.php?XID=2305281",
+      "offences": 258186,
+      "jailed": 928,
+      "failedBusts": 377,
+      "peopleBusted": 8,
+      "peopleBailed": 1,
+      "bailFees": 1608000,
+      "crimesWithoutJail": 257258,
+      "adjusted": 257635,
+      "cleanRate": 0.9964056920204813,
+      "crimesPerJail": 278.2176724137931,
+      "breakdown": {
+        "vandalism": 18449,
+        "theft": 68707,
+        "counterfeiting": 15579,
+        "fraud": 119610,
+        "illicitservices": 11693,
+        "cybercrime": 24148,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 398
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 153,
+      "id": 2200729,
+      "name": "Starlord",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=2200729",
+      "offences": 257912,
+      "jailed": 931,
+      "failedBusts": 444,
+      "peopleBusted": 4517,
+      "peopleBailed": 503,
+      "bailFees": 326375594,
+      "crimesWithoutJail": 256981,
+      "adjusted": 257425,
+      "cleanRate": 0.996390241632805,
+      "crimesPerJail": 277.0268528464017,
+      "breakdown": {
+        "vandalism": 19654,
+        "theft": 71566,
+        "counterfeiting": 96689,
+        "fraud": 22986,
+        "illicitservices": 21103,
+        "cybercrime": 25914,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 538
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 154,
+      "id": 463722,
+      "name": "Dr-Warsein",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=463722",
+      "offences": 260392,
+      "jailed": 3450,
+      "failedBusts": 1686,
+      "peopleBusted": 10952,
+      "peopleBailed": 528,
+      "bailFees": 25910190,
+      "crimesWithoutJail": 256942,
+      "adjusted": 258628,
+      "cleanRate": 0.9867507450305693,
+      "crimesPerJail": 75.47594202898551,
+      "breakdown": {
+        "vandalism": 32427,
+        "theft": 78816,
+        "counterfeiting": 15882,
+        "fraud": 65278,
+        "illicitservices": 24014,
+        "cybercrime": 43975,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 522
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 155,
+      "id": 279616,
+      "name": "WhoDaresWins",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=279616",
+      "offences": 258753,
+      "jailed": 1813,
+      "failedBusts": 913,
+      "peopleBusted": 10239,
+      "peopleBailed": 540,
+      "bailFees": 59554645,
+      "crimesWithoutJail": 256940,
+      "adjusted": 257853,
+      "cleanRate": 0.9929933179518692,
+      "crimesPerJail": 142.72090457804742,
+      "breakdown": {
+        "vandalism": 26187,
+        "theft": 83497,
+        "counterfeiting": 19205,
+        "fraud": 86478,
+        "illicitservices": 21126,
+        "cybercrime": 22260,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 469
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 156,
+      "id": 1626270,
+      "name": "mortisult",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1626270",
+      "offences": 258046,
+      "jailed": 1324,
+      "failedBusts": 503,
+      "peopleBusted": 10258,
+      "peopleBailed": 533,
+      "bailFees": 28209903,
+      "crimesWithoutJail": 256722,
+      "adjusted": 257225,
+      "cleanRate": 0.994869131860211,
+      "crimesPerJail": 194.8987915407855,
+      "breakdown": {
+        "vandalism": 48451,
+        "theft": 71295,
+        "counterfeiting": 22048,
+        "fraud": 57905,
+        "illicitservices": 25978,
+        "cybercrime": 32369,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 543
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 157,
+      "id": 379891,
+      "name": "Ulung_PL",
+      "level": 17,
+      "profile": "https://www.torn.com/profiles.php?XID=379891",
+      "offences": 258181,
+      "jailed": 1587,
+      "failedBusts": 556,
+      "peopleBusted": 1800,
+      "peopleBailed": 505,
+      "bailFees": 28376462,
+      "crimesWithoutJail": 256594,
+      "adjusted": 257150,
+      "cleanRate": 0.9938531495346288,
+      "crimesPerJail": 162.68494013862633,
+      "breakdown": {
+        "vandalism": 28191,
+        "theft": 63021,
+        "counterfeiting": 15855,
+        "fraud": 107080,
+        "illicitservices": 22537,
+        "cybercrime": 21497,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 572
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 158,
+      "id": 172806,
+      "name": "weebl",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=172806",
+      "offences": 266048,
+      "jailed": 9747,
+      "failedBusts": 7221,
+      "peopleBusted": 22406,
+      "peopleBailed": 104,
+      "bailFees": 31260038,
+      "crimesWithoutJail": 256301,
+      "adjusted": 263522,
+      "cleanRate": 0.963363753909069,
+      "crimesPerJail": 27.295372935262133,
+      "breakdown": {
+        "vandalism": 18668,
+        "theft": 117666,
+        "counterfeiting": 14784,
+        "fraud": 77105,
+        "illicitservices": 14538,
+        "cybercrime": 23287,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 521
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 159,
+      "id": 1586277,
+      "name": "B1inK",
+      "level": 41,
+      "profile": "https://www.torn.com/profiles.php?XID=1586277",
+      "offences": 256889,
+      "jailed": 921,
+      "failedBusts": 581,
+      "peopleBusted": 2796,
+      "peopleBailed": 505,
+      "bailFees": 52571717,
+      "crimesWithoutJail": 255968,
+      "adjusted": 256549,
+      "cleanRate": 0.996414793938238,
+      "crimesPerJail": 278.9239956568947,
+      "breakdown": {
+        "vandalism": 64198,
+        "theft": 45305,
+        "counterfeiting": 26702,
+        "fraud": 91469,
+        "illicitservices": 12678,
+        "cybercrime": 16537,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 551
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 160,
+      "id": 227224,
+      "name": "scooooter",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=227224",
+      "offences": 260545,
+      "jailed": 4611,
+      "failedBusts": 2470,
+      "peopleBusted": 16842,
+      "peopleBailed": 506,
+      "bailFees": 54837362,
+      "crimesWithoutJail": 255934,
+      "adjusted": 258404,
+      "cleanRate": 0.982302481337197,
+      "crimesPerJail": 56.505096508349595,
+      "breakdown": {
+        "vandalism": 15481,
+        "theft": 136569,
+        "counterfeiting": 33760,
+        "fraud": 43105,
+        "illicitservices": 10004,
+        "cybercrime": 21626,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 585
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 161,
+      "id": 1874355,
+      "name": "ChaseManhattan",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1874355",
+      "offences": 256548,
+      "jailed": 802,
+      "failedBusts": 266,
+      "peopleBusted": 6046,
+      "peopleBailed": 517,
+      "bailFees": 23191227,
+      "crimesWithoutJail": 255746,
+      "adjusted": 256012,
+      "cleanRate": 0.9968738793520121,
+      "crimesPerJail": 319.8852867830424,
+      "breakdown": {
+        "vandalism": 36815,
+        "theft": 87634,
+        "counterfeiting": 42847,
+        "fraud": 45532,
+        "illicitservices": 17773,
+        "cybercrime": 25947,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 578
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 162,
+      "id": 255858,
+      "name": "IndependenZ",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=255858",
+      "offences": 256744,
+      "jailed": 1013,
+      "failedBusts": 303,
+      "peopleBusted": 6145,
+      "peopleBailed": 3,
+      "bailFees": 1289114,
+      "crimesWithoutJail": 255731,
+      "adjusted": 256034,
+      "cleanRate": 0.9960544355466924,
+      "crimesPerJail": 253.44916090819348,
+      "breakdown": {
+        "vandalism": 17625,
+        "theft": 77529,
+        "counterfeiting": 16199,
+        "fraud": 65200,
+        "illicitservices": 20612,
+        "cybercrime": 59579,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 504
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 163,
+      "id": 118943,
+      "name": "_Big_GunZ_",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=118943",
+      "offences": 257882,
+      "jailed": 2946,
+      "failedBusts": 1126,
+      "peopleBusted": 15276,
+      "peopleBailed": 1388,
+      "bailFees": 313154766,
+      "crimesWithoutJail": 254936,
+      "adjusted": 256062,
+      "cleanRate": 0.9885761704965838,
+      "crimesPerJail": 87.53632043448744,
+      "breakdown": {
+        "vandalism": 22074,
+        "theft": 82547,
+        "counterfeiting": 20898,
+        "fraud": 93526,
+        "illicitservices": 21348,
+        "cybercrime": 17489,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 557
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 164,
+      "id": 253934,
+      "name": "Coffindancer",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=253934",
+      "offences": 257221,
+      "jailed": 2307,
+      "failedBusts": 436,
+      "peopleBusted": 3180,
+      "peopleBailed": 583,
+      "bailFees": 163894717,
+      "crimesWithoutJail": 254914,
+      "adjusted": 255350,
+      "cleanRate": 0.9910310588948803,
+      "crimesPerJail": 111.49588209796272,
+      "breakdown": {
+        "vandalism": 2628,
+        "theft": 172702,
+        "counterfeiting": 13937,
+        "fraud": 26521,
+        "illicitservices": 4153,
+        "cybercrime": 37280,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 454
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 165,
+      "id": 292171,
+      "name": "machine",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=292171",
+      "offences": 257205,
+      "jailed": 2341,
+      "failedBusts": 590,
+      "peopleBusted": 2521,
+      "peopleBailed": 170,
+      "bailFees": 71882053,
+      "crimesWithoutJail": 254864,
+      "adjusted": 255454,
+      "cleanRate": 0.9908983106860286,
+      "crimesPerJail": 109.86971379752242,
+      "breakdown": {
+        "vandalism": 18313,
+        "theft": 101247,
+        "counterfeiting": 30400,
+        "fraud": 37436,
+        "illicitservices": 10491,
+        "cybercrime": 59318,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 479
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 166,
+      "id": 512706,
+      "name": "Greatfelix",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=512706",
+      "offences": 256387,
+      "jailed": 1760,
+      "failedBusts": 345,
+      "peopleBusted": 5596,
+      "peopleBailed": 522,
+      "bailFees": 59219624,
+      "crimesWithoutJail": 254627,
+      "adjusted": 254972,
+      "cleanRate": 0.9931353773787283,
+      "crimesPerJail": 145.67443181818183,
+      "breakdown": {
+        "vandalism": 47420,
+        "theft": 72452,
+        "counterfeiting": 41069,
+        "fraud": 37141,
+        "illicitservices": 21240,
+        "cybercrime": 37065,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 486
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 167,
+      "id": 116028,
+      "name": "dk1234",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=116028",
+      "offences": 256929,
+      "jailed": 2412,
+      "failedBusts": 1150,
+      "peopleBusted": 10553,
+      "peopleBailed": 500,
+      "bailFees": 15200642,
+      "crimesWithoutJail": 254517,
+      "adjusted": 255667,
+      "cleanRate": 0.990612192473407,
+      "crimesPerJail": 106.52114427860697,
+      "breakdown": {
+        "vandalism": 53668,
+        "theft": 81063,
+        "counterfeiting": 16305,
+        "fraud": 70921,
+        "illicitservices": 21340,
+        "cybercrime": 13632,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 551
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 168,
+      "id": 1595823,
+      "name": "Pistachio",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1595823",
+      "offences": 255428,
+      "jailed": 946,
+      "failedBusts": 457,
+      "peopleBusted": 4156,
+      "peopleBailed": 946,
+      "bailFees": 71052175,
+      "crimesWithoutJail": 254482,
+      "adjusted": 254939,
+      "cleanRate": 0.9962964122962243,
+      "crimesPerJail": 270.00845665961947,
+      "breakdown": {
+        "vandalism": 18759,
+        "theft": 91318,
+        "counterfeiting": 78350,
+        "fraud": 28794,
+        "illicitservices": 10711,
+        "cybercrime": 27496,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 507
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 169,
+      "id": 330973,
+      "name": "Hogfather",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=330973",
+      "offences": 256621,
+      "jailed": 2391,
+      "failedBusts": 681,
+      "peopleBusted": 10000,
+      "peopleBailed": 518,
+      "bailFees": 13315508,
+      "crimesWithoutJail": 254230,
+      "adjusted": 254911,
+      "cleanRate": 0.9906827578413302,
+      "crimesPerJail": 107.32789627770808,
+      "breakdown": {
+        "vandalism": 30027,
+        "theft": 92209,
+        "counterfeiting": 23005,
+        "fraud": 59675,
+        "illicitservices": 21663,
+        "cybercrime": 30042,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 441
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 170,
+      "id": 1577887,
+      "name": "Droxi",
+      "level": 99,
+      "profile": "https://www.torn.com/profiles.php?XID=1577887",
+      "offences": 256451,
+      "jailed": 2243,
+      "failedBusts": 1300,
+      "peopleBusted": 17162,
+      "peopleBailed": 706,
+      "bailFees": 145615882,
+      "crimesWithoutJail": 254208,
+      "adjusted": 255508,
+      "cleanRate": 0.9912536897886925,
+      "crimesPerJail": 114.33392777530094,
+      "breakdown": {
+        "vandalism": 17602,
+        "theft": 61177,
+        "counterfeiting": 58178,
+        "fraud": 63589,
+        "illicitservices": 23312,
+        "cybercrime": 32593,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 521
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 171,
+      "id": 2171310,
+      "name": "Sushi",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=2171310",
+      "offences": 255260,
+      "jailed": 1287,
+      "failedBusts": 124,
+      "peopleBusted": 4939,
+      "peopleBailed": 503,
+      "bailFees": 25025960,
+      "crimesWithoutJail": 253973,
+      "adjusted": 254097,
+      "cleanRate": 0.994958081955653,
+      "crimesPerJail": 198.33721833721833,
+      "breakdown": {
+        "vandalism": 35370,
+        "theft": 63125,
+        "counterfeiting": 85670,
+        "fraud": 33680,
+        "illicitservices": 11164,
+        "cybercrime": 26251,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 526
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 172,
+      "id": 983221,
+      "name": "Nath",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=983221",
+      "offences": 260708,
+      "jailed": 6907,
+      "failedBusts": 6042,
+      "peopleBusted": 32808,
+      "peopleBailed": 757,
+      "bailFees": 93452326,
+      "crimesWithoutJail": 253801,
+      "adjusted": 259843,
+      "cleanRate": 0.9735067585191095,
+      "crimesPerJail": 37.745475604459244,
+      "breakdown": {
+        "vandalism": 18277,
+        "theft": 79796,
+        "counterfeiting": 19959,
+        "fraud": 74097,
+        "illicitservices": 23949,
+        "cybercrime": 44630,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 525
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 173,
+      "id": 1644935,
+      "name": "anghel",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1644935",
+      "offences": 255054,
+      "jailed": 1275,
+      "failedBusts": 699,
+      "peopleBusted": 11884,
+      "peopleBailed": 535,
+      "bailFees": 29122536,
+      "crimesWithoutJail": 253779,
+      "adjusted": 254478,
+      "cleanRate": 0.9950010585993554,
+      "crimesPerJail": 200.04235294117646,
+      "breakdown": {
+        "vandalism": 36081,
+        "theft": 66430,
+        "counterfeiting": 32717,
+        "fraud": 63961,
+        "illicitservices": 23478,
+        "cybercrime": 32387,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 494
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 174,
+      "id": 865555,
+      "name": "White_Cowboy",
+      "level": 50,
+      "profile": "https://www.torn.com/profiles.php?XID=865555",
+      "offences": 258653,
+      "jailed": 5102,
+      "failedBusts": 3731,
+      "peopleBusted": 10113,
+      "peopleBailed": 1918,
+      "bailFees": 157063762,
+      "crimesWithoutJail": 253551,
+      "adjusted": 257282,
+      "cleanRate": 0.9802747310102724,
+      "crimesPerJail": 50.69639357114857,
+      "breakdown": {
+        "vandalism": 23350,
+        "theft": 122369,
+        "counterfeiting": 20475,
+        "fraud": 46428,
+        "illicitservices": 25469,
+        "cybercrime": 20562,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 530
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 175,
+      "id": 734331,
+      "name": "Giapper",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=734331",
+      "offences": 254943,
+      "jailed": 1526,
+      "failedBusts": 291,
+      "peopleBusted": 5442,
+      "peopleBailed": 570,
+      "bailFees": 89434317,
+      "crimesWithoutJail": 253417,
+      "adjusted": 253708,
+      "cleanRate": 0.9940143483053074,
+      "crimesPerJail": 167.06618610747051,
+      "breakdown": {
+        "vandalism": 62311,
+        "theft": 63071,
+        "counterfeiting": 16144,
+        "fraud": 64681,
+        "illicitservices": 21850,
+        "cybercrime": 26886,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 466
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 176,
+      "id": 47186,
+      "name": "dreadknight",
+      "level": 44,
+      "profile": "https://www.torn.com/profiles.php?XID=47186",
+      "offences": 255445,
+      "jailed": 2108,
+      "failedBusts": 1039,
+      "peopleBusted": 3437,
+      "peopleBailed": 525,
+      "bailFees": 16326845,
+      "crimesWithoutJail": 253337,
+      "adjusted": 254376,
+      "cleanRate": 0.9917477343459453,
+      "crimesPerJail": 121.17884250474383,
+      "breakdown": {
+        "vandalism": 22117,
+        "theft": 93713,
+        "counterfeiting": 14877,
+        "fraud": 74032,
+        "illicitservices": 21686,
+        "cybercrime": 29020,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 549
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 177,
+      "id": 1088323,
+      "name": "MIKELEE30",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1088323",
+      "offences": 255191,
+      "jailed": 2292,
+      "failedBusts": 542,
+      "peopleBusted": 13607,
+      "peopleBailed": 8,
+      "bailFees": 8337070,
+      "crimesWithoutJail": 252899,
+      "adjusted": 253441,
+      "cleanRate": 0.9910184920314588,
+      "crimesPerJail": 111.33987783595113,
+      "breakdown": {
+        "vandalism": 20213,
+        "theft": 95861,
+        "counterfeiting": 16042,
+        "fraud": 91727,
+        "illicitservices": 17362,
+        "cybercrime": 13986,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 503
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 178,
+      "id": 351634,
+      "name": "Uno_Mas",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=351634",
+      "offences": 254056,
+      "jailed": 1255,
+      "failedBusts": 429,
+      "peopleBusted": 10000,
+      "peopleBailed": 501,
+      "bailFees": 42143888,
+      "crimesWithoutJail": 252801,
+      "adjusted": 253230,
+      "cleanRate": 0.995060144220172,
+      "crimesPerJail": 202.43505976095616,
+      "breakdown": {
+        "vandalism": 28735,
+        "theft": 107862,
+        "counterfeiting": 33284,
+        "fraud": 50911,
+        "illicitservices": 19706,
+        "cybercrime": 13558,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 503
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 179,
+      "id": 24780,
+      "name": "Irix",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=24780",
+      "offences": 254306,
+      "jailed": 1663,
+      "failedBusts": 679,
+      "peopleBusted": 10963,
+      "peopleBailed": 515,
+      "bailFees": 39082651,
+      "crimesWithoutJail": 252643,
+      "adjusted": 253322,
+      "cleanRate": 0.993460634039307,
+      "crimesPerJail": 152.9200240529164,
+      "breakdown": {
+        "vandalism": 37218,
+        "theft": 78426,
+        "counterfeiting": 39217,
+        "fraud": 61008,
+        "illicitservices": 21177,
+        "cybercrime": 17260,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 542
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 180,
+      "id": 1875702,
+      "name": "Katchy",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1875702",
+      "offences": 252818,
+      "jailed": 719,
+      "failedBusts": 74,
+      "peopleBusted": 10007,
+      "peopleBailed": 500,
+      "bailFees": 46780740,
+      "crimesWithoutJail": 252099,
+      "adjusted": 252173,
+      "cleanRate": 0.9971560569263265,
+      "crimesPerJail": 351.6244784422809,
+      "breakdown": {
+        "vandalism": 17568,
+        "theft": 80252,
+        "counterfeiting": 17109,
+        "fraud": 95164,
+        "illicitservices": 20861,
+        "cybercrime": 21864,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 517
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 181,
+      "id": 369677,
+      "name": "GOLDWING_UK",
+      "level": 20,
+      "profile": "https://www.torn.com/profiles.php?XID=369677",
+      "offences": 253728,
+      "jailed": 1768,
+      "failedBusts": 509,
+      "peopleBusted": 2506,
+      "peopleBailed": 5,
+      "bailFees": 1005287,
+      "crimesWithoutJail": 251960,
+      "adjusted": 252469,
+      "cleanRate": 0.9930319081851432,
+      "crimesPerJail": 143.51131221719456,
+      "breakdown": {
+        "theft": 170242,
+        "fraud": 10471,
+        "organisedcrimes": 1120
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 182,
+      "id": 1961768,
+      "name": "BoredWayfarer",
+      "level": 31,
+      "profile": "https://www.torn.com/profiles.php?XID=1961768",
+      "offences": 253386,
+      "jailed": 1457,
+      "failedBusts": 629,
+      "peopleBusted": 4696,
+      "peopleBailed": 500,
+      "bailFees": 15326469,
+      "crimesWithoutJail": 251929,
+      "adjusted": 252558,
+      "cleanRate": 0.9942498796302874,
+      "crimesPerJail": 173.90940288263556,
+      "breakdown": {
+        "vandalism": 46174,
+        "theft": 56582,
+        "counterfeiting": 60348,
+        "fraud": 31572,
+        "illicitservices": 21584,
+        "cybercrime": 37126,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 545
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 183,
+      "id": 247048,
+      "name": "Dark-Ranger",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=247048",
+      "offences": 252823,
+      "jailed": 1020,
+      "failedBusts": 375,
+      "peopleBusted": 2301,
+      "peopleBailed": 4,
+      "bailFees": 456050,
+      "crimesWithoutJail": 251803,
+      "adjusted": 252178,
+      "cleanRate": 0.9959655569311336,
+      "crimesPerJail": 247.8656862745098,
+      "breakdown": {
+        "vandalism": 41250,
+        "theft": 66347,
+        "counterfeiting": 37740,
+        "fraud": 49103,
+        "illicitservices": 16427,
+        "cybercrime": 41956,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 393
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 184,
+      "id": 68232,
+      "name": "Ceb",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=68232",
+      "offences": 252960,
+      "jailed": 1441,
+      "failedBusts": 260,
+      "peopleBusted": 1445,
+      "peopleBailed": 275,
+      "bailFees": 80074832,
+      "crimesWithoutJail": 251519,
+      "adjusted": 251779,
+      "cleanRate": 0.9943034471853257,
+      "crimesPerJail": 175.54476058292852,
+      "breakdown": {
+        "vandalism": 17850,
+        "theft": 152029,
+        "counterfeiting": 22363,
+        "fraud": 39825,
+        "illicitservices": 10511,
+        "cybercrime": 10382,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 501
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 185,
+      "id": 204836,
+      "name": "Slork",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=204836",
+      "offences": 254072,
+      "jailed": 2568,
+      "failedBusts": 1874,
+      "peopleBusted": 24359,
+      "peopleBailed": 592,
+      "bailFees": 28837598,
+      "crimesWithoutJail": 251504,
+      "adjusted": 253378,
+      "cleanRate": 0.9898926288611103,
+      "crimesPerJail": 98.93769470404985,
+      "breakdown": {
+        "vandalism": 28236,
+        "theft": 57756,
+        "counterfeiting": 16767,
+        "fraud": 107557,
+        "illicitservices": 21674,
+        "cybercrime": 22082,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 485
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 186,
+      "id": 1523812,
+      "name": "bingri",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1523812",
+      "offences": 252425,
+      "jailed": 1057,
+      "failedBusts": 487,
+      "peopleBusted": 13806,
+      "peopleBailed": 568,
+      "bailFees": 127121319,
+      "crimesWithoutJail": 251368,
+      "adjusted": 251855,
+      "cleanRate": 0.9958126176091908,
+      "crimesPerJail": 238.81267738883633,
+      "breakdown": {
+        "vandalism": 51135,
+        "theft": 55227,
+        "counterfeiting": 24226,
+        "fraud": 67514,
+        "illicitservices": 23607,
+        "cybercrime": 30716,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 668
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 187,
+      "id": 2107527,
+      "name": "Nutflush",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=2107527",
+      "offences": 252127,
+      "jailed": 906,
+      "failedBusts": 192,
+      "peopleBusted": 3559,
+      "peopleBailed": 500,
+      "bailFees": 33190243,
+      "crimesWithoutJail": 251221,
+      "adjusted": 251413,
+      "cleanRate": 0.9964065728779543,
+      "crimesPerJail": 278.2858719646799,
+      "breakdown": {
+        "vandalism": 29584,
+        "theft": 63932,
+        "counterfeiting": 85470,
+        "fraud": 25999,
+        "illicitservices": 18274,
+        "cybercrime": 28868,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 477
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 188,
+      "id": 1030698,
+      "name": "Graphite",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1030698",
+      "offences": 254410,
+      "jailed": 3427,
+      "failedBusts": 2500,
+      "peopleBusted": 10002,
+      "peopleBailed": 501,
+      "bailFees": 12099951,
+      "crimesWithoutJail": 250983,
+      "adjusted": 253483,
+      "cleanRate": 0.98652961754648,
+      "crimesPerJail": 74.2369419317187,
+      "breakdown": {
+        "vandalism": 22722,
+        "theft": 111894,
+        "counterfeiting": 17698,
+        "fraud": 74054,
+        "illicitservices": 13059,
+        "cybercrime": 14983,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 494
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 189,
+      "id": 1711521,
+      "name": "AlanSpader",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1711521",
+      "offences": 251658,
+      "jailed": 836,
+      "failedBusts": 316,
+      "peopleBusted": 10210,
+      "peopleBailed": 532,
+      "bailFees": 18137326,
+      "crimesWithoutJail": 250822,
+      "adjusted": 251138,
+      "cleanRate": 0.996678031296442,
+      "crimesPerJail": 301.0263157894737,
+      "breakdown": {
+        "vandalism": 17521,
+        "theft": 54549,
+        "counterfeiting": 15343,
+        "fraud": 124118,
+        "illicitservices": 20792,
+        "cybercrime": 19335,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 627
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 190,
+      "id": 1021276,
+      "name": "obe1",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1021276",
+      "offences": 253989,
+      "jailed": 3346,
+      "failedBusts": 2197,
+      "peopleBusted": 8084,
+      "peopleBailed": 1105,
+      "bailFees": 212770390,
+      "crimesWithoutJail": 250643,
+      "adjusted": 252840,
+      "cleanRate": 0.9868262011346948,
+      "crimesPerJail": 75.90824865511058,
+      "breakdown": {
+        "vandalism": 30005,
+        "theft": 113519,
+        "counterfeiting": 20622,
+        "fraud": 60430,
+        "illicitservices": 13228,
+        "cybercrime": 16185,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 519
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 191,
+      "id": 518314,
+      "name": "RidgeRunner",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=518314",
+      "offences": 252505,
+      "jailed": 2221,
+      "failedBusts": 1373,
+      "peopleBusted": 10000,
+      "peopleBailed": 501,
+      "bailFees": 21866895,
+      "crimesWithoutJail": 250284,
+      "adjusted": 251657,
+      "cleanRate": 0.9912041345715926,
+      "crimesPerJail": 113.68977937865826,
+      "breakdown": {
+        "vandalism": 54090,
+        "theft": 82664,
+        "counterfeiting": 13864,
+        "fraud": 65896,
+        "illicitservices": 20989,
+        "cybercrime": 15002,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 490
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 192,
+      "id": 1703824,
+      "name": "LoneGunman",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1703824",
+      "offences": 253374,
+      "jailed": 3244,
+      "failedBusts": 1843,
+      "peopleBusted": 10399,
+      "peopleBailed": 1176,
+      "bailFees": 21752044,
+      "crimesWithoutJail": 250130,
+      "adjusted": 251973,
+      "cleanRate": 0.9871967920939008,
+      "crimesPerJail": 78.10542540073983,
+      "breakdown": {
+        "vandalism": 44809,
+        "theft": 106388,
+        "counterfeiting": 15911,
+        "fraud": 29389,
+        "illicitservices": 23472,
+        "cybercrime": 33405,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 476
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 193,
+      "id": 796552,
+      "name": "Redmad",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=796552",
+      "offences": 250547,
+      "jailed": 490,
+      "failedBusts": 15,
+      "peopleBusted": 24,
+      "peopleBailed": 60,
+      "bailFees": 34837285,
+      "crimesWithoutJail": 250057,
+      "adjusted": 250072,
+      "cleanRate": 0.9980442791172913,
+      "crimesPerJail": 511.3204081632653,
+      "breakdown": {
+        "vandalism": 15119,
+        "theft": 34367,
+        "counterfeiting": 161359,
+        "fraud": 18221,
+        "illicitservices": 7090,
+        "cybercrime": 14391,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 334
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 194,
+      "id": 62912,
+      "name": "Everwood",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=62912",
+      "offences": 250344,
+      "jailed": 1083,
+      "failedBusts": 123,
+      "peopleBusted": 827,
+      "peopleBailed": 3,
+      "bailFees": 2109756,
+      "crimesWithoutJail": 249261,
+      "adjusted": 249384,
+      "cleanRate": 0.9956739526411658,
+      "crimesPerJail": 231.1578947368421,
+      "breakdown": {
+        "vandalism": 16665,
+        "theft": 131231,
+        "counterfeiting": 15721,
+        "fraud": 46516,
+        "illicitservices": 24472,
+        "cybercrime": 15739,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 517
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 195,
+      "id": 2321986,
+      "name": "Angelaish",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=2321986",
+      "offences": 249497,
+      "jailed": 379,
+      "failedBusts": 31,
+      "peopleBusted": 1487,
+      "peopleBailed": 23,
+      "bailFees": 5471364,
+      "crimesWithoutJail": 249118,
+      "adjusted": 249149,
+      "cleanRate": 0.9984809436586412,
+      "crimesPerJail": 658.3034300791556,
+      "breakdown": {
+        "vandalism": 33129,
+        "theft": 22511,
+        "counterfeiting": 15319,
+        "fraud": 127881,
+        "illicitservices": 11339,
+        "cybercrime": 39318,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 517
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 196,
+      "id": 657565,
+      "name": "DarkManV",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=657565",
+      "offences": 250020,
+      "jailed": 918,
+      "failedBusts": 377,
+      "peopleBusted": 3278,
+      "peopleBailed": 570,
+      "bailFees": 208620490,
+      "crimesWithoutJail": 249102,
+      "adjusted": 249479,
+      "cleanRate": 0.9963282937365011,
+      "crimesPerJail": 272.3529411764706,
+      "breakdown": {
+        "vandalism": 55431,
+        "theft": 69399,
+        "counterfeiting": 15884,
+        "fraud": 52136,
+        "illicitservices": 11565,
+        "cybercrime": 45605,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 594
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 197,
+      "id": 1103695,
+      "name": "RichardV",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=1103695",
+      "offences": 250074,
+      "jailed": 1029,
+      "failedBusts": 230,
+      "peopleBusted": 3129,
+      "peopleBailed": 505,
+      "bailFees": 16357295,
+      "crimesWithoutJail": 249045,
+      "adjusted": 249275,
+      "cleanRate": 0.9958852179754792,
+      "crimesPerJail": 243.0262390670554,
+      "breakdown": {
+        "vandalism": 24958,
+        "theft": 62418,
+        "counterfeiting": 83923,
+        "fraud": 38574,
+        "illicitservices": 21300,
+        "cybercrime": 18901,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 533
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 198,
+      "id": 85088,
+      "name": "Brian",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=85088",
+      "offences": 250158,
+      "jailed": 1232,
+      "failedBusts": 172,
+      "peopleBusted": 4763,
+      "peopleBailed": 581,
+      "bailFees": 103185699,
+      "crimesWithoutJail": 248926,
+      "adjusted": 249098,
+      "cleanRate": 0.9950751125288817,
+      "crimesPerJail": 203.05032467532467,
+      "breakdown": {
+        "vandalism": 23217,
+        "theft": 65193,
+        "counterfeiting": 18858,
+        "fraud": 64736,
+        "illicitservices": 24752,
+        "cybercrime": 53402,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 588
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 199,
+      "id": 761145,
+      "name": "Wiffle",
+      "level": 100,
+      "profile": "https://www.torn.com/profiles.php?XID=761145",
+      "offences": 251491,
+      "jailed": 2592,
+      "failedBusts": 1284,
+      "peopleBusted": 10000,
+      "peopleBailed": 504,
+      "bailFees": 12282900,
+      "crimesWithoutJail": 248899,
+      "adjusted": 250183,
+      "cleanRate": 0.9896934681559181,
+      "crimesPerJail": 97.0258487654321,
+      "breakdown": {
+        "vandalism": 20733,
+        "theft": 77444,
+        "counterfeiting": 31726,
+        "fraud": 62095,
+        "illicitservices": 23361,
+        "cybercrime": 36132,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 537
+      },
+      "rankDelta": null,
+      "offencesDelta": null,
+      "jailedDelta": null
+    },
+    {
+      "rank": 200,
+      "id": 381044,
+      "name": "Godar",
+      "level": 65,
+      "profile": "https://www.torn.com/profiles.php?XID=381044",
+      "offences": 250808,
+      "jailed": 1960,
+      "failedBusts": 543,
+      "peopleBusted": 2955,
+      "peopleBailed": 412,
+      "bailFees": 23313075,
+      "crimesWithoutJail": 248848,
+      "adjusted": 249391,
+      "cleanRate": 0.9921852572485726,
+      "crimesPerJail": 127.96326530612245,
+      "breakdown": {
+        "vandalism": 16939,
+        "theft": 128135,
+        "counterfeiting": 34667,
+        "fraud": 35251,
+        "illicitservices": 21274,
+        "cybercrime": 14542,
+        "extortion": 0,
+        "illegalproduction": 0,
+        "organisedcrimes": 0
       },
       "rankDelta": null,
       "offencesDelta": null,

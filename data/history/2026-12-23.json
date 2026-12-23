@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T00:05:59.302Z",
+  "updatedAt": "2026-12-23T00:20:18.655Z",
   "players": [
     {
       "rank": 1,
@@ -159,10 +159,10 @@
       "rank": 18,
       "id": 878252,
       "name": "Naryus",
-      "offences": 506938,
+      "offences": 507007,
       "jailed": 2685,
-      "crimesWithoutJail": 504253,
-      "adjusted": 506395
+      "crimesWithoutJail": 504322,
+      "adjusted": 506464
     },
     {
       "rank": 19,
@@ -886,6 +886,33 @@
     },
     {
       "rank": 99,
+      "id": 902946,
+      "name": "Silent-Dragon",
+      "offences": 277775,
+      "jailed": 596,
+      "crimesWithoutJail": 277179,
+      "adjusted": 277319
+    },
+    {
+      "rank": 100,
+      "id": 1637448,
+      "name": "Nightmare",
+      "offences": 277832,
+      "jailed": 871,
+      "crimesWithoutJail": 276961,
+      "adjusted": 277233
+    },
+    {
+      "rank": 101,
+      "id": 1455847,
+      "name": "Para",
+      "offences": 278885,
+      "jailed": 2044,
+      "crimesWithoutJail": 276841,
+      "adjusted": 277869
+    },
+    {
+      "rank": 102,
       "id": 471591,
       "name": "Andyman",
       "offences": 279902,
@@ -894,13 +921,886 @@
       "adjusted": 277470
     },
     {
-      "rank": 100,
+      "rank": 103,
+      "id": 424017,
+      "name": "Ohadik",
+      "offences": 276289,
+      "jailed": 1593,
+      "crimesWithoutJail": 274696,
+      "adjusted": 275141
+    },
+    {
+      "rank": 104,
+      "id": 383385,
+      "name": "psycotik",
+      "offences": 274215,
+      "jailed": 1214,
+      "crimesWithoutJail": 273001,
+      "adjusted": 273250
+    },
+    {
+      "rank": 105,
+      "id": 154044,
+      "name": "Str_Madman",
+      "offences": 273964,
+      "jailed": 1046,
+      "crimesWithoutJail": 272918,
+      "adjusted": 273109
+    },
+    {
+      "rank": 106,
+      "id": 107444,
+      "name": "Westend",
+      "offences": 276219,
+      "jailed": 3377,
+      "crimesWithoutJail": 272842,
+      "adjusted": 274956
+    },
+    {
+      "rank": 107,
+      "id": 1583290,
+      "name": "Green_Revolver",
+      "offences": 275970,
+      "jailed": 3161,
+      "crimesWithoutJail": 272809,
+      "adjusted": 274975
+    },
+    {
+      "rank": 108,
       "id": 424998,
       "name": "UBIK",
       "offences": 279897,
       "jailed": 8910,
       "crimesWithoutJail": 270987,
       "adjusted": 277237
+    },
+    {
+      "rank": 109,
+      "id": 1636201,
+      "name": "CloudJumper",
+      "offences": 273067,
+      "jailed": 2341,
+      "crimesWithoutJail": 270726,
+      "adjusted": 272226
+    },
+    {
+      "rank": 110,
+      "id": 174660,
+      "name": "MaLaB",
+      "offences": 271769,
+      "jailed": 1911,
+      "crimesWithoutJail": 269858,
+      "adjusted": 270611
+    },
+    {
+      "rank": 111,
+      "id": 15699,
+      "name": "L4suicide",
+      "offences": 274296,
+      "jailed": 5108,
+      "crimesWithoutJail": 269188,
+      "adjusted": 271767
+    },
+    {
+      "rank": 112,
+      "id": 1557404,
+      "name": "KPCSlor",
+      "offences": 271121,
+      "jailed": 1961,
+      "crimesWithoutJail": 269160,
+      "adjusted": 270360
+    },
+    {
+      "rank": 113,
+      "id": 779368,
+      "name": "ShuKa",
+      "offences": 271056,
+      "jailed": 2153,
+      "crimesWithoutJail": 268903,
+      "adjusted": 269746
+    },
+    {
+      "rank": 114,
+      "id": 1578924,
+      "name": "flowerpot",
+      "offences": 271673,
+      "jailed": 2919,
+      "crimesWithoutJail": 268754,
+      "adjusted": 269350
+    },
+    {
+      "rank": 115,
+      "id": 1531835,
+      "name": "Jammed",
+      "offences": 269417,
+      "jailed": 1662,
+      "crimesWithoutJail": 267755,
+      "adjusted": 269002
+    },
+    {
+      "rank": 116,
+      "id": 67340,
+      "name": "Mickey",
+      "offences": 270684,
+      "jailed": 3453,
+      "crimesWithoutJail": 267231,
+      "adjusted": 268483
+    },
+    {
+      "rank": 117,
+      "id": 904573,
+      "name": "Delyrium",
+      "offences": 269000,
+      "jailed": 1910,
+      "crimesWithoutJail": 267090,
+      "adjusted": 268228
+    },
+    {
+      "rank": 118,
+      "id": 236947,
+      "name": "Munnu",
+      "offences": 268994,
+      "jailed": 2105,
+      "crimesWithoutJail": 266889,
+      "adjusted": 267699
+    },
+    {
+      "rank": 119,
+      "id": 1097863,
+      "name": "Poleslider",
+      "offences": 271090,
+      "jailed": 4699,
+      "crimesWithoutJail": 266391,
+      "adjusted": 268469
+    },
+    {
+      "rank": 120,
+      "id": 122870,
+      "name": "Tonk",
+      "offences": 269695,
+      "jailed": 3980,
+      "crimesWithoutJail": 265715,
+      "adjusted": 267491
+    },
+    {
+      "rank": 121,
+      "id": 27581,
+      "name": "Hell_Fire",
+      "offences": 267968,
+      "jailed": 2430,
+      "crimesWithoutJail": 265538,
+      "adjusted": 266332
+    },
+    {
+      "rank": 122,
+      "id": 496062,
+      "name": "TED",
+      "offences": 269586,
+      "jailed": 4400,
+      "crimesWithoutJail": 265186,
+      "adjusted": 268296
+    },
+    {
+      "rank": 123,
+      "id": 944515,
+      "name": "Private",
+      "offences": 265703,
+      "jailed": 1259,
+      "crimesWithoutJail": 264444,
+      "adjusted": 264897
+    },
+    {
+      "rank": 124,
+      "id": 1187574,
+      "name": "S-I-S",
+      "offences": 267638,
+      "jailed": 3941,
+      "crimesWithoutJail": 263697,
+      "adjusted": 266549
+    },
+    {
+      "rank": 125,
+      "id": 1381291,
+      "name": "ARMOUR",
+      "offences": 267282,
+      "jailed": 3783,
+      "crimesWithoutJail": 263499,
+      "adjusted": 265816
+    },
+    {
+      "rank": 126,
+      "id": 130919,
+      "name": "-KC",
+      "offences": 265082,
+      "jailed": 1827,
+      "crimesWithoutJail": 263255,
+      "adjusted": 263762
+    },
+    {
+      "rank": 127,
+      "id": 794548,
+      "name": "Evil_Hamster",
+      "offences": 266394,
+      "jailed": 3318,
+      "crimesWithoutJail": 263076,
+      "adjusted": 265042
+    },
+    {
+      "rank": 128,
+      "id": 459981,
+      "name": "Solaris",
+      "offences": 265495,
+      "jailed": 2429,
+      "crimesWithoutJail": 263066,
+      "adjusted": 264441
+    },
+    {
+      "rank": 129,
+      "id": 304285,
+      "name": "dvatt",
+      "offences": 266523,
+      "jailed": 3666,
+      "crimesWithoutJail": 262857,
+      "adjusted": 263709
+    },
+    {
+      "rank": 130,
+      "id": 42179,
+      "name": "A_B34R",
+      "offences": 265026,
+      "jailed": 2543,
+      "crimesWithoutJail": 262483,
+      "adjusted": 263568
+    },
+    {
+      "rank": 131,
+      "id": 651055,
+      "name": "KillerKlown",
+      "offences": 264044,
+      "jailed": 1726,
+      "crimesWithoutJail": 262318,
+      "adjusted": 262486
+    },
+    {
+      "rank": 132,
+      "id": 216599,
+      "name": "Giphy",
+      "offences": 262864,
+      "jailed": 863,
+      "crimesWithoutJail": 262001,
+      "adjusted": 262317
+    },
+    {
+      "rank": 133,
+      "id": 663075,
+      "name": "Adversary",
+      "offences": 265430,
+      "jailed": 3444,
+      "crimesWithoutJail": 261986,
+      "adjusted": 263822
+    },
+    {
+      "rank": 134,
+      "id": 784338,
+      "name": "Crystalz",
+      "offences": 264764,
+      "jailed": 2956,
+      "crimesWithoutJail": 261808,
+      "adjusted": 263598
+    },
+    {
+      "rank": 135,
+      "id": 1211375,
+      "name": "TerraZone",
+      "offences": 262273,
+      "jailed": 684,
+      "crimesWithoutJail": 261589,
+      "adjusted": 261726
+    },
+    {
+      "rank": 136,
+      "id": 1147611,
+      "name": "HT-Tittentei",
+      "offences": 263513,
+      "jailed": 1930,
+      "crimesWithoutJail": 261583,
+      "adjusted": 262444
+    },
+    {
+      "rank": 137,
+      "id": 906148,
+      "name": "Yukio",
+      "offences": 263603,
+      "jailed": 2982,
+      "crimesWithoutJail": 260621,
+      "adjusted": 262225
+    },
+    {
+      "rank": 138,
+      "id": 923382,
+      "name": "CPrinceC",
+      "offences": 263029,
+      "jailed": 2753,
+      "crimesWithoutJail": 260276,
+      "adjusted": 262084
+    },
+    {
+      "rank": 139,
+      "id": 210720,
+      "name": "MrHat",
+      "offences": 261732,
+      "jailed": 1714,
+      "crimesWithoutJail": 260018,
+      "adjusted": 260694
+    },
+    {
+      "rank": 140,
+      "id": 14297,
+      "name": "-Atlas-",
+      "offences": 262552,
+      "jailed": 2739,
+      "crimesWithoutJail": 259813,
+      "adjusted": 261342
+    },
+    {
+      "rank": 141,
+      "id": 1525609,
+      "name": "RefleX_",
+      "offences": 260842,
+      "jailed": 1103,
+      "crimesWithoutJail": 259739,
+      "adjusted": 260253
+    },
+    {
+      "rank": 142,
+      "id": 2036317,
+      "name": "JackScott",
+      "offences": 260582,
+      "jailed": 902,
+      "crimesWithoutJail": 259680,
+      "adjusted": 259905
+    },
+    {
+      "rank": 143,
+      "id": 169777,
+      "name": "daCampa",
+      "offences": 263728,
+      "jailed": 4240,
+      "crimesWithoutJail": 259488,
+      "adjusted": 260331
+    },
+    {
+      "rank": 144,
+      "id": 28825,
+      "name": "Belgarath",
+      "offences": 264119,
+      "jailed": 4702,
+      "crimesWithoutJail": 259417,
+      "adjusted": 262877
+    },
+    {
+      "rank": 145,
+      "id": 776,
+      "name": "IceBlueFire",
+      "offences": 260804,
+      "jailed": 1467,
+      "crimesWithoutJail": 259337,
+      "adjusted": 259764
+    },
+    {
+      "rank": 146,
+      "id": 1172344,
+      "name": "loonie",
+      "offences": 261357,
+      "jailed": 2306,
+      "crimesWithoutJail": 259051,
+      "adjusted": 259634
+    },
+    {
+      "rank": 147,
+      "id": 363281,
+      "name": "goobs",
+      "offences": 261970,
+      "jailed": 3351,
+      "crimesWithoutJail": 258619,
+      "adjusted": 260391
+    },
+    {
+      "rank": 148,
+      "id": 129990,
+      "name": "King_David",
+      "offences": 260210,
+      "jailed": 1604,
+      "crimesWithoutJail": 258606,
+      "adjusted": 259186
+    },
+    {
+      "rank": 149,
+      "id": 1399159,
+      "name": "CRaZyGMaMa",
+      "offences": 260158,
+      "jailed": 1701,
+      "crimesWithoutJail": 258457,
+      "adjusted": 259215
+    },
+    {
+      "rank": 150,
+      "id": 131289,
+      "name": "MIA",
+      "offences": 261834,
+      "jailed": 3939,
+      "crimesWithoutJail": 257895,
+      "adjusted": 259667
+    },
+    {
+      "rank": 151,
+      "id": 220855,
+      "name": "kardel",
+      "offences": 258274,
+      "jailed": 928,
+      "crimesWithoutJail": 257346,
+      "adjusted": 257593
+    },
+    {
+      "rank": 152,
+      "id": 2305281,
+      "name": "Loona",
+      "offences": 258186,
+      "jailed": 928,
+      "crimesWithoutJail": 257258,
+      "adjusted": 257635
+    },
+    {
+      "rank": 153,
+      "id": 2200729,
+      "name": "Starlord",
+      "offences": 257912,
+      "jailed": 931,
+      "crimesWithoutJail": 256981,
+      "adjusted": 257425
+    },
+    {
+      "rank": 154,
+      "id": 463722,
+      "name": "Dr-Warsein",
+      "offences": 260392,
+      "jailed": 3450,
+      "crimesWithoutJail": 256942,
+      "adjusted": 258628
+    },
+    {
+      "rank": 155,
+      "id": 279616,
+      "name": "WhoDaresWins",
+      "offences": 258753,
+      "jailed": 1813,
+      "crimesWithoutJail": 256940,
+      "adjusted": 257853
+    },
+    {
+      "rank": 156,
+      "id": 1626270,
+      "name": "mortisult",
+      "offences": 258046,
+      "jailed": 1324,
+      "crimesWithoutJail": 256722,
+      "adjusted": 257225
+    },
+    {
+      "rank": 157,
+      "id": 379891,
+      "name": "Ulung_PL",
+      "offences": 258181,
+      "jailed": 1587,
+      "crimesWithoutJail": 256594,
+      "adjusted": 257150
+    },
+    {
+      "rank": 158,
+      "id": 172806,
+      "name": "weebl",
+      "offences": 266048,
+      "jailed": 9747,
+      "crimesWithoutJail": 256301,
+      "adjusted": 263522
+    },
+    {
+      "rank": 159,
+      "id": 1586277,
+      "name": "B1inK",
+      "offences": 256889,
+      "jailed": 921,
+      "crimesWithoutJail": 255968,
+      "adjusted": 256549
+    },
+    {
+      "rank": 160,
+      "id": 227224,
+      "name": "scooooter",
+      "offences": 260545,
+      "jailed": 4611,
+      "crimesWithoutJail": 255934,
+      "adjusted": 258404
+    },
+    {
+      "rank": 161,
+      "id": 1874355,
+      "name": "ChaseManhattan",
+      "offences": 256548,
+      "jailed": 802,
+      "crimesWithoutJail": 255746,
+      "adjusted": 256012
+    },
+    {
+      "rank": 162,
+      "id": 255858,
+      "name": "IndependenZ",
+      "offences": 256744,
+      "jailed": 1013,
+      "crimesWithoutJail": 255731,
+      "adjusted": 256034
+    },
+    {
+      "rank": 163,
+      "id": 118943,
+      "name": "_Big_GunZ_",
+      "offences": 257882,
+      "jailed": 2946,
+      "crimesWithoutJail": 254936,
+      "adjusted": 256062
+    },
+    {
+      "rank": 164,
+      "id": 253934,
+      "name": "Coffindancer",
+      "offences": 257221,
+      "jailed": 2307,
+      "crimesWithoutJail": 254914,
+      "adjusted": 255350
+    },
+    {
+      "rank": 165,
+      "id": 292171,
+      "name": "machine",
+      "offences": 257205,
+      "jailed": 2341,
+      "crimesWithoutJail": 254864,
+      "adjusted": 255454
+    },
+    {
+      "rank": 166,
+      "id": 512706,
+      "name": "Greatfelix",
+      "offences": 256387,
+      "jailed": 1760,
+      "crimesWithoutJail": 254627,
+      "adjusted": 254972
+    },
+    {
+      "rank": 167,
+      "id": 116028,
+      "name": "dk1234",
+      "offences": 256929,
+      "jailed": 2412,
+      "crimesWithoutJail": 254517,
+      "adjusted": 255667
+    },
+    {
+      "rank": 168,
+      "id": 1595823,
+      "name": "Pistachio",
+      "offences": 255428,
+      "jailed": 946,
+      "crimesWithoutJail": 254482,
+      "adjusted": 254939
+    },
+    {
+      "rank": 169,
+      "id": 330973,
+      "name": "Hogfather",
+      "offences": 256621,
+      "jailed": 2391,
+      "crimesWithoutJail": 254230,
+      "adjusted": 254911
+    },
+    {
+      "rank": 170,
+      "id": 1577887,
+      "name": "Droxi",
+      "offences": 256451,
+      "jailed": 2243,
+      "crimesWithoutJail": 254208,
+      "adjusted": 255508
+    },
+    {
+      "rank": 171,
+      "id": 2171310,
+      "name": "Sushi",
+      "offences": 255260,
+      "jailed": 1287,
+      "crimesWithoutJail": 253973,
+      "adjusted": 254097
+    },
+    {
+      "rank": 172,
+      "id": 983221,
+      "name": "Nath",
+      "offences": 260708,
+      "jailed": 6907,
+      "crimesWithoutJail": 253801,
+      "adjusted": 259843
+    },
+    {
+      "rank": 173,
+      "id": 1644935,
+      "name": "anghel",
+      "offences": 255054,
+      "jailed": 1275,
+      "crimesWithoutJail": 253779,
+      "adjusted": 254478
+    },
+    {
+      "rank": 174,
+      "id": 865555,
+      "name": "White_Cowboy",
+      "offences": 258653,
+      "jailed": 5102,
+      "crimesWithoutJail": 253551,
+      "adjusted": 257282
+    },
+    {
+      "rank": 175,
+      "id": 734331,
+      "name": "Giapper",
+      "offences": 254943,
+      "jailed": 1526,
+      "crimesWithoutJail": 253417,
+      "adjusted": 253708
+    },
+    {
+      "rank": 176,
+      "id": 47186,
+      "name": "dreadknight",
+      "offences": 255445,
+      "jailed": 2108,
+      "crimesWithoutJail": 253337,
+      "adjusted": 254376
+    },
+    {
+      "rank": 177,
+      "id": 1088323,
+      "name": "MIKELEE30",
+      "offences": 255191,
+      "jailed": 2292,
+      "crimesWithoutJail": 252899,
+      "adjusted": 253441
+    },
+    {
+      "rank": 178,
+      "id": 351634,
+      "name": "Uno_Mas",
+      "offences": 254056,
+      "jailed": 1255,
+      "crimesWithoutJail": 252801,
+      "adjusted": 253230
+    },
+    {
+      "rank": 179,
+      "id": 24780,
+      "name": "Irix",
+      "offences": 254306,
+      "jailed": 1663,
+      "crimesWithoutJail": 252643,
+      "adjusted": 253322
+    },
+    {
+      "rank": 180,
+      "id": 1875702,
+      "name": "Katchy",
+      "offences": 252818,
+      "jailed": 719,
+      "crimesWithoutJail": 252099,
+      "adjusted": 252173
+    },
+    {
+      "rank": 181,
+      "id": 369677,
+      "name": "GOLDWING_UK",
+      "offences": 253728,
+      "jailed": 1768,
+      "crimesWithoutJail": 251960,
+      "adjusted": 252469
+    },
+    {
+      "rank": 182,
+      "id": 1961768,
+      "name": "BoredWayfarer",
+      "offences": 253386,
+      "jailed": 1457,
+      "crimesWithoutJail": 251929,
+      "adjusted": 252558
+    },
+    {
+      "rank": 183,
+      "id": 247048,
+      "name": "Dark-Ranger",
+      "offences": 252823,
+      "jailed": 1020,
+      "crimesWithoutJail": 251803,
+      "adjusted": 252178
+    },
+    {
+      "rank": 184,
+      "id": 68232,
+      "name": "Ceb",
+      "offences": 252960,
+      "jailed": 1441,
+      "crimesWithoutJail": 251519,
+      "adjusted": 251779
+    },
+    {
+      "rank": 185,
+      "id": 204836,
+      "name": "Slork",
+      "offences": 254072,
+      "jailed": 2568,
+      "crimesWithoutJail": 251504,
+      "adjusted": 253378
+    },
+    {
+      "rank": 186,
+      "id": 1523812,
+      "name": "bingri",
+      "offences": 252425,
+      "jailed": 1057,
+      "crimesWithoutJail": 251368,
+      "adjusted": 251855
+    },
+    {
+      "rank": 187,
+      "id": 2107527,
+      "name": "Nutflush",
+      "offences": 252127,
+      "jailed": 906,
+      "crimesWithoutJail": 251221,
+      "adjusted": 251413
+    },
+    {
+      "rank": 188,
+      "id": 1030698,
+      "name": "Graphite",
+      "offences": 254410,
+      "jailed": 3427,
+      "crimesWithoutJail": 250983,
+      "adjusted": 253483
+    },
+    {
+      "rank": 189,
+      "id": 1711521,
+      "name": "AlanSpader",
+      "offences": 251658,
+      "jailed": 836,
+      "crimesWithoutJail": 250822,
+      "adjusted": 251138
+    },
+    {
+      "rank": 190,
+      "id": 1021276,
+      "name": "obe1",
+      "offences": 253989,
+      "jailed": 3346,
+      "crimesWithoutJail": 250643,
+      "adjusted": 252840
+    },
+    {
+      "rank": 191,
+      "id": 518314,
+      "name": "RidgeRunner",
+      "offences": 252505,
+      "jailed": 2221,
+      "crimesWithoutJail": 250284,
+      "adjusted": 251657
+    },
+    {
+      "rank": 192,
+      "id": 1703824,
+      "name": "LoneGunman",
+      "offences": 253374,
+      "jailed": 3244,
+      "crimesWithoutJail": 250130,
+      "adjusted": 251973
+    },
+    {
+      "rank": 193,
+      "id": 796552,
+      "name": "Redmad",
+      "offences": 250547,
+      "jailed": 490,
+      "crimesWithoutJail": 250057,
+      "adjusted": 250072
+    },
+    {
+      "rank": 194,
+      "id": 62912,
+      "name": "Everwood",
+      "offences": 250344,
+      "jailed": 1083,
+      "crimesWithoutJail": 249261,
+      "adjusted": 249384
+    },
+    {
+      "rank": 195,
+      "id": 2321986,
+      "name": "Angelaish",
+      "offences": 249497,
+      "jailed": 379,
+      "crimesWithoutJail": 249118,
+      "adjusted": 249149
+    },
+    {
+      "rank": 196,
+      "id": 657565,
+      "name": "DarkManV",
+      "offences": 250020,
+      "jailed": 918,
+      "crimesWithoutJail": 249102,
+      "adjusted": 249479
+    },
+    {
+      "rank": 197,
+      "id": 1103695,
+      "name": "RichardV",
+      "offences": 250074,
+      "jailed": 1029,
+      "crimesWithoutJail": 249045,
+      "adjusted": 249275
+    },
+    {
+      "rank": 198,
+      "id": 85088,
+      "name": "Brian",
+      "offences": 250158,
+      "jailed": 1232,
+      "crimesWithoutJail": 248926,
+      "adjusted": 249098
+    },
+    {
+      "rank": 199,
+      "id": 761145,
+      "name": "Wiffle",
+      "offences": 251491,
+      "jailed": 2592,
+      "crimesWithoutJail": 248899,
+      "adjusted": 250183
+    },
+    {
+      "rank": 200,
+      "id": 381044,
+      "name": "Godar",
+      "offences": 250808,
+      "jailed": 1960,
+      "crimesWithoutJail": 248848,
+      "adjusted": 249391
     }
   ]
 }
