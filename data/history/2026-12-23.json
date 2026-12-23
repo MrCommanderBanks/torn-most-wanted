@@ -1,6 +1,6 @@
 {
   "date": "2026-12-23",
-  "updatedAt": "2026-12-23T01:56:18.884Z",
+  "updatedAt": "2026-12-23T06:36:36.993Z",
   "players": [
     {
       "rank": 1,
@@ -33,10 +33,10 @@
       "rank": 4,
       "id": 677066,
       "name": "JARANI",
-      "offences": 915573,
+      "offences": 915599,
       "jailed": 594,
-      "crimesWithoutJail": 914979,
-      "adjusted": 915111
+      "crimesWithoutJail": 915005,
+      "adjusted": 915137
     },
     {
       "rank": 5,
@@ -60,10 +60,10 @@
       "rank": 7,
       "id": 584612,
       "name": "BeastArrow",
-      "offences": 821187,
+      "offences": 821266,
       "jailed": 540,
-      "crimesWithoutJail": 820647,
-      "adjusted": 820939
+      "crimesWithoutJail": 820726,
+      "adjusted": 821018
     },
     {
       "rank": 8,
@@ -105,10 +105,10 @@
       "rank": 12,
       "id": 133881,
       "name": "stanger11",
-      "offences": 569818,
+      "offences": 569850,
       "jailed": 3361,
-      "crimesWithoutJail": 566457,
-      "adjusted": 567426
+      "crimesWithoutJail": 566489,
+      "adjusted": 567458
     },
     {
       "rank": 13,
@@ -267,10 +267,10 @@
       "rank": 30,
       "id": 1714439,
       "name": "Lone_Legion",
-      "offences": 401766,
+      "offences": 401779,
       "jailed": 935,
-      "crimesWithoutJail": 400831,
-      "adjusted": 401490
+      "crimesWithoutJail": 400844,
+      "adjusted": 401503
     },
     {
       "rank": 31,
@@ -2956,21 +2956,21 @@
     },
     {
       "rank": 329,
+      "id": 1906030,
+      "name": "jraz",
+      "offences": 233006,
+      "jailed": 590,
+      "crimesWithoutJail": 232416,
+      "adjusted": 232424
+    },
+    {
+      "rank": 330,
       "id": 922212,
       "name": "Bullzeye",
       "offences": 235214,
       "jailed": 2808,
       "crimesWithoutJail": 232406,
       "adjusted": 233959
-    },
-    {
-      "rank": 330,
-      "id": 1906030,
-      "name": "jraz",
-      "offences": 232988,
-      "jailed": 590,
-      "crimesWithoutJail": 232398,
-      "adjusted": 232406
     },
     {
       "rank": 331,
@@ -3696,10 +3696,10 @@
       "rank": 411,
       "id": 117976,
       "name": "Figment",
-      "offences": 229839,
+      "offences": 229856,
       "jailed": 4652,
-      "crimesWithoutJail": 225187,
-      "adjusted": 228670
+      "crimesWithoutJail": 225204,
+      "adjusted": 228687
     },
     {
       "rank": 412,
@@ -3975,10 +3975,10 @@
       "rank": 442,
       "id": 933052,
       "name": "coisinho",
-      "offences": 223225,
+      "offences": 223253,
       "jailed": 675,
-      "crimesWithoutJail": 222550,
-      "adjusted": 222550
+      "crimesWithoutJail": 222578,
+      "adjusted": 222578
     },
     {
       "rank": 443,
