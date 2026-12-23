@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Torn's Most Wanted — Top 500 Crimes Without Jail</title>
-<meta name="description" content="The top 200 Torn players by crimes committed without jail. Updated daily after Torn's new-day stats snapshot.">
+<meta name="description" content="The top 500 Torn players by crimes committed without jail. Updated daily after Torn's new-day stats snapshot.">
 <meta name="theme-color" content="#14100c">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
@@ -52,7 +52,40 @@
   tr.detail b{color:var(--ink)}
   .empty{padding:44px 20px;text-align:center;color:var(--muted);font-family:system-ui,sans-serif}
   footer{margin-top:22px;color:var(--muted);font-family:system-ui,sans-serif;font-size:13px;line-height:1.7;text-align:center}
-  @media (max-width:640px){ th,td{padding:10px 9px} table{min-width:780px} }
+  #filtertoggle{display:none}
+  @media (max-width:700px){
+    .wrap{padding:10px 10px 50px}
+    header{padding:16px 4px 2px}
+    .sub{font-size:14.5px}
+    .controls{gap:8px;margin:12px 0 8px}
+    .controls input,.controls select,.controls button{font-size:16px;min-height:52px;border-radius:12px}
+    #search{flex:1 1 100%}
+    #sort{flex:1 1 55%}
+    #csv{flex:1 1 35%}
+    #filtertoggle{display:block;flex:1 1 100%;background:var(--panel2)}
+    #morecontrols{display:none}
+    #morecontrols.open{display:block}
+    #morecontrols .controls input{flex:1 1 42%}
+    .tablewrap{overflow:visible;border:none;background:none;border-radius:0}
+    table{min-width:0;display:block;font-size:15px}
+    thead{display:none}
+    tbody{display:block}
+    tr.player{display:grid;grid-template-columns:52px 1fr auto;gap:2px 10px;
+      background:var(--panel);border:1px solid var(--line);border-radius:14px;
+      padding:12px 14px;margin:0 0 10px}
+    tr.player td{display:block;border:none;padding:1px 0;text-align:left;white-space:normal}
+    tr.player td.rank{grid-row:1/3;font-size:24px;align-self:center;text-align:center}
+    tr.player td:nth-child(2){font-size:17px}
+    tr.player td:nth-child(3){text-align:right}
+    tr.player td:nth-child(3)::before{content:'Crimes w/o jail';display:block;font-size:10.5px;
+      text-transform:uppercase;letter-spacing:.07em;color:var(--muted);font-weight:400}
+    tr.player td:nth-child(n+4){grid-column:2/4;color:var(--muted);font-size:13.5px}
+    tr.player td:nth-child(n+4)::before{content:attr(data-label)': ';color:var(--gold);
+      font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+    tr.detail{display:block;margin:-4px 0 10px}
+    tr.detail td{display:block;border:1px solid var(--line);border-radius:14px;padding:12px 14px}
+    .empty{display:block}
+  }
 </style>
 </head>
 <body>
@@ -78,7 +111,9 @@
       <option value="stats">Stat range (highest, needs key)</option>
     </select>
     <button id="csv" type="button">Download CSV</button>
+    <button id="filtertoggle" type="button" aria-expanded="false">Stat ranges &amp; filters ▾</button>
   </div>
+  <div id="morecontrols">
   <div class="controls" style="margin-top:0">
     <input id="ffkey" type="password" autocomplete="off"
       placeholder="Optional: your FFScouter-registered Torn key for stat ranges + spies"
@@ -95,6 +130,7 @@
     </select>
     <label style="align-self:center;font-family:system-ui,sans-serif"><input id="spiesonly" type="checkbox"> Spies only</label>
     <button id="statclear" type="button">Clear stat filter</button>
+  </div>
   </div>
 
   <div class="tablewrap">
@@ -217,15 +253,15 @@ function render(){
       <td><a href="${p.profile}" target="_blank" rel="noopener">${p.name}</a>
           <span class="lvl">[${p.id}] · Lv ${p.level}</span></td>
       <td class="score">${fmt(p.crimesWithoutJail)}</td>
-      <td>${fmt(p.adjusted)}</td>
-      <td>${fmt(p.offences)}</td>
-      <td>${fmt(p.jailed)}</td>
-      <td>${fmt(p.failedBusts)}</td>
-      <td>${(p.cleanRate*100).toFixed(2)}%</td>
-      <td>${bountyCell(p)}</td>
-      <td>${statCell(p)}</td>
-      <td>${yday}</td>
-      <td>${move}</td>
+      <td data-label="Adjusted">${fmt(p.adjusted)}</td>
+      <td data-label="Offences">${fmt(p.offences)}</td>
+      <td data-label="Jailed">${fmt(p.jailed)}</td>
+      <td data-label="Failed busts">${fmt(p.failedBusts)}</td>
+      <td data-label="Clean rate">${(p.cleanRate*100).toFixed(2)}%</td>
+      <td data-label="Bounty est.">${bountyCell(p)}</td>
+      <td data-label="Stat range">${statCell(p)}</td>
+      <td data-label="Yesterday">${yday}</td>
+      <td data-label="Move">${move}</td>
     </tr>`;
     return main + (openId === p.id ? detailRow(p) : '');
   }).join('');
@@ -309,6 +345,13 @@ async function loadStats(){
 const savedKey = localStorage.getItem('ffscouter-key');
 if (savedKey) document.getElementById('ffkey').value = savedKey;
 document.getElementById('ffload').addEventListener('click', loadStats);
+document.getElementById('filtertoggle').addEventListener('click', () => {
+  const box = document.getElementById('morecontrols');
+  const open = box.classList.toggle('open');
+  const btn = document.getElementById('filtertoggle');
+  btn.setAttribute('aria-expanded', open);
+  btn.textContent = open ? 'Stat ranges & filters ▴' : 'Stat ranges & filters ▾';
+});
 ['statmin','statmax','statunit','spiesonly'].forEach(id =>
   document.getElementById(id).addEventListener('input', render));
 document.getElementById('statclear').addEventListener('click', () => {
