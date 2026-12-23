@@ -11,8 +11,8 @@ import { fileURLToPath } from 'node:url';
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const API = 'https://api.torn.com/v2';
 const KEY = process.env.TORN_API_KEY || '';
-const POOL_SIZE = Number(process.env.POOL_SIZE || 500);
-const SHOW = Number(process.env.SHOW || 200);
+const POOL_SIZE = Number(process.env.POOL_SIZE || 800);
+const SHOW = Number(process.env.SHOW || 500);
 const RATE_PER_MIN = Number(process.env.RATE_PER_MIN || 75);
 const LIMIT = Number(process.env.LIMIT || 0); // test runs: cap pool size
 
@@ -288,7 +288,7 @@ async function main() {
   const top = ranked.slice(0, SHOW);
   const now = new Date();
   const leaderboard = {
-    title: "Torn's Most Wanted — Top 200 Crimes Without Jail",
+    title: "Torn's Most Wanted — Top 500 Crimes Without Jail",
     updatedAt: now.toISOString(),
     updateNote: 'Updates daily after Torn’s new-day personal-stats snapshot (03:50 TCT). Other players’ stats are daily snapshots, so changes show day over day.',
     poolSize: pool.length,

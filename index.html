@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Torn's Most Wanted — Top 200 Crimes Without Jail</title>
+<title>Torn's Most Wanted — Top 500 Crimes Without Jail</title>
 <meta name="description" content="The top 200 Torn players by crimes committed without jail. Updated daily after Torn's new-day stats snapshot.">
 <meta name="theme-color" content="#14100c">
 <link rel="manifest" href="manifest.webmanifest">
@@ -60,8 +60,8 @@
   <header>
     <div class="kicker">Torn City &middot; Daily Board</div>
     <h1>Torn's <span class="red">Most Wanted</span></h1>
-    <p class="sub">Top 200 by crimes committed without jail — offences minus times jailed,
-      checked across the top 500 offenders, refreshed every Torn day.</p>
+    <p class="sub">Top 500 by crimes committed without jail — offences minus times jailed,
+      checked across the top 800 offenders, refreshed every Torn day.</p>
     <div class="meta" id="meta"></div>
   </header>
 
@@ -86,6 +86,16 @@
     <button id="ffload" type="button">Load stat ranges</button>
   </div>
   <div class="meta" id="ffmeta"></div>
+  <div class="controls" style="margin-top:0">
+    <input id="statmin" type="number" min="0" step="any" placeholder="Min stats (e.g. 500)" aria-label="Minimum total stats">
+    <input id="statmax" type="number" min="0" step="any" placeholder="Max stats (e.g. 2)" aria-label="Maximum total stats">
+    <select id="statunit" aria-label="Stat unit">
+      <option value="1000000">million</option>
+      <option value="1000000000">billion</option>
+    </select>
+    <label style="align-self:center;font-family:system-ui,sans-serif"><input id="spiesonly" type="checkbox"> Spies only</label>
+    <button id="statclear" type="button">Clear stat filter</button>
+  </div>
 
   <div class="tablewrap">
     <table>
@@ -166,7 +176,15 @@ function detailRow(p){
 function render(){
   const q = document.getElementById('search').value.trim().toLowerCase();
   const sort = document.getElementById('sort').value;
+  const unit = Number(document.getElementById('statunit').value);
+  const smin = parseFloat(document.getElementById('statmin').value);
+  const smax = parseFloat(document.getElementById('statmax').value);
+  const spiesOnly = document.getElementById('spiesonly').checked;
+  const statTotal = p => STATS[p.id]?.spies?.[0]?.total ?? STATS[p.id]?.bs_estimate ?? null;
   let list = DATA.players.filter(p => !q || p.name.toLowerCase().includes(q));
+  if (spiesOnly) list = list.filter(p => STATS[p.id]?.spies?.length);
+  if (!Number.isNaN(smin)) list = list.filter(p => { const t = statTotal(p); return t != null && t >= smin * unit; });
+  if (!Number.isNaN(smax)) list = list.filter(p => { const t = statTotal(p); return t != null && t <= smax * unit; });
   const by = {
     rank:(a,b)=>a.rank-b.rank,
     adjusted:(a,b)=>b.adjusted-a.adjusted,
@@ -182,7 +200,7 @@ function render(){
   const rows = document.getElementById('rows');
   if (!list.length){
     rows.innerHTML = `<tr><td colspan="12" class="empty">${DATA.players.length
-      ? 'No player matches that search.'
+      ? 'No player matches that search/filter. Stat filters need FFScouter ranges loaded above.'
       : 'Waiting for the first daily update — the board fills in once the updater runs.'}</td></tr>`;
     return;
   }
@@ -250,7 +268,7 @@ async function load(){
     : 'not yet';
   meta.innerHTML = `
     <span class="chip">Updated <b>${when}</b></span>
-    <span class="chip">Pool checked <b>${fmt(DATA.checked || 0)}</b> of top ${fmt(DATA.poolSize || 500)}</span>
+    <span class="chip">Pool checked <b>${fmt(DATA.checked || 0)}</b> of top ${fmt(DATA.poolSize || 800)}</span>
     <span class="chip">Next update <b>03:50 TCT daily</b></span>`;
   document.getElementById('foot').innerHTML =
     `${DATA.updateNote || ''}<br>Tap a player row for their crime mix, busts, and bail record.
@@ -271,10 +289,14 @@ async function loadStats(){
   localStorage.setItem('ffscouter-key', key);
   meta.innerHTML = '<span class="chip">Loading stat ranges from FFScouter…</span>';
   try {
-    const ids = DATA.players.map(p => p.id).join(',');
-    const res = await fetch(`https://ffscouter.com/api/v1/get-stats?key=${encodeURIComponent(key)}&targets=${ids}`);
-    const body = await res.json();
-    if (!res.ok || !Array.isArray(body)) throw new Error(body.error || ('HTTP ' + res.status));
+    const body = [];
+    for (let i = 0; i < DATA.players.length; i += 200){
+      const ids = DATA.players.slice(i, i + 200).map(p => p.id).join(',');
+      const res = await fetch(`https://ffscouter.com/api/v1/get-stats?key=${encodeURIComponent(key)}&targets=${ids}`);
+      const part = await res.json();
+      if (!res.ok || !Array.isArray(part)) throw new Error(part.error || ('HTTP ' + res.status));
+      body.push(...part);
+    }
     STATS = Object.fromEntries(body.map(r => [r.player_id, r]));
     const spies = body.filter(r => r.spies && r.spies.length).length;
     const ests = body.filter(r => !(r.spies && r.spies.length) && r.bs_estimate).length;
@@ -287,6 +309,14 @@ async function loadStats(){
 const savedKey = localStorage.getItem('ffscouter-key');
 if (savedKey) document.getElementById('ffkey').value = savedKey;
 document.getElementById('ffload').addEventListener('click', loadStats);
+['statmin','statmax','statunit','spiesonly'].forEach(id =>
+  document.getElementById(id).addEventListener('input', render));
+document.getElementById('statclear').addEventListener('click', () => {
+  document.getElementById('statmin').value = '';
+  document.getElementById('statmax').value = '';
+  document.getElementById('spiesonly').checked = false;
+  render();
+});
 document.getElementById('search').addEventListener('input', render);
 document.getElementById('sort').addEventListener('change', render);
 document.getElementById('csv').addEventListener('click', downloadCsv);

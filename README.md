@@ -1,7 +1,7 @@
-# Torn's Most Wanted — Top 200 Crimes Without Jail
+# Torn's Most Wanted — Top 500 Crimes Without Jail
 
-A daily leaderboard of the top 200 Torn players by crimes committed without
-jail (total criminal offences minus times jailed), checked across the top 500
+A daily leaderboard of the top 500 Torn players by crimes committed without
+jail (total criminal offences minus times jailed), checked across the top 800
 offenders so nobody outside the cut-off can sneak in after the subtraction.
 
 Live board: https://mrcommanderbanks.github.io/torn-most-wanted/
@@ -12,7 +12,7 @@ Live board: https://mrcommanderbanks.github.io/torn-most-wanted/
   Torn personal stats for other players are daily snapshots, so the main
   03:50 run lands after Torn's new-day stats update; the early run only
   publishes if the numbers actually changed.
-- The updater pulls the Hall of Fame top 500 by criminal offences, then each
+- The updater pulls the Hall of Fame top 800 by criminal offences, then each
   player's **Jail** and **Criminal Offenses** personal-stat categories
   (about 1,000 paced API calls, under Torn's 100/min limit).
 - It writes `data/leaderboard.json`, keeps yesterday's snapshot in
