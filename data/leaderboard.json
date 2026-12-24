@@ -1,6 +1,6 @@
 {
   "title": "Torn's Most Wanted — Top 500 Crimes Without Jail",
-  "updatedAt": "2026-12-24T06:44:31.483Z",
+  "updatedAt": "2026-12-24T11:19:18.272Z",
   "updateNote": "Updates daily after Torn’s new-day personal-stats snapshot (03:50 TCT). Other players’ stats are daily snapshots, so changes show day over day.",
   "poolSize": 800,
   "checked": 800,
@@ -34,7 +34,7 @@
         "organisedcrimes": 544
       },
       "rankDelta": 0,
-      "offencesDelta": 202,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 552,
       "trackingSince": "2026-12-23",
@@ -72,7 +72,7 @@
         "organisedcrimes": 479
       },
       "rankDelta": 0,
-      "offencesDelta": 282,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 519,
       "trackingSince": "2026-12-23",
@@ -110,7 +110,7 @@
         "organisedcrimes": 477
       },
       "rankDelta": 0,
-      "offencesDelta": 58,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 179,
       "trackingSince": "2026-12-23",
@@ -126,30 +126,30 @@
       "name": "JARANI",
       "level": 94,
       "profile": "https://www.torn.com/profiles.php?XID=677066",
-      "offences": 915807,
+      "offences": 915842,
       "jailed": 594,
       "failedBusts": 132,
       "peopleBusted": 902,
       "peopleBailed": 9,
       "bailFees": 45963574,
-      "crimesWithoutJail": 915213,
-      "adjusted": 915345,
-      "cleanRate": 0.9993513917233653,
-      "crimesPerJail": 1541.7626262626263,
+      "crimesWithoutJail": 915248,
+      "adjusted": 915380,
+      "cleanRate": 0.9993514165107081,
+      "crimesPerJail": 1541.8215488215487,
       "breakdown": {
         "theft": 8270,
         "fraud": 2505,
         "organisedcrimes": 455
       },
       "rankDelta": 0,
-      "offencesDelta": 208,
+      "offencesDelta": 35,
       "jailedDelta": 0,
-      "offencesSinceJail": 310,
+      "offencesSinceJail": 345,
       "trackingSince": "2026-12-23",
       "lastJailedDay": null,
       "bounty": {
-        "low": 93000,
-        "high": 744000
+        "low": 103500,
+        "high": 828000
       }
     },
     {
@@ -212,8 +212,8 @@
         "organisedcrimes": 450
       },
       "rankDelta": 0,
-      "offencesDelta": 244,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -228,30 +228,30 @@
       "name": "BeastArrow",
       "level": 100,
       "profile": "https://www.torn.com/profiles.php?XID=584612",
-      "offences": 821436,
+      "offences": 821470,
       "jailed": 540,
       "failedBusts": 292,
       "peopleBusted": 1287,
       "peopleBailed": 20,
       "bailFees": 5625173,
-      "crimesWithoutJail": 820896,
-      "adjusted": 821188,
-      "cleanRate": 0.9993426146407024,
-      "crimesPerJail": 1521.1777777777777,
+      "crimesWithoutJail": 820930,
+      "adjusted": 821222,
+      "cleanRate": 0.9993426418493676,
+      "crimesPerJail": 1521.2407407407406,
       "breakdown": {
         "theft": 38006,
         "fraud": 10000,
         "organisedcrimes": 0
       },
       "rankDelta": 0,
-      "offencesDelta": 143,
+      "offencesDelta": 34,
       "jailedDelta": 0,
-      "offencesSinceJail": 249,
+      "offencesSinceJail": 283,
       "trackingSince": "2026-12-23",
       "lastJailedDay": null,
       "bounty": {
-        "low": 74700,
-        "high": 597600
+        "low": 84900,
+        "high": 679200
       }
     },
     {
@@ -281,8 +281,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 520
       },
-      "rankDelta": 1,
-      "offencesDelta": 187,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 440,
       "trackingSince": "2026-12-23",
@@ -319,8 +319,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 575
       },
-      "rankDelta": -1,
-      "offencesDelta": 30,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 67,
       "trackingSince": "2026-12-23",
@@ -358,7 +358,7 @@
         "organisedcrimes": 283
       },
       "rankDelta": 0,
-      "offencesDelta": 304,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 540,
       "trackingSince": "2026-12-23",
@@ -396,8 +396,8 @@
         "organisedcrimes": 600
       },
       "rankDelta": 0,
-      "offencesDelta": 147,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -412,30 +412,30 @@
       "name": "stanger11",
       "level": 100,
       "profile": "https://www.torn.com/profiles.php?XID=133881",
-      "offences": 570074,
+      "offences": 570086,
       "jailed": 3361,
       "failedBusts": 969,
       "peopleBusted": 8002,
       "peopleBailed": 1183,
       "bailFees": 27279798,
-      "crimesWithoutJail": 566713,
-      "adjusted": 567682,
-      "cleanRate": 0.9941042741819484,
-      "crimesPerJail": 169.6144004760488,
+      "crimesWithoutJail": 566725,
+      "adjusted": 567694,
+      "cleanRate": 0.9941043982837677,
+      "crimesPerJail": 169.61797084201132,
       "breakdown": {
         "theft": 25008,
         "fraud": 25000,
         "organisedcrimes": 552
       },
       "rankDelta": 0,
-      "offencesDelta": 224,
+      "offencesDelta": 12,
       "jailedDelta": 0,
-      "offencesSinceJail": 268,
+      "offencesSinceJail": 280,
       "trackingSince": "2026-12-23",
       "lastJailedDay": null,
       "bounty": {
-        "low": 80400,
-        "high": 643200
+        "low": 84000,
+        "high": 672000
       }
     },
     {
@@ -466,7 +466,7 @@
         "organisedcrimes": 509
       },
       "rankDelta": 0,
-      "offencesDelta": 233,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 446,
       "trackingSince": "2026-12-23",
@@ -504,7 +504,7 @@
         "organisedcrimes": 423
       },
       "rankDelta": 0,
-      "offencesDelta": 227,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 438,
       "trackingSince": "2026-12-23",
@@ -542,7 +542,7 @@
         "organisedcrimes": 551
       },
       "rankDelta": 0,
-      "offencesDelta": 345,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 345,
       "trackingSince": "2026-12-23",
@@ -580,8 +580,8 @@
         "organisedcrimes": 636
       },
       "rankDelta": 0,
-      "offencesDelta": 101,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -618,7 +618,7 @@
         "organisedcrimes": 459
       },
       "rankDelta": 0,
-      "offencesDelta": 136,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 297,
       "trackingSince": "2026-12-23",
@@ -656,7 +656,7 @@
         "organisedcrimes": 456
       },
       "rankDelta": 0,
-      "offencesDelta": 90,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 90,
       "trackingSince": "2026-12-23",
@@ -732,7 +732,7 @@
         "organisedcrimes": 408
       },
       "rankDelta": 0,
-      "offencesDelta": 374,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 601,
       "trackingSince": "2026-12-23",
@@ -770,8 +770,8 @@
         "organisedcrimes": 555
       },
       "rankDelta": 0,
-      "offencesDelta": 33,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -808,7 +808,7 @@
         "organisedcrimes": 2151
       },
       "rankDelta": 0,
-      "offencesDelta": 45,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 45,
       "trackingSince": "2026-12-23",
@@ -877,8 +877,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 580
       },
-      "rankDelta": 1,
-      "offencesDelta": 373,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 586,
       "trackingSince": "2026-12-23",
@@ -915,8 +915,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 403
       },
-      "rankDelta": -1,
-      "offencesDelta": 170,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 170,
       "trackingSince": "2026-12-23",
@@ -954,7 +954,7 @@
         "organisedcrimes": 738
       },
       "rankDelta": 0,
-      "offencesDelta": 93,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 142,
       "trackingSince": "2026-12-23",
@@ -992,7 +992,7 @@
         "organisedcrimes": 520
       },
       "rankDelta": 0,
-      "offencesDelta": 183,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 288,
       "trackingSince": "2026-12-23",
@@ -1030,8 +1030,8 @@
         "organisedcrimes": 408
       },
       "rankDelta": 0,
-      "offencesDelta": 82,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -1068,7 +1068,7 @@
         "organisedcrimes": 487
       },
       "rankDelta": 0,
-      "offencesDelta": 95,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 191,
       "trackingSince": "2026-12-23",
@@ -1084,30 +1084,30 @@
       "name": "Lone_Legion",
       "level": 100,
       "profile": "https://www.torn.com/profiles.php?XID=1714439",
-      "offences": 401886,
+      "offences": 401899,
       "jailed": 935,
       "failedBusts": 659,
       "peopleBusted": 6774,
       "peopleBailed": 8,
       "bailFees": 22199905,
-      "crimesWithoutJail": 400951,
-      "adjusted": 401610,
-      "cleanRate": 0.997673469590879,
-      "crimesPerJail": 429.8245989304813,
+      "crimesWithoutJail": 400964,
+      "adjusted": 401623,
+      "cleanRate": 0.9976735448458444,
+      "crimesPerJail": 429.83850267379677,
       "breakdown": {
-        "theft": 386322,
+        "theft": 386335,
         "fraud": 4,
         "organisedcrimes": 646
       },
       "rankDelta": 0,
-      "offencesDelta": 92,
+      "offencesDelta": 13,
       "jailedDelta": 0,
-      "offencesSinceJail": 120,
+      "offencesSinceJail": 133,
       "trackingSince": "2026-12-23",
       "lastJailedDay": "2026-12-23",
       "bounty": {
-        "low": 36000,
-        "high": 288000
+        "low": 39900,
+        "high": 319200
       }
     },
     {
@@ -1138,7 +1138,7 @@
         "organisedcrimes": 531
       },
       "rankDelta": 0,
-      "offencesDelta": 249,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 482,
       "trackingSince": "2026-12-23",
@@ -1176,7 +1176,7 @@
         "organisedcrimes": 540
       },
       "rankDelta": 0,
-      "offencesDelta": 162,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 678,
       "trackingSince": "2026-12-23",
@@ -1214,7 +1214,7 @@
         "organisedcrimes": 491
       },
       "rankDelta": 0,
-      "offencesDelta": 296,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 557,
       "trackingSince": "2026-12-23",
@@ -1252,7 +1252,7 @@
         "organisedcrimes": 403
       },
       "rankDelta": 0,
-      "offencesDelta": 140,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 290,
       "trackingSince": "2026-12-23",
@@ -1290,7 +1290,7 @@
         "organisedcrimes": 553
       },
       "rankDelta": 0,
-      "offencesDelta": 232,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 468,
       "trackingSince": "2026-12-23",
@@ -1328,7 +1328,7 @@
         "organisedcrimes": 585
       },
       "rankDelta": 0,
-      "offencesDelta": 558,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 937,
       "trackingSince": "2026-12-23",
@@ -1366,7 +1366,7 @@
         "organisedcrimes": 466
       },
       "rankDelta": 0,
-      "offencesDelta": 83,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 133,
       "trackingSince": "2026-12-23",
@@ -1404,7 +1404,7 @@
         "organisedcrimes": 459
       },
       "rankDelta": 0,
-      "offencesDelta": 211,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 422,
       "trackingSince": "2026-12-23",
@@ -1442,7 +1442,7 @@
         "organisedcrimes": 499
       },
       "rankDelta": 0,
-      "offencesDelta": 86,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 155,
       "trackingSince": "2026-12-23",
@@ -1480,7 +1480,7 @@
         "organisedcrimes": 610
       },
       "rankDelta": 0,
-      "offencesDelta": 109,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 109,
       "trackingSince": "2026-12-23",
@@ -1518,8 +1518,8 @@
         "organisedcrimes": 669
       },
       "rankDelta": 0,
-      "offencesDelta": 182,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -1556,7 +1556,7 @@
         "organisedcrimes": 475
       },
       "rankDelta": 0,
-      "offencesDelta": 42,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 90,
       "trackingSince": "2026-12-23",
@@ -1594,7 +1594,7 @@
         "organisedcrimes": 488
       },
       "rankDelta": 0,
-      "offencesDelta": 93,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 93,
       "trackingSince": "2026-12-23",
@@ -1632,8 +1632,8 @@
         "organisedcrimes": 732
       },
       "rankDelta": 0,
-      "offencesDelta": 230,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -1670,7 +1670,7 @@
         "organisedcrimes": 500
       },
       "rankDelta": 0,
-      "offencesDelta": 121,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 239,
       "trackingSince": "2026-12-23",
@@ -1708,7 +1708,7 @@
         "organisedcrimes": 561
       },
       "rankDelta": 0,
-      "offencesDelta": 251,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 251,
       "trackingSince": "2026-12-23",
@@ -1746,7 +1746,7 @@
         "organisedcrimes": 493
       },
       "rankDelta": 0,
-      "offencesDelta": 111,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 111,
       "trackingSince": "2026-12-23",
@@ -1784,7 +1784,7 @@
         "organisedcrimes": 569
       },
       "rankDelta": 0,
-      "offencesDelta": 179,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 179,
       "trackingSince": "2026-12-23",
@@ -1822,7 +1822,7 @@
         "organisedcrimes": 509
       },
       "rankDelta": 0,
-      "offencesDelta": 78,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 78,
       "trackingSince": "2026-12-23",
@@ -1860,8 +1860,8 @@
         "organisedcrimes": 567
       },
       "rankDelta": 0,
-      "offencesDelta": 97,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -1898,7 +1898,7 @@
         "organisedcrimes": 591
       },
       "rankDelta": 0,
-      "offencesDelta": 72,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 145,
       "trackingSince": "2026-12-23",
@@ -1968,7 +1968,7 @@
         "organisedcrimes": 514
       },
       "rankDelta": 0,
-      "offencesDelta": 118,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 218,
       "trackingSince": "2026-12-23",
@@ -2006,7 +2006,7 @@
         "organisedcrimes": 542
       },
       "rankDelta": 0,
-      "offencesDelta": 195,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 308,
       "trackingSince": "2026-12-23",
@@ -2044,7 +2044,7 @@
         "organisedcrimes": 766
       },
       "rankDelta": 0,
-      "offencesDelta": 264,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 706,
       "trackingSince": "2026-12-23",
@@ -2082,7 +2082,7 @@
         "organisedcrimes": 486
       },
       "rankDelta": 0,
-      "offencesDelta": 122,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 217,
       "trackingSince": "2026-12-23",
@@ -2152,7 +2152,7 @@
         "organisedcrimes": 682
       },
       "rankDelta": 0,
-      "offencesDelta": 210,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 401,
       "trackingSince": "2026-12-23",
@@ -2189,8 +2189,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 467
       },
-      "rankDelta": 1,
-      "offencesDelta": 327,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 612,
       "trackingSince": "2026-12-23",
@@ -2227,8 +2227,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 514
       },
-      "rankDelta": -1,
-      "offencesDelta": 155,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 155,
       "trackingSince": "2026-12-23",
@@ -2260,7 +2260,7 @@
         "organisedcrimes": 363
       },
       "rankDelta": 0,
-      "offencesDelta": 3,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 3,
       "trackingSince": "2026-12-23",
@@ -2298,7 +2298,7 @@
         "organisedcrimes": 489
       },
       "rankDelta": 0,
-      "offencesDelta": 338,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 517,
       "trackingSince": "2026-12-23",
@@ -2336,7 +2336,7 @@
         "organisedcrimes": 11
       },
       "rankDelta": 0,
-      "offencesDelta": 33,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 66,
       "trackingSince": "2026-12-23",
@@ -2374,7 +2374,7 @@
         "organisedcrimes": 511
       },
       "rankDelta": 0,
-      "offencesDelta": 88,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 190,
       "trackingSince": "2026-12-23",
@@ -2412,7 +2412,7 @@
         "organisedcrimes": 485
       },
       "rankDelta": 0,
-      "offencesDelta": 70,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 137,
       "trackingSince": "2026-12-23",
@@ -2482,7 +2482,7 @@
         "organisedcrimes": 480
       },
       "rankDelta": 0,
-      "offencesDelta": 89,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 184,
       "trackingSince": "2026-12-23",
@@ -2519,8 +2519,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 608
       },
-      "rankDelta": 1,
-      "offencesDelta": 232,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 400,
       "trackingSince": "2026-12-23",
@@ -2557,8 +2557,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 521
       },
-      "rankDelta": -1,
-      "offencesDelta": 135,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 307,
       "trackingSince": "2026-12-23",
@@ -2596,7 +2596,7 @@
         "organisedcrimes": 510
       },
       "rankDelta": 0,
-      "offencesDelta": 68,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 132,
       "trackingSince": "2026-12-23",
@@ -2634,8 +2634,8 @@
         "organisedcrimes": 493
       },
       "rankDelta": 0,
-      "offencesDelta": 146,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -2672,7 +2672,7 @@
         "organisedcrimes": 455
       },
       "rankDelta": 0,
-      "offencesDelta": 109,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 248,
       "trackingSince": "2026-12-23",
@@ -2710,8 +2710,8 @@
         "organisedcrimes": 433
       },
       "rankDelta": 0,
-      "offencesDelta": 161,
-      "jailedDelta": 6,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -2748,7 +2748,7 @@
         "organisedcrimes": 541
       },
       "rankDelta": 0,
-      "offencesDelta": 147,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 234,
       "trackingSince": "2026-12-23",
@@ -2786,7 +2786,7 @@
         "organisedcrimes": 352
       },
       "rankDelta": 0,
-      "offencesDelta": 198,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 198,
       "trackingSince": "2026-12-23",
@@ -2824,7 +2824,7 @@
         "organisedcrimes": 520
       },
       "rankDelta": 0,
-      "offencesDelta": 167,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 296,
       "trackingSince": "2026-12-23",
@@ -2862,7 +2862,7 @@
         "organisedcrimes": 505
       },
       "rankDelta": 0,
-      "offencesDelta": 63,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 63,
       "trackingSince": "2026-12-23",
@@ -2900,7 +2900,7 @@
         "organisedcrimes": 510
       },
       "rankDelta": 0,
-      "offencesDelta": 84,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 84,
       "trackingSince": "2026-12-23",
@@ -2938,8 +2938,8 @@
         "organisedcrimes": 482
       },
       "rankDelta": 0,
-      "offencesDelta": 107,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -2976,7 +2976,7 @@
         "organisedcrimes": 480
       },
       "rankDelta": 0,
-      "offencesDelta": 47,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 93,
       "trackingSince": "2026-12-23",
@@ -3014,7 +3014,7 @@
         "organisedcrimes": 474
       },
       "rankDelta": 0,
-      "offencesDelta": 57,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 94,
       "trackingSince": "2026-12-23",
@@ -3026,6 +3026,38 @@
     },
     {
       "rank": 82,
+      "id": 433474,
+      "name": "Pepo_Tarado_3K5",
+      "level": 69,
+      "profile": "https://www.torn.com/profiles.php?XID=433474",
+      "offences": 292932,
+      "jailed": 5410,
+      "failedBusts": 4705,
+      "peopleBusted": 18902,
+      "peopleBailed": 1276,
+      "bailFees": 103626596,
+      "crimesWithoutJail": 287522,
+      "adjusted": 292227,
+      "cleanRate": 0.9815315499842967,
+      "crimesPerJail": 54.146395563770795,
+      "breakdown": {
+        "theft": 17335,
+        "fraud": 9901,
+        "organisedcrimes": 48
+      },
+      "rankDelta": 1,
+      "offencesDelta": 165,
+      "jailedDelta": 0,
+      "offencesSinceJail": 332,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 99600,
+        "high": 796800
+      }
+    },
+    {
+      "rank": 83,
       "id": 117259,
       "name": "Ranf",
       "level": 100,
@@ -3051,8 +3083,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 428
       },
-      "rankDelta": 0,
-      "offencesDelta": 88,
+      "rankDelta": -1,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 186,
       "trackingSince": "2026-12-23",
@@ -3060,38 +3092,6 @@
       "bounty": {
         "low": 55800,
         "high": 446400
-      }
-    },
-    {
-      "rank": 83,
-      "id": 433474,
-      "name": "Pepo_Tarado_3K5",
-      "level": 69,
-      "profile": "https://www.torn.com/profiles.php?XID=433474",
-      "offences": 292767,
-      "jailed": 5410,
-      "failedBusts": 4705,
-      "peopleBusted": 18902,
-      "peopleBailed": 1276,
-      "bailFees": 103626596,
-      "crimesWithoutJail": 287357,
-      "adjusted": 292062,
-      "cleanRate": 0.9815211413854703,
-      "crimesPerJail": 54.11589648798521,
-      "breakdown": {
-        "theft": 17335,
-        "fraud": 9901,
-        "organisedcrimes": 48
-      },
-      "rankDelta": 0,
-      "offencesDelta": 69,
-      "jailedDelta": 0,
-      "offencesSinceJail": 167,
-      "trackingSince": "2026-12-23",
-      "lastJailedDay": null,
-      "bounty": {
-        "low": 50100,
-        "high": 400800
       }
     },
     {
@@ -3121,8 +3121,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 494
       },
-      "rankDelta": 1,
-      "offencesDelta": 148,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 200,
       "trackingSince": "2026-12-23",
@@ -3159,9 +3159,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 636
       },
-      "rankDelta": -1,
-      "offencesDelta": 137,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -3198,7 +3198,7 @@
         "organisedcrimes": 518
       },
       "rankDelta": 0,
-      "offencesDelta": 158,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 281,
       "trackingSince": "2026-12-23",
@@ -3236,7 +3236,7 @@
         "organisedcrimes": 676
       },
       "rankDelta": 0,
-      "offencesDelta": 74,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 226,
       "trackingSince": "2026-12-23",
@@ -3350,7 +3350,7 @@
         "organisedcrimes": 513
       },
       "rankDelta": 0,
-      "offencesDelta": 88,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 199,
       "trackingSince": "2026-12-23",
@@ -3388,7 +3388,7 @@
         "organisedcrimes": 504
       },
       "rankDelta": 0,
-      "offencesDelta": 67,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 132,
       "trackingSince": "2026-12-23",
@@ -3426,8 +3426,8 @@
         "organisedcrimes": 700
       },
       "rankDelta": 0,
-      "offencesDelta": 149,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -3464,7 +3464,7 @@
         "organisedcrimes": 479
       },
       "rankDelta": 0,
-      "offencesDelta": 157,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 368,
       "trackingSince": "2026-12-23",
@@ -3501,8 +3501,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 506
       },
-      "rankDelta": 1,
-      "offencesDelta": 140,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 140,
       "trackingSince": "2026-12-23",
@@ -3539,8 +3539,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 409
       },
-      "rankDelta": -1,
-      "offencesDelta": 20,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 64,
       "trackingSince": "2026-12-23",
@@ -3578,8 +3578,8 @@
         "organisedcrimes": 489
       },
       "rankDelta": 0,
-      "offencesDelta": 190,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -3616,7 +3616,7 @@
         "organisedcrimes": 489
       },
       "rankDelta": 0,
-      "offencesDelta": 217,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 217,
       "trackingSince": "2026-12-23",
@@ -3654,7 +3654,7 @@
         "organisedcrimes": 564
       },
       "rankDelta": 0,
-      "offencesDelta": 56,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 56,
       "trackingSince": "2026-12-23",
@@ -3692,7 +3692,7 @@
         "organisedcrimes": 486
       },
       "rankDelta": 0,
-      "offencesDelta": 239,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 459,
       "trackingSince": "2026-12-23",
@@ -3730,7 +3730,7 @@
         "organisedcrimes": 499
       },
       "rankDelta": 0,
-      "offencesDelta": 122,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 122,
       "trackingSince": "2026-12-23",
@@ -3768,8 +3768,8 @@
         "organisedcrimes": 543
       },
       "rankDelta": 0,
-      "offencesDelta": 108,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -3806,7 +3806,7 @@
         "organisedcrimes": 439
       },
       "rankDelta": 0,
-      "offencesDelta": 87,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 87,
       "trackingSince": "2026-12-23",
@@ -3844,7 +3844,7 @@
         "organisedcrimes": 506
       },
       "rankDelta": 0,
-      "offencesDelta": 86,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 86,
       "trackingSince": "2026-12-23",
@@ -3882,7 +3882,7 @@
         "organisedcrimes": 521
       },
       "rankDelta": 0,
-      "offencesDelta": 291,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 519,
       "trackingSince": "2026-12-23",
@@ -3920,7 +3920,7 @@
         "organisedcrimes": 454
       },
       "rankDelta": 0,
-      "offencesDelta": 54,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 54,
       "trackingSince": "2026-12-23",
@@ -3957,8 +3957,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 507
       },
-      "rankDelta": 1,
-      "offencesDelta": 80,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 171,
       "trackingSince": "2026-12-23",
@@ -3995,8 +3995,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 533
       },
-      "rankDelta": -1,
-      "offencesDelta": 40,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 40,
       "trackingSince": "2026-12-23",
@@ -4034,7 +4034,7 @@
         "organisedcrimes": 423
       },
       "rankDelta": 0,
-      "offencesDelta": 71,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 135,
       "trackingSince": "2026-12-23",
@@ -4072,7 +4072,7 @@
         "organisedcrimes": 508
       },
       "rankDelta": 0,
-      "offencesDelta": 170,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 316,
       "trackingSince": "2026-12-23",
@@ -4110,7 +4110,7 @@
         "organisedcrimes": 404
       },
       "rankDelta": 0,
-      "offencesDelta": 81,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 199,
       "trackingSince": "2026-12-23",
@@ -4148,7 +4148,7 @@
         "organisedcrimes": 545
       },
       "rankDelta": 0,
-      "offencesDelta": 61,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 121,
       "trackingSince": "2026-12-23",
@@ -4185,8 +4185,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 506
       },
-      "rankDelta": 1,
-      "offencesDelta": 204,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 385,
       "trackingSince": "2026-12-23",
@@ -4223,8 +4223,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 577
       },
-      "rankDelta": -1,
-      "offencesDelta": 43,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 123,
       "trackingSince": "2026-12-23",
@@ -4262,7 +4262,7 @@
         "organisedcrimes": 500
       },
       "rankDelta": 0,
-      "offencesDelta": 235,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 462,
       "trackingSince": "2026-12-23",
@@ -4300,8 +4300,8 @@
         "organisedcrimes": 539
       },
       "rankDelta": 0,
-      "offencesDelta": 9,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -4338,7 +4338,7 @@
         "organisedcrimes": 523
       },
       "rankDelta": 0,
-      "offencesDelta": 47,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 111,
       "trackingSince": "2026-12-23",
@@ -4376,7 +4376,7 @@
         "organisedcrimes": 474
       },
       "rankDelta": 0,
-      "offencesDelta": 78,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 176,
       "trackingSince": "2026-12-23",
@@ -4414,7 +4414,7 @@
         "organisedcrimes": 603
       },
       "rankDelta": 0,
-      "offencesDelta": 56,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 151,
       "trackingSince": "2026-12-23",
@@ -4452,7 +4452,7 @@
         "organisedcrimes": 655
       },
       "rankDelta": 0,
-      "offencesDelta": 155,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 155,
       "trackingSince": "2026-12-23",
@@ -4490,7 +4490,7 @@
         "organisedcrimes": 552
       },
       "rankDelta": 0,
-      "offencesDelta": 45,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 91,
       "trackingSince": "2026-12-23",
@@ -4528,7 +4528,7 @@
         "organisedcrimes": 525
       },
       "rankDelta": 0,
-      "offencesDelta": 103,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 228,
       "trackingSince": "2026-12-23",
@@ -4566,7 +4566,7 @@
         "organisedcrimes": 487
       },
       "rankDelta": 0,
-      "offencesDelta": 185,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 185,
       "trackingSince": "2026-12-23",
@@ -4604,7 +4604,7 @@
         "organisedcrimes": 489
       },
       "rankDelta": 0,
-      "offencesDelta": 126,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 255,
       "trackingSince": "2026-12-23",
@@ -4642,7 +4642,7 @@
         "organisedcrimes": 530
       },
       "rankDelta": 0,
-      "offencesDelta": 77,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 173,
       "trackingSince": "2026-12-23",
@@ -4680,7 +4680,7 @@
         "organisedcrimes": 556
       },
       "rankDelta": 0,
-      "offencesDelta": 110,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 110,
       "trackingSince": "2026-12-23",
@@ -4717,8 +4717,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 499
       },
-      "rankDelta": 1,
-      "offencesDelta": 114,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 270,
       "trackingSince": "2026-12-23",
@@ -4755,8 +4755,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 500
       },
-      "rankDelta": 1,
-      "offencesDelta": 93,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 196,
       "trackingSince": "2026-12-23",
@@ -4787,7 +4787,7 @@
         "fraud": 19633,
         "organisedcrimes": 234
       },
-      "rankDelta": -2,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 0,
@@ -4826,8 +4826,8 @@
         "organisedcrimes": 491
       },
       "rankDelta": 0,
-      "offencesDelta": 59,
-      "jailedDelta": 9,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -4864,7 +4864,7 @@
         "organisedcrimes": 527
       },
       "rankDelta": 0,
-      "offencesDelta": 64,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 170,
       "trackingSince": "2026-12-23",
@@ -4902,7 +4902,7 @@
         "organisedcrimes": 515
       },
       "rankDelta": 0,
-      "offencesDelta": 58,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 144,
       "trackingSince": "2026-12-23",
@@ -4940,7 +4940,7 @@
         "organisedcrimes": 527
       },
       "rankDelta": 0,
-      "offencesDelta": 121,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 232,
       "trackingSince": "2026-12-23",
@@ -4978,8 +4978,8 @@
         "organisedcrimes": 477
       },
       "rankDelta": 0,
-      "offencesDelta": 91,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -5016,7 +5016,7 @@
         "organisedcrimes": 523
       },
       "rankDelta": 0,
-      "offencesDelta": 31,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 84,
       "trackingSince": "2026-12-23",
@@ -5054,7 +5054,7 @@
         "organisedcrimes": 571
       },
       "rankDelta": 0,
-      "offencesDelta": 116,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 116,
       "trackingSince": "2026-12-23",
@@ -5092,7 +5092,7 @@
         "organisedcrimes": 513
       },
       "rankDelta": 0,
-      "offencesDelta": 96,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 96,
       "trackingSince": "2026-12-23",
@@ -5130,7 +5130,7 @@
         "organisedcrimes": 507
       },
       "rankDelta": 0,
-      "offencesDelta": 81,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 152,
       "trackingSince": "2026-12-23",
@@ -5168,7 +5168,7 @@
         "organisedcrimes": 500
       },
       "rankDelta": 0,
-      "offencesDelta": 275,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 477,
       "trackingSince": "2026-12-23",
@@ -5206,7 +5206,7 @@
         "organisedcrimes": 438
       },
       "rankDelta": 0,
-      "offencesDelta": 154,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 154,
       "trackingSince": "2026-12-23",
@@ -5244,7 +5244,7 @@
         "organisedcrimes": 532
       },
       "rankDelta": 0,
-      "offencesDelta": 122,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 222,
       "trackingSince": "2026-12-23",
@@ -5282,8 +5282,8 @@
         "organisedcrimes": 519
       },
       "rankDelta": 0,
-      "offencesDelta": 92,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -5320,7 +5320,7 @@
         "organisedcrimes": 541
       },
       "rankDelta": 0,
-      "offencesDelta": 162,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 162,
       "trackingSince": "2026-12-23",
@@ -5358,7 +5358,7 @@
         "organisedcrimes": 450
       },
       "rankDelta": 0,
-      "offencesDelta": 73,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 73,
       "trackingSince": "2026-12-23",
@@ -5396,7 +5396,7 @@
         "organisedcrimes": 473
       },
       "rankDelta": 0,
-      "offencesDelta": 80,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 177,
       "trackingSince": "2026-12-23",
@@ -5434,8 +5434,8 @@
         "organisedcrimes": 445
       },
       "rankDelta": 0,
-      "offencesDelta": 97,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -5472,7 +5472,7 @@
         "organisedcrimes": 504
       },
       "rankDelta": 0,
-      "offencesDelta": 84,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 184,
       "trackingSince": "2026-12-23",
@@ -5510,7 +5510,7 @@
         "organisedcrimes": 523
       },
       "rankDelta": 0,
-      "offencesDelta": 109,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 109,
       "trackingSince": "2026-12-23",
@@ -5547,8 +5547,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 577
       },
-      "rankDelta": 1,
-      "offencesDelta": 140,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 235,
       "trackingSince": "2026-12-23",
@@ -5585,7 +5585,7 @@
         "illegalproduction": 0,
         "organisedcrimes": 361
       },
-      "rankDelta": -1,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 0,
@@ -5624,8 +5624,8 @@
         "organisedcrimes": 530
       },
       "rankDelta": 0,
-      "offencesDelta": 82,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -5662,7 +5662,7 @@
         "organisedcrimes": 398
       },
       "rankDelta": 0,
-      "offencesDelta": 145,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 145,
       "trackingSince": "2026-12-23",
@@ -5700,7 +5700,7 @@
         "organisedcrimes": 482
       },
       "rankDelta": 0,
-      "offencesDelta": 158,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 158,
       "trackingSince": "2026-12-23",
@@ -5738,8 +5738,8 @@
         "organisedcrimes": 538
       },
       "rankDelta": 0,
-      "offencesDelta": 247,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -5776,7 +5776,7 @@
         "organisedcrimes": 522
       },
       "rankDelta": 0,
-      "offencesDelta": 109,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 225,
       "trackingSince": "2026-12-23",
@@ -5814,7 +5814,7 @@
         "organisedcrimes": 469
       },
       "rankDelta": 0,
-      "offencesDelta": 58,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 132,
       "trackingSince": "2026-12-23",
@@ -5852,7 +5852,7 @@
         "organisedcrimes": 543
       },
       "rankDelta": 0,
-      "offencesDelta": 90,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 90,
       "trackingSince": "2026-12-23",
@@ -5890,7 +5890,7 @@
         "organisedcrimes": 573
       },
       "rankDelta": 0,
-      "offencesDelta": 167,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 167,
       "trackingSince": "2026-12-23",
@@ -5928,8 +5928,8 @@
         "organisedcrimes": 521
       },
       "rankDelta": 0,
-      "offencesDelta": 132,
-      "jailedDelta": 3,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -5966,8 +5966,8 @@
         "organisedcrimes": 552
       },
       "rankDelta": 0,
-      "offencesDelta": 204,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -6004,8 +6004,8 @@
         "organisedcrimes": 586
       },
       "rankDelta": 0,
-      "offencesDelta": 68,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -6042,8 +6042,8 @@
         "organisedcrimes": 579
       },
       "rankDelta": 0,
-      "offencesDelta": 168,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -6080,7 +6080,7 @@
         "organisedcrimes": 504
       },
       "rankDelta": 0,
-      "offencesDelta": 73,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 145,
       "trackingSince": "2026-12-23",
@@ -6118,7 +6118,7 @@
         "organisedcrimes": 558
       },
       "rankDelta": 0,
-      "offencesDelta": 62,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 119,
       "trackingSince": "2026-12-23",
@@ -6155,8 +6155,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 479
       },
-      "rankDelta": 1,
-      "offencesDelta": 74,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 148,
       "trackingSince": "2026-12-23",
@@ -6193,8 +6193,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 454
       },
-      "rankDelta": -1,
-      "offencesDelta": 35,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 67,
       "trackingSince": "2026-12-23",
@@ -6232,7 +6232,7 @@
         "organisedcrimes": 486
       },
       "rankDelta": 0,
-      "offencesDelta": 114,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 276,
       "trackingSince": "2026-12-23",
@@ -6270,7 +6270,7 @@
         "organisedcrimes": 552
       },
       "rankDelta": 0,
-      "offencesDelta": 121,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 238,
       "trackingSince": "2026-12-23",
@@ -6308,7 +6308,7 @@
         "organisedcrimes": 507
       },
       "rankDelta": 0,
-      "offencesDelta": 105,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 146,
       "trackingSince": "2026-12-23",
@@ -6346,7 +6346,7 @@
         "organisedcrimes": 441
       },
       "rankDelta": 0,
-      "offencesDelta": 129,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 215,
       "trackingSince": "2026-12-23",
@@ -6384,7 +6384,7 @@
         "organisedcrimes": 522
       },
       "rankDelta": 0,
-      "offencesDelta": 85,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 85,
       "trackingSince": "2026-12-23",
@@ -6422,7 +6422,7 @@
         "organisedcrimes": 526
       },
       "rankDelta": 0,
-      "offencesDelta": 131,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 131,
       "trackingSince": "2026-12-23",
@@ -6460,7 +6460,7 @@
         "organisedcrimes": 494
       },
       "rankDelta": 0,
-      "offencesDelta": 98,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 184,
       "trackingSince": "2026-12-23",
@@ -6498,7 +6498,7 @@
         "organisedcrimes": 525
       },
       "rankDelta": 0,
-      "offencesDelta": 62,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 62,
       "trackingSince": "2026-12-23",
@@ -6536,8 +6536,8 @@
         "organisedcrimes": 530
       },
       "rankDelta": 0,
-      "offencesDelta": 114,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -6574,7 +6574,7 @@
         "organisedcrimes": 466
       },
       "rankDelta": 0,
-      "offencesDelta": 139,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 281,
       "trackingSince": "2026-12-23",
@@ -6612,7 +6612,7 @@
         "organisedcrimes": 550
       },
       "rankDelta": 0,
-      "offencesDelta": 49,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 99,
       "trackingSince": "2026-12-23",
@@ -6650,8 +6650,8 @@
         "organisedcrimes": 503
       },
       "rankDelta": 0,
-      "offencesDelta": 123,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -6688,7 +6688,7 @@
         "organisedcrimes": 503
       },
       "rankDelta": 0,
-      "offencesDelta": 83,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 83,
       "trackingSince": "2026-12-23",
@@ -6726,7 +6726,7 @@
         "organisedcrimes": 542
       },
       "rankDelta": 0,
-      "offencesDelta": 99,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 197,
       "trackingSince": "2026-12-23",
@@ -6764,7 +6764,7 @@
         "organisedcrimes": 517
       },
       "rankDelta": 0,
-      "offencesDelta": 106,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 187,
       "trackingSince": "2026-12-23",
@@ -6802,8 +6802,8 @@
         "organisedcrimes": 546
       },
       "rankDelta": 0,
-      "offencesDelta": 128,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -6839,8 +6839,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 393
       },
-      "rankDelta": 1,
-      "offencesDelta": 107,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 221,
       "trackingSince": "2026-12-23",
@@ -6856,30 +6856,30 @@
       "name": "GOLDWING_UK",
       "level": 20,
       "profile": "https://www.torn.com/profiles.php?XID=369677",
-      "offences": 253743,
+      "offences": 253749,
       "jailed": 1768,
       "failedBusts": 509,
       "peopleBusted": 2506,
       "peopleBailed": 5,
       "bailFees": 1005287,
-      "crimesWithoutJail": 251975,
-      "adjusted": 252484,
-      "cleanRate": 0.9930323201034117,
-      "crimesPerJail": 143.5197963800905,
+      "crimesWithoutJail": 251981,
+      "adjusted": 252490,
+      "cleanRate": 0.9930324848570832,
+      "crimesPerJail": 143.52319004524887,
       "breakdown": {
         "theft": 170243,
         "fraud": 10471,
         "organisedcrimes": 1120
       },
-      "rankDelta": -1,
-      "offencesDelta": 12,
+      "rankDelta": 0,
+      "offencesDelta": 6,
       "jailedDelta": 0,
-      "offencesSinceJail": 15,
+      "offencesSinceJail": 21,
       "trackingSince": "2026-12-23",
       "lastJailedDay": null,
       "bounty": {
-        "low": 4500,
-        "high": 36000
+        "low": 6300,
+        "high": 50400
       }
     },
     {
@@ -6909,8 +6909,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 486
       },
-      "rankDelta": 1,
-      "offencesDelta": 98,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 184,
       "trackingSince": "2026-12-23",
@@ -6947,7 +6947,7 @@
         "illegalproduction": 0,
         "organisedcrimes": 502
       },
-      "rankDelta": -1,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 0,
@@ -6986,7 +6986,7 @@
         "organisedcrimes": 668
       },
       "rankDelta": 0,
-      "offencesDelta": 129,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 251,
       "trackingSince": "2026-12-23",
@@ -7024,7 +7024,7 @@
         "organisedcrimes": 477
       },
       "rankDelta": 0,
-      "offencesDelta": 77,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 144,
       "trackingSince": "2026-12-23",
@@ -7062,7 +7062,7 @@
         "organisedcrimes": 494
       },
       "rankDelta": 0,
-      "offencesDelta": 101,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 208,
       "trackingSince": "2026-12-23",
@@ -7100,7 +7100,7 @@
         "organisedcrimes": 627
       },
       "rankDelta": 0,
-      "offencesDelta": 135,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 135,
       "trackingSince": "2026-12-23",
@@ -7138,7 +7138,7 @@
         "organisedcrimes": 519
       },
       "rankDelta": 0,
-      "offencesDelta": 45,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 45,
       "trackingSince": "2026-12-23",
@@ -7176,7 +7176,7 @@
         "organisedcrimes": 491
       },
       "rankDelta": 0,
-      "offencesDelta": 134,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 271,
       "trackingSince": "2026-12-23",
@@ -7214,7 +7214,7 @@
         "organisedcrimes": 476
       },
       "rankDelta": 0,
-      "offencesDelta": 117,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 248,
       "trackingSince": "2026-12-23",
@@ -7252,7 +7252,7 @@
         "organisedcrimes": 334
       },
       "rankDelta": 0,
-      "offencesDelta": 64,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 121,
       "trackingSince": "2026-12-23",
@@ -7290,7 +7290,7 @@
         "organisedcrimes": 518
       },
       "rankDelta": 0,
-      "offencesDelta": 203,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 458,
       "trackingSince": "2026-12-23",
@@ -7327,8 +7327,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 594
       },
-      "rankDelta": 1,
-      "offencesDelta": 112,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 219,
       "trackingSince": "2026-12-23",
@@ -7365,8 +7365,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 517
       },
-      "rankDelta": -1,
-      "offencesDelta": 48,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 48,
       "trackingSince": "2026-12-23",
@@ -7404,7 +7404,7 @@
         "organisedcrimes": 533
       },
       "rankDelta": 0,
-      "offencesDelta": 84,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 178,
       "trackingSince": "2026-12-23",
@@ -7442,7 +7442,7 @@
         "organisedcrimes": 537
       },
       "rankDelta": 0,
-      "offencesDelta": 100,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 230,
       "trackingSince": "2026-12-23",
@@ -7480,7 +7480,7 @@
         "organisedcrimes": 588
       },
       "rankDelta": 0,
-      "offencesDelta": 71,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 163,
       "trackingSince": "2026-12-23",
@@ -7518,7 +7518,7 @@
         "organisedcrimes": 0
       },
       "rankDelta": 0,
-      "offencesDelta": 96,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 193,
       "trackingSince": "2026-12-23",
@@ -7556,7 +7556,7 @@
         "organisedcrimes": 409
       },
       "rankDelta": 0,
-      "offencesDelta": 95,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 216,
       "trackingSince": "2026-12-23",
@@ -7594,7 +7594,7 @@
         "organisedcrimes": 373
       },
       "rankDelta": 0,
-      "offencesDelta": 150,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 150,
       "trackingSince": "2026-12-23",
@@ -7632,7 +7632,7 @@
         "organisedcrimes": 620
       },
       "rankDelta": 0,
-      "offencesDelta": 135,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 263,
       "trackingSince": "2026-12-23",
@@ -7670,8 +7670,8 @@
         "organisedcrimes": 452
       },
       "rankDelta": 0,
-      "offencesDelta": 85,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -7708,7 +7708,7 @@
         "organisedcrimes": 1046
       },
       "rankDelta": 0,
-      "offencesDelta": 53,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 53,
       "trackingSince": "2026-12-23",
@@ -7746,7 +7746,7 @@
         "organisedcrimes": 514
       },
       "rankDelta": 0,
-      "offencesDelta": 68,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 165,
       "trackingSince": "2026-12-23",
@@ -7784,7 +7784,7 @@
         "organisedcrimes": 827
       },
       "rankDelta": 0,
-      "offencesDelta": 106,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 309,
       "trackingSince": "2026-12-23",
@@ -7822,7 +7822,7 @@
         "organisedcrimes": 465
       },
       "rankDelta": 0,
-      "offencesDelta": 42,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 74,
       "trackingSince": "2026-12-23",
@@ -7860,7 +7860,7 @@
         "organisedcrimes": 529
       },
       "rankDelta": 0,
-      "offencesDelta": 76,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 147,
       "trackingSince": "2026-12-23",
@@ -7898,7 +7898,7 @@
         "organisedcrimes": 526
       },
       "rankDelta": 0,
-      "offencesDelta": 62,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 154,
       "trackingSince": "2026-12-23",
@@ -7936,7 +7936,7 @@
         "organisedcrimes": 567
       },
       "rankDelta": 0,
-      "offencesDelta": 72,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 245,
       "trackingSince": "2026-12-23",
@@ -7974,7 +7974,7 @@
         "organisedcrimes": 485
       },
       "rankDelta": 0,
-      "offencesDelta": 115,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 240,
       "trackingSince": "2026-12-23",
@@ -8012,7 +8012,7 @@
         "organisedcrimes": 473
       },
       "rankDelta": 0,
-      "offencesDelta": 86,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 186,
       "trackingSince": "2026-12-23",
@@ -8050,7 +8050,7 @@
         "organisedcrimes": 574
       },
       "rankDelta": 0,
-      "offencesDelta": 124,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 224,
       "trackingSince": "2026-12-23",
@@ -8088,7 +8088,7 @@
         "organisedcrimes": 406
       },
       "rankDelta": 0,
-      "offencesDelta": 78,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 78,
       "trackingSince": "2026-12-23",
@@ -8126,7 +8126,7 @@
         "organisedcrimes": 407
       },
       "rankDelta": 0,
-      "offencesDelta": 71,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 171,
       "trackingSince": "2026-12-23",
@@ -8164,7 +8164,7 @@
         "organisedcrimes": 565
       },
       "rankDelta": 0,
-      "offencesDelta": 120,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 259,
       "trackingSince": "2026-12-23",
@@ -8202,7 +8202,7 @@
         "organisedcrimes": 525
       },
       "rankDelta": 0,
-      "offencesDelta": 88,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 167,
       "trackingSince": "2026-12-23",
@@ -8240,8 +8240,8 @@
         "organisedcrimes": 601
       },
       "rankDelta": 0,
-      "offencesDelta": 128,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -8278,8 +8278,8 @@
         "organisedcrimes": 560
       },
       "rankDelta": 0,
-      "offencesDelta": 183,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -8316,8 +8316,8 @@
         "organisedcrimes": 502
       },
       "rankDelta": 0,
-      "offencesDelta": 105,
-      "jailedDelta": 3,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -8354,8 +8354,8 @@
         "organisedcrimes": 515
       },
       "rankDelta": 0,
-      "offencesDelta": 116,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -8392,7 +8392,7 @@
         "organisedcrimes": 464
       },
       "rankDelta": 0,
-      "offencesDelta": 152,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 256,
       "trackingSince": "2026-12-23",
@@ -8430,7 +8430,7 @@
         "organisedcrimes": 610
       },
       "rankDelta": 0,
-      "offencesDelta": 129,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 129,
       "trackingSince": "2026-12-23",
@@ -8467,8 +8467,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 515
       },
-      "rankDelta": 1,
-      "offencesDelta": 111,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 233,
       "trackingSince": "2026-12-23",
@@ -8505,9 +8505,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 409
       },
-      "rankDelta": -1,
-      "offencesDelta": 51,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -8544,7 +8544,7 @@
         "organisedcrimes": 673
       },
       "rankDelta": 0,
-      "offencesDelta": 135,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 251,
       "trackingSince": "2026-12-23",
@@ -8582,8 +8582,8 @@
         "organisedcrimes": 566
       },
       "rankDelta": 0,
-      "offencesDelta": 128,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -8620,7 +8620,7 @@
         "organisedcrimes": 486
       },
       "rankDelta": 0,
-      "offencesDelta": 66,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 120,
       "trackingSince": "2026-12-23",
@@ -8658,7 +8658,7 @@
         "organisedcrimes": 456
       },
       "rankDelta": 0,
-      "offencesDelta": 113,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 221,
       "trackingSince": "2026-12-23",
@@ -8696,7 +8696,7 @@
         "organisedcrimes": 564
       },
       "rankDelta": 0,
-      "offencesDelta": 279,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 474,
       "trackingSince": "2026-12-23",
@@ -8734,8 +8734,8 @@
         "organisedcrimes": 413
       },
       "rankDelta": 0,
-      "offencesDelta": 107,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -8772,7 +8772,7 @@
         "organisedcrimes": 520
       },
       "rankDelta": 0,
-      "offencesDelta": 71,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 71,
       "trackingSince": "2026-12-23",
@@ -8810,7 +8810,7 @@
         "organisedcrimes": 612
       },
       "rankDelta": 0,
-      "offencesDelta": 78,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 138,
       "trackingSince": "2026-12-23",
@@ -8848,7 +8848,7 @@
         "organisedcrimes": 539
       },
       "rankDelta": 0,
-      "offencesDelta": 75,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 166,
       "trackingSince": "2026-12-23",
@@ -8886,7 +8886,7 @@
         "organisedcrimes": 455
       },
       "rankDelta": 0,
-      "offencesDelta": 66,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 111,
       "trackingSince": "2026-12-23",
@@ -8962,7 +8962,7 @@
         "organisedcrimes": 403
       },
       "rankDelta": 0,
-      "offencesDelta": 95,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 200,
       "trackingSince": "2026-12-23",
@@ -9000,7 +9000,7 @@
         "organisedcrimes": 404
       },
       "rankDelta": 0,
-      "offencesDelta": 107,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 107,
       "trackingSince": "2026-12-23",
@@ -9038,8 +9038,8 @@
         "organisedcrimes": 491
       },
       "rankDelta": 0,
-      "offencesDelta": 85,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -9076,7 +9076,7 @@
         "organisedcrimes": 540
       },
       "rankDelta": 0,
-      "offencesDelta": 85,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 214,
       "trackingSince": "2026-12-23",
@@ -9114,7 +9114,7 @@
         "organisedcrimes": 701
       },
       "rankDelta": 0,
-      "offencesDelta": 120,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 120,
       "trackingSince": "2026-12-23",
@@ -9152,7 +9152,7 @@
         "organisedcrimes": 522
       },
       "rankDelta": 0,
-      "offencesDelta": 74,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 177,
       "trackingSince": "2026-12-23",
@@ -9190,7 +9190,7 @@
         "organisedcrimes": 538
       },
       "rankDelta": 0,
-      "offencesDelta": 89,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 187,
       "trackingSince": "2026-12-23",
@@ -9227,8 +9227,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 558
       },
-      "rankDelta": 1,
-      "offencesDelta": 228,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 448,
       "trackingSince": "2026-12-23",
@@ -9265,8 +9265,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 526
       },
-      "rankDelta": -1,
-      "offencesDelta": 64,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 64,
       "trackingSince": "2026-12-23",
@@ -9304,7 +9304,7 @@
         "organisedcrimes": 551
       },
       "rankDelta": 0,
-      "offencesDelta": 85,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 202,
       "trackingSince": "2026-12-23",
@@ -9342,7 +9342,7 @@
         "organisedcrimes": 606
       },
       "rankDelta": 0,
-      "offencesDelta": 179,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 179,
       "trackingSince": "2026-12-23",
@@ -9380,8 +9380,8 @@
         "organisedcrimes": 701
       },
       "rankDelta": 0,
-      "offencesDelta": 153,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -9418,7 +9418,7 @@
         "organisedcrimes": 547
       },
       "rankDelta": 0,
-      "offencesDelta": 64,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 125,
       "trackingSince": "2026-12-23",
@@ -9455,8 +9455,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 435
       },
-      "rankDelta": 1,
-      "offencesDelta": 109,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 224,
       "trackingSince": "2026-12-23",
@@ -9493,8 +9493,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 554
       },
-      "rankDelta": 2,
-      "offencesDelta": 130,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 223,
       "trackingSince": "2026-12-23",
@@ -9531,8 +9531,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 493
       },
-      "rankDelta": -2,
-      "offencesDelta": 58,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 58,
       "trackingSince": "2026-12-23",
@@ -9569,8 +9569,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 499
       },
-      "rankDelta": -1,
-      "offencesDelta": 71,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 116,
       "trackingSince": "2026-12-23",
@@ -9608,7 +9608,7 @@
         "organisedcrimes": 649
       },
       "rankDelta": 0,
-      "offencesDelta": 128,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 262,
       "trackingSince": "2026-12-23",
@@ -9646,7 +9646,7 @@
         "organisedcrimes": 451
       },
       "rankDelta": 0,
-      "offencesDelta": 92,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 214,
       "trackingSince": "2026-12-23",
@@ -9683,8 +9683,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 533
       },
-      "rankDelta": 2,
-      "offencesDelta": 179,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 179,
       "trackingSince": "2026-12-23",
@@ -9722,7 +9722,7 @@
         "organisedcrimes": 499
       },
       "rankDelta": 0,
-      "offencesDelta": 96,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 168,
       "trackingSince": "2026-12-23",
@@ -9759,8 +9759,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 446
       },
-      "rankDelta": -2,
-      "offencesDelta": 69,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 204,
       "trackingSince": "2026-12-23",
@@ -9798,8 +9798,8 @@
         "organisedcrimes": 486
       },
       "rankDelta": 0,
-      "offencesDelta": 105,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -9836,8 +9836,8 @@
         "organisedcrimes": 510
       },
       "rankDelta": 0,
-      "offencesDelta": 233,
-      "jailedDelta": 4,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -9874,7 +9874,7 @@
         "organisedcrimes": 536
       },
       "rankDelta": 0,
-      "offencesDelta": 91,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 211,
       "trackingSince": "2026-12-23",
@@ -9911,8 +9911,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 485
       },
-      "rankDelta": 1,
-      "offencesDelta": 128,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 197,
       "trackingSince": "2026-12-23",
@@ -9943,7 +9943,7 @@
         "fraud": 15718,
         "organisedcrimes": 58
       },
-      "rankDelta": -1,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 0,
@@ -9982,7 +9982,7 @@
         "organisedcrimes": 524
       },
       "rankDelta": 0,
-      "offencesDelta": 63,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 126,
       "trackingSince": "2026-12-23",
@@ -10020,7 +10020,7 @@
         "organisedcrimes": 459
       },
       "rankDelta": 0,
-      "offencesDelta": 71,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 71,
       "trackingSince": "2026-12-23",
@@ -10058,7 +10058,7 @@
         "organisedcrimes": 459
       },
       "rankDelta": 0,
-      "offencesDelta": 42,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 74,
       "trackingSince": "2026-12-23",
@@ -10096,7 +10096,7 @@
         "organisedcrimes": 546
       },
       "rankDelta": 0,
-      "offencesDelta": 291,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 493,
       "trackingSince": "2026-12-23",
@@ -10133,8 +10133,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 574
       },
-      "rankDelta": 3,
-      "offencesDelta": 415,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 831,
       "trackingSince": "2026-12-23",
@@ -10171,9 +10171,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 530
       },
-      "rankDelta": -1,
-      "offencesDelta": 79,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -10209,8 +10209,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 663
       },
-      "rankDelta": -1,
-      "offencesDelta": 77,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 77,
       "trackingSince": "2026-12-23",
@@ -10226,30 +10226,30 @@
       "name": "Ginum",
       "level": 80,
       "profile": "https://www.torn.com/profiles.php?XID=1969409",
-      "offences": 240176,
+      "offences": 240196,
       "jailed": 475,
       "failedBusts": 0,
       "peopleBusted": 0,
       "peopleBailed": 1,
       "bailFees": 85200,
-      "crimesWithoutJail": 239701,
-      "adjusted": 239701,
-      "cleanRate": 0.9980222836586503,
-      "crimesPerJail": 505.6336842105263,
+      "crimesWithoutJail": 239721,
+      "adjusted": 239721,
+      "cleanRate": 0.9980224483338607,
+      "crimesPerJail": 505.67578947368423,
       "breakdown": {
-        "theft": 233499,
+        "theft": 233519,
         "fraud": 0,
         "organisedcrimes": 0
       },
-      "rankDelta": -1,
-      "offencesDelta": 39,
+      "rankDelta": 0,
+      "offencesDelta": 20,
       "jailedDelta": 0,
-      "offencesSinceJail": 76,
+      "offencesSinceJail": 96,
       "trackingSince": "2026-12-23",
       "lastJailedDay": null,
       "bounty": {
-        "low": 22800,
-        "high": 182400
+        "low": 28800,
+        "high": 230400
       }
     },
     {
@@ -10279,8 +10279,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 512
       },
-      "rankDelta": 1,
-      "offencesDelta": 107,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 226,
       "trackingSince": "2026-12-23",
@@ -10317,9 +10317,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 557
       },
-      "rankDelta": -1,
-      "offencesDelta": 76,
-      "jailedDelta": 2,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -10355,8 +10355,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 396
       },
-      "rankDelta": 5,
-      "offencesDelta": 759,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 1228,
       "trackingSince": "2026-12-23",
@@ -10393,8 +10393,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 578
       },
-      "rankDelta": -1,
-      "offencesDelta": 84,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 169,
       "trackingSince": "2026-12-23",
@@ -10431,9 +10431,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 462
       },
-      "rankDelta": -1,
-      "offencesDelta": 77,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -10469,9 +10469,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 446
       },
-      "rankDelta": -1,
-      "offencesDelta": 63,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -10507,8 +10507,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 445
       },
-      "rankDelta": -1,
-      "offencesDelta": 71,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 158,
       "trackingSince": "2026-12-23",
@@ -10545,8 +10545,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 457
       },
-      "rankDelta": -1,
-      "offencesDelta": 67,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 131,
       "trackingSince": "2026-12-23",
@@ -10584,7 +10584,7 @@
         "organisedcrimes": 436
       },
       "rankDelta": 0,
-      "offencesDelta": 46,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 92,
       "trackingSince": "2026-12-23",
@@ -10622,7 +10622,7 @@
         "organisedcrimes": 571
       },
       "rankDelta": 0,
-      "offencesDelta": 66,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 259,
       "trackingSince": "2026-12-23",
@@ -10660,7 +10660,7 @@
         "organisedcrimes": 551
       },
       "rankDelta": 0,
-      "offencesDelta": 63,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 137,
       "trackingSince": "2026-12-23",
@@ -10697,9 +10697,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 474
       },
-      "rankDelta": 1,
-      "offencesDelta": 78,
-      "jailedDelta": 2,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -10735,8 +10735,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 606
       },
-      "rankDelta": 1,
-      "offencesDelta": 128,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 232,
       "trackingSince": "2026-12-23",
@@ -10773,8 +10773,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 468
       },
-      "rankDelta": -2,
-      "offencesDelta": 25,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 55,
       "trackingSince": "2026-12-23",
@@ -10812,7 +10812,7 @@
         "organisedcrimes": 291
       },
       "rankDelta": 0,
-      "offencesDelta": 76,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 141,
       "trackingSince": "2026-12-23",
@@ -10850,7 +10850,7 @@
         "organisedcrimes": 574
       },
       "rankDelta": 0,
-      "offencesDelta": 158,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 158,
       "trackingSince": "2026-12-23",
@@ -10888,7 +10888,7 @@
         "organisedcrimes": 461
       },
       "rankDelta": 0,
-      "offencesDelta": 88,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 228,
       "trackingSince": "2026-12-23",
@@ -10926,7 +10926,7 @@
         "organisedcrimes": 355
       },
       "rankDelta": 0,
-      "offencesDelta": 115,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 253,
       "trackingSince": "2026-12-23",
@@ -10963,8 +10963,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 542
       },
-      "rankDelta": 2,
-      "offencesDelta": 110,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 233,
       "trackingSince": "2026-12-23",
@@ -11002,7 +11002,7 @@
         "organisedcrimes": 469
       },
       "rankDelta": 0,
-      "offencesDelta": 95,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 222,
       "trackingSince": "2026-12-23",
@@ -11039,8 +11039,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 509
       },
-      "rankDelta": -2,
-      "offencesDelta": 36,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 138,
       "trackingSince": "2026-12-23",
@@ -11077,8 +11077,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 501
       },
-      "rankDelta": 1,
-      "offencesDelta": 91,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 160,
       "trackingSince": "2026-12-23",
@@ -11109,7 +11109,7 @@
         "fraud": 7902,
         "organisedcrimes": 18
       },
-      "rankDelta": -1,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 0,
@@ -11148,7 +11148,7 @@
         "organisedcrimes": 767
       },
       "rankDelta": 0,
-      "offencesDelta": 61,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 61,
       "trackingSince": "2026-12-23",
@@ -11186,7 +11186,7 @@
         "organisedcrimes": 552
       },
       "rankDelta": 0,
-      "offencesDelta": 63,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 225,
       "trackingSince": "2026-12-23",
@@ -11223,8 +11223,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 465
       },
-      "rankDelta": 1,
-      "offencesDelta": 130,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 227,
       "trackingSince": "2026-12-23",
@@ -11261,9 +11261,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 790
       },
-      "rankDelta": 2,
-      "offencesDelta": 202,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -11299,8 +11299,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 468
       },
-      "rankDelta": 2,
-      "offencesDelta": 139,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 139,
       "trackingSince": "2026-12-23",
@@ -11337,7 +11337,7 @@
         "illegalproduction": 0,
         "organisedcrimes": 582
       },
-      "rankDelta": -3,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 0,
@@ -11375,8 +11375,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 519
       },
-      "rankDelta": -2,
-      "offencesDelta": 62,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 62,
       "trackingSince": "2026-12-23",
@@ -11414,8 +11414,8 @@
         "organisedcrimes": 534
       },
       "rankDelta": 0,
-      "offencesDelta": 117,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -11452,7 +11452,7 @@
         "organisedcrimes": 571
       },
       "rankDelta": 0,
-      "offencesDelta": 47,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 119,
       "trackingSince": "2026-12-23",
@@ -11490,7 +11490,7 @@
         "organisedcrimes": 572
       },
       "rankDelta": 0,
-      "offencesDelta": 177,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 392,
       "trackingSince": "2026-12-23",
@@ -11528,8 +11528,8 @@
         "organisedcrimes": 406
       },
       "rankDelta": 0,
-      "offencesDelta": 146,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -11566,7 +11566,7 @@
         "organisedcrimes": 585
       },
       "rankDelta": 0,
-      "offencesDelta": 80,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 80,
       "trackingSince": "2026-12-23",
@@ -11604,7 +11604,7 @@
         "organisedcrimes": 539
       },
       "rankDelta": 0,
-      "offencesDelta": 100,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 207,
       "trackingSince": "2026-12-23",
@@ -11642,7 +11642,7 @@
         "organisedcrimes": 543
       },
       "rankDelta": 0,
-      "offencesDelta": 85,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 157,
       "trackingSince": "2026-12-23",
@@ -11680,7 +11680,7 @@
         "organisedcrimes": 492
       },
       "rankDelta": 0,
-      "offencesDelta": 162,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 273,
       "trackingSince": "2026-12-23",
@@ -11717,8 +11717,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 398
       },
-      "rankDelta": 2,
-      "offencesDelta": 541,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 541,
       "trackingSince": "2026-12-23",
@@ -11755,7 +11755,7 @@
         "illegalproduction": 0,
         "organisedcrimes": 353
       },
-      "rankDelta": -1,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 0,
@@ -11793,8 +11793,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 507
       },
-      "rankDelta": -1,
-      "offencesDelta": 35,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 35,
       "trackingSince": "2026-12-23",
@@ -11832,8 +11832,8 @@
         "organisedcrimes": 541
       },
       "rankDelta": 0,
-      "offencesDelta": 358,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -11869,8 +11869,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 357
       },
-      "rankDelta": 3,
-      "offencesDelta": 324,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 777,
       "trackingSince": "2026-12-23",
@@ -11907,8 +11907,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 434
       },
-      "rankDelta": -1,
-      "offencesDelta": 75,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 75,
       "trackingSince": "2026-12-23",
@@ -11945,9 +11945,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 483
       },
-      "rankDelta": -1,
-      "offencesDelta": 65,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -11983,8 +11983,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 534
       },
-      "rankDelta": -1,
-      "offencesDelta": 101,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 204,
       "trackingSince": "2026-12-23",
@@ -12022,8 +12022,8 @@
         "organisedcrimes": 449
       },
       "rankDelta": 0,
-      "offencesDelta": 104,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -12060,8 +12060,8 @@
         "organisedcrimes": 283
       },
       "rankDelta": 0,
-      "offencesDelta": 124,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -12098,7 +12098,7 @@
         "organisedcrimes": 809
       },
       "rankDelta": 0,
-      "offencesDelta": 112,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 112,
       "trackingSince": "2026-12-23",
@@ -12136,7 +12136,7 @@
         "organisedcrimes": 450
       },
       "rankDelta": 0,
-      "offencesDelta": 133,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 265,
       "trackingSince": "2026-12-23",
@@ -12174,7 +12174,7 @@
         "organisedcrimes": 500
       },
       "rankDelta": 0,
-      "offencesDelta": 82,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 140,
       "trackingSince": "2026-12-23",
@@ -12211,8 +12211,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 491
       },
-      "rankDelta": 1,
-      "offencesDelta": 258,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 571,
       "trackingSince": "2026-12-23",
@@ -12249,8 +12249,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 395
       },
-      "rankDelta": -1,
-      "offencesDelta": 45,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 108,
       "trackingSince": "2026-12-23",
@@ -12288,7 +12288,7 @@
         "organisedcrimes": 481
       },
       "rankDelta": 0,
-      "offencesDelta": 97,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 170,
       "trackingSince": "2026-12-23",
@@ -12300,6 +12300,38 @@
     },
     {
       "rank": 327,
+      "id": 1906030,
+      "name": "jraz",
+      "level": 20,
+      "profile": "https://www.torn.com/profiles.php?XID=1906030",
+      "offences": 233264,
+      "jailed": 590,
+      "failedBusts": 8,
+      "peopleBusted": 5,
+      "peopleBailed": 0,
+      "bailFees": 0,
+      "crimesWithoutJail": 232674,
+      "adjusted": 232682,
+      "cleanRate": 0.9974706770011661,
+      "crimesPerJail": 395.3627118644068,
+      "breakdown": {
+        "theft": 30004,
+        "fraud": 10258,
+        "organisedcrimes": 501
+      },
+      "rankDelta": 1,
+      "offencesDelta": 29,
+      "jailedDelta": 0,
+      "offencesSinceJail": 305,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 91500,
+        "high": 732000
+      }
+    },
+    {
+      "rank": 328,
       "id": 730674,
       "name": "Vernunzio",
       "level": 100,
@@ -12325,8 +12357,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 468
       },
-      "rankDelta": 0,
-      "offencesDelta": 111,
+      "rankDelta": -1,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 225,
       "trackingSince": "2026-12-23",
@@ -12334,38 +12366,6 @@
       "bounty": {
         "low": 67500,
         "high": 540000
-      }
-    },
-    {
-      "rank": 328,
-      "id": 1906030,
-      "name": "jraz",
-      "level": 20,
-      "profile": "https://www.torn.com/profiles.php?XID=1906030",
-      "offences": 233235,
-      "jailed": 590,
-      "failedBusts": 8,
-      "peopleBusted": 5,
-      "peopleBailed": 0,
-      "bailFees": 0,
-      "crimesWithoutJail": 232645,
-      "adjusted": 232653,
-      "cleanRate": 0.9974703625099149,
-      "crimesPerJail": 395.3135593220339,
-      "breakdown": {
-        "theft": 30004,
-        "fraud": 10258,
-        "organisedcrimes": 501
-      },
-      "rankDelta": 1,
-      "offencesDelta": 229,
-      "jailedDelta": 0,
-      "offencesSinceJail": 276,
-      "trackingSince": "2026-12-23",
-      "lastJailedDay": null,
-      "bounty": {
-        "low": 82800,
-        "high": 662400
       }
     },
     {
@@ -12395,8 +12395,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 684
       },
-      "rankDelta": -1,
-      "offencesDelta": 87,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 265,
       "trackingSince": "2026-12-23",
@@ -12434,7 +12434,7 @@
         "organisedcrimes": 430
       },
       "rankDelta": 0,
-      "offencesDelta": 67,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 135,
       "trackingSince": "2026-12-23",
@@ -12472,7 +12472,7 @@
         "organisedcrimes": 578
       },
       "rankDelta": 0,
-      "offencesDelta": 67,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 130,
       "trackingSince": "2026-12-23",
@@ -12510,7 +12510,7 @@
         "organisedcrimes": 562
       },
       "rankDelta": 0,
-      "offencesDelta": 93,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 93,
       "trackingSince": "2026-12-23",
@@ -12548,7 +12548,7 @@
         "organisedcrimes": 576
       },
       "rankDelta": 0,
-      "offencesDelta": 87,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 87,
       "trackingSince": "2026-12-23",
@@ -12586,8 +12586,8 @@
         "organisedcrimes": 496
       },
       "rankDelta": 0,
-      "offencesDelta": 42,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -12623,8 +12623,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 529
       },
-      "rankDelta": 1,
-      "offencesDelta": 101,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 196,
       "trackingSince": "2026-12-23",
@@ -12661,8 +12661,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 588
       },
-      "rankDelta": -1,
-      "offencesDelta": 79,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 156,
       "trackingSince": "2026-12-23",
@@ -12700,7 +12700,7 @@
         "organisedcrimes": 479
       },
       "rankDelta": 0,
-      "offencesDelta": 45,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 91,
       "trackingSince": "2026-12-23",
@@ -12738,7 +12738,7 @@
         "organisedcrimes": 542
       },
       "rankDelta": 0,
-      "offencesDelta": 98,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 193,
       "trackingSince": "2026-12-23",
@@ -12775,8 +12775,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 531
       },
-      "rankDelta": 1,
-      "offencesDelta": 103,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 205,
       "trackingSince": "2026-12-23",
@@ -12813,9 +12813,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 457
       },
-      "rankDelta": -1,
-      "offencesDelta": 75,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -12852,7 +12852,7 @@
         "organisedcrimes": 1004
       },
       "rankDelta": 0,
-      "offencesDelta": 80,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 162,
       "trackingSince": "2026-12-23",
@@ -12890,8 +12890,8 @@
         "organisedcrimes": 555
       },
       "rankDelta": 0,
-      "offencesDelta": 85,
-      "jailedDelta": 17,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -12928,7 +12928,7 @@
         "organisedcrimes": 603
       },
       "rankDelta": 0,
-      "offencesDelta": 88,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 256,
       "trackingSince": "2026-12-23",
@@ -12966,7 +12966,7 @@
         "organisedcrimes": 532
       },
       "rankDelta": 0,
-      "offencesDelta": 104,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 104,
       "trackingSince": "2026-12-23",
@@ -13004,7 +13004,7 @@
         "organisedcrimes": 573
       },
       "rankDelta": 0,
-      "offencesDelta": 33,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 33,
       "trackingSince": "2026-12-23",
@@ -13042,7 +13042,7 @@
         "organisedcrimes": 572
       },
       "rankDelta": 0,
-      "offencesDelta": 54,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 54,
       "trackingSince": "2026-12-23",
@@ -13080,7 +13080,7 @@
         "organisedcrimes": 491
       },
       "rankDelta": 0,
-      "offencesDelta": 111,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 223,
       "trackingSince": "2026-12-23",
@@ -13118,8 +13118,8 @@
         "organisedcrimes": 623
       },
       "rankDelta": 0,
-      "offencesDelta": 64,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -13156,7 +13156,7 @@
         "organisedcrimes": 574
       },
       "rankDelta": 0,
-      "offencesDelta": 147,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 260,
       "trackingSince": "2026-12-23",
@@ -13193,9 +13193,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 565
       },
-      "rankDelta": 1,
-      "offencesDelta": 136,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -13231,8 +13231,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 484
       },
-      "rankDelta": -1,
-      "offencesDelta": 84,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 153,
       "trackingSince": "2026-12-23",
@@ -13270,7 +13270,7 @@
         "organisedcrimes": 633
       },
       "rankDelta": 0,
-      "offencesDelta": 113,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 174,
       "trackingSince": "2026-12-23",
@@ -13308,7 +13308,7 @@
         "organisedcrimes": 579
       },
       "rankDelta": 0,
-      "offencesDelta": 140,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 258,
       "trackingSince": "2026-12-23",
@@ -13346,8 +13346,8 @@
         "organisedcrimes": 541
       },
       "rankDelta": 0,
-      "offencesDelta": 98,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -13384,8 +13384,8 @@
         "organisedcrimes": 575
       },
       "rankDelta": 0,
-      "offencesDelta": 67,
-      "jailedDelta": 3,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -13422,7 +13422,7 @@
         "organisedcrimes": 544
       },
       "rankDelta": 0,
-      "offencesDelta": 100,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 230,
       "trackingSince": "2026-12-23",
@@ -13460,7 +13460,7 @@
         "organisedcrimes": 473
       },
       "rankDelta": 0,
-      "offencesDelta": 125,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 273,
       "trackingSince": "2026-12-23",
@@ -13498,7 +13498,7 @@
         "organisedcrimes": 557
       },
       "rankDelta": 0,
-      "offencesDelta": 119,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 237,
       "trackingSince": "2026-12-23",
@@ -13536,7 +13536,7 @@
         "organisedcrimes": 542
       },
       "rankDelta": 0,
-      "offencesDelta": 75,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 185,
       "trackingSince": "2026-12-23",
@@ -13574,7 +13574,7 @@
         "organisedcrimes": 614
       },
       "rankDelta": 0,
-      "offencesDelta": 83,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 212,
       "trackingSince": "2026-12-23",
@@ -13611,8 +13611,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 385
       },
-      "rankDelta": 1,
-      "offencesDelta": 102,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 102,
       "trackingSince": "2026-12-23",
@@ -13649,8 +13649,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 503
       },
-      "rankDelta": -1,
-      "offencesDelta": 33,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 76,
       "trackingSince": "2026-12-23",
@@ -13688,7 +13688,7 @@
         "organisedcrimes": 515
       },
       "rankDelta": 0,
-      "offencesDelta": 70,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 70,
       "trackingSince": "2026-12-23",
@@ -13726,7 +13726,7 @@
         "organisedcrimes": 480
       },
       "rankDelta": 0,
-      "offencesDelta": 89,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 224,
       "trackingSince": "2026-12-23",
@@ -13764,7 +13764,7 @@
         "organisedcrimes": 455
       },
       "rankDelta": 0,
-      "offencesDelta": 52,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 246,
       "trackingSince": "2026-12-23",
@@ -13802,8 +13802,8 @@
         "organisedcrimes": 602
       },
       "rankDelta": 0,
-      "offencesDelta": 151,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -13840,7 +13840,7 @@
         "organisedcrimes": 514
       },
       "rankDelta": 0,
-      "offencesDelta": 90,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 191,
       "trackingSince": "2026-12-23",
@@ -13915,8 +13915,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 481
       },
-      "rankDelta": 1,
-      "offencesDelta": 76,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 121,
       "trackingSince": "2026-12-23",
@@ -13953,7 +13953,7 @@
         "illegalproduction": 0,
         "organisedcrimes": 413
       },
-      "rankDelta": -1,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 0,
@@ -13992,7 +13992,7 @@
         "organisedcrimes": 493
       },
       "rankDelta": 0,
-      "offencesDelta": 96,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 199,
       "trackingSince": "2026-12-23",
@@ -14030,7 +14030,7 @@
         "organisedcrimes": 482
       },
       "rankDelta": 0,
-      "offencesDelta": 90,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 90,
       "trackingSince": "2026-12-23",
@@ -14068,7 +14068,7 @@
         "organisedcrimes": 411
       },
       "rankDelta": 0,
-      "offencesDelta": 43,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 74,
       "trackingSince": "2026-12-23",
@@ -14106,7 +14106,7 @@
         "organisedcrimes": 482
       },
       "rankDelta": 0,
-      "offencesDelta": 62,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 62,
       "trackingSince": "2026-12-23",
@@ -14144,7 +14144,7 @@
         "organisedcrimes": 582
       },
       "rankDelta": 0,
-      "offencesDelta": 90,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 90,
       "trackingSince": "2026-12-23",
@@ -14182,7 +14182,7 @@
         "organisedcrimes": 596
       },
       "rankDelta": 0,
-      "offencesDelta": 94,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 177,
       "trackingSince": "2026-12-23",
@@ -14220,7 +14220,7 @@
         "organisedcrimes": 512
       },
       "rankDelta": 0,
-      "offencesDelta": 88,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 178,
       "trackingSince": "2026-12-23",
@@ -14257,8 +14257,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 486
       },
-      "rankDelta": 1,
-      "offencesDelta": 77,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 77,
       "trackingSince": "2026-12-23",
@@ -14295,9 +14295,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 702
       },
-      "rankDelta": 2,
-      "offencesDelta": 205,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -14333,8 +14333,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 553
       },
-      "rankDelta": -2,
-      "offencesDelta": 37,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 103,
       "trackingSince": "2026-12-23",
@@ -14371,8 +14371,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 554
       },
-      "rankDelta": -1,
-      "offencesDelta": 100,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 168,
       "trackingSince": "2026-12-23",
@@ -14410,7 +14410,7 @@
         "organisedcrimes": 509
       },
       "rankDelta": 0,
-      "offencesDelta": 77,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 164,
       "trackingSince": "2026-12-23",
@@ -14448,7 +14448,7 @@
         "organisedcrimes": 467
       },
       "rankDelta": 0,
-      "offencesDelta": 55,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 164,
       "trackingSince": "2026-12-23",
@@ -14486,7 +14486,7 @@
         "organisedcrimes": 536
       },
       "rankDelta": 0,
-      "offencesDelta": 97,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 97,
       "trackingSince": "2026-12-23",
@@ -14524,7 +14524,7 @@
         "organisedcrimes": 650
       },
       "rankDelta": 0,
-      "offencesDelta": 136,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 288,
       "trackingSince": "2026-12-23",
@@ -14562,8 +14562,8 @@
         "organisedcrimes": 696
       },
       "rankDelta": 0,
-      "offencesDelta": 100,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -14600,7 +14600,7 @@
         "organisedcrimes": 582
       },
       "rankDelta": 0,
-      "offencesDelta": 66,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 127,
       "trackingSince": "2026-12-23",
@@ -14638,7 +14638,7 @@
         "organisedcrimes": 428
       },
       "rankDelta": 0,
-      "offencesDelta": 56,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 127,
       "trackingSince": "2026-12-23",
@@ -14676,7 +14676,7 @@
         "organisedcrimes": 556
       },
       "rankDelta": 0,
-      "offencesDelta": 56,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 56,
       "trackingSince": "2026-12-23",
@@ -14713,8 +14713,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 37
       },
-      "rankDelta": 2,
-      "offencesDelta": 96,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 150,
       "trackingSince": "2026-12-23",
@@ -14751,8 +14751,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 550
       },
-      "rankDelta": -1,
-      "offencesDelta": 34,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 34,
       "trackingSince": "2026-12-23",
@@ -14789,8 +14789,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 493
       },
-      "rankDelta": 1,
-      "offencesDelta": 65,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 128,
       "trackingSince": "2026-12-23",
@@ -14827,7 +14827,7 @@
         "illegalproduction": 0,
         "organisedcrimes": 342
       },
-      "rankDelta": -2,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 0,
@@ -14866,7 +14866,7 @@
         "organisedcrimes": 573
       },
       "rankDelta": 0,
-      "offencesDelta": 44,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 112,
       "trackingSince": "2026-12-23",
@@ -14904,8 +14904,8 @@
         "organisedcrimes": 622
       },
       "rankDelta": 0,
-      "offencesDelta": 82,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -14942,7 +14942,7 @@
         "organisedcrimes": 468
       },
       "rankDelta": 0,
-      "offencesDelta": 65,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 65,
       "trackingSince": "2026-12-23",
@@ -14979,8 +14979,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 463
       },
-      "rankDelta": 2,
-      "offencesDelta": 238,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 448,
       "trackingSince": "2026-12-23",
@@ -15017,8 +15017,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 367
       },
-      "rankDelta": -1,
-      "offencesDelta": 42,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 105,
       "trackingSince": "2026-12-23",
@@ -15055,8 +15055,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 491
       },
-      "rankDelta": -1,
-      "offencesDelta": 36,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 36,
       "trackingSince": "2026-12-23",
@@ -15094,7 +15094,7 @@
         "organisedcrimes": 499
       },
       "rankDelta": 0,
-      "offencesDelta": 80,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 80,
       "trackingSince": "2026-12-23",
@@ -15131,8 +15131,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 276
       },
-      "rankDelta": 1,
-      "offencesDelta": 79,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 79,
       "trackingSince": "2026-12-23",
@@ -15169,8 +15169,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 600
       },
-      "rankDelta": -1,
-      "offencesDelta": 57,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 131,
       "trackingSince": "2026-12-23",
@@ -15208,7 +15208,7 @@
         "organisedcrimes": 517
       },
       "rankDelta": 0,
-      "offencesDelta": 103,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 160,
       "trackingSince": "2026-12-23",
@@ -15245,9 +15245,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 533
       },
-      "rankDelta": 1,
-      "offencesDelta": 124,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -15283,8 +15283,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 512
       },
-      "rankDelta": -1,
-      "offencesDelta": 75,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 151,
       "trackingSince": "2026-12-23",
@@ -15321,8 +15321,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 421
       },
-      "rankDelta": 1,
-      "offencesDelta": 101,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 101,
       "trackingSince": "2026-12-23",
@@ -15359,8 +15359,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 625
       },
-      "rankDelta": -1,
-      "offencesDelta": 82,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 131,
       "trackingSince": "2026-12-23",
@@ -15398,8 +15398,8 @@
         "organisedcrimes": 434
       },
       "rankDelta": 0,
-      "offencesDelta": 56,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -15436,7 +15436,7 @@
         "organisedcrimes": 505
       },
       "rankDelta": 0,
-      "offencesDelta": 53,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 177,
       "trackingSince": "2026-12-23",
@@ -15474,8 +15474,8 @@
         "organisedcrimes": 585
       },
       "rankDelta": 0,
-      "offencesDelta": 83,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -15511,8 +15511,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 493
       },
-      "rankDelta": 3,
-      "offencesDelta": 253,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 469,
       "trackingSince": "2026-12-23",
@@ -15543,7 +15543,7 @@
         "fraud": 67788,
         "organisedcrimes": 357
       },
-      "rankDelta": -1,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 17,
@@ -15581,8 +15581,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 533
       },
-      "rankDelta": -1,
-      "offencesDelta": 67,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 67,
       "trackingSince": "2026-12-23",
@@ -15619,8 +15619,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 434
       },
-      "rankDelta": -1,
-      "offencesDelta": 48,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 199,
       "trackingSince": "2026-12-23",
@@ -15658,7 +15658,7 @@
         "organisedcrimes": 388
       },
       "rankDelta": 0,
-      "offencesDelta": 53,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 106,
       "trackingSince": "2026-12-23",
@@ -15695,9 +15695,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 333
       },
-      "rankDelta": 1,
-      "offencesDelta": 40,
-      "jailedDelta": 4,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -15733,7 +15733,7 @@
         "illegalproduction": 0,
         "organisedcrimes": 539
       },
-      "rankDelta": -1,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 0,
@@ -15772,7 +15772,7 @@
         "organisedcrimes": 513
       },
       "rankDelta": 0,
-      "offencesDelta": 100,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 150,
       "trackingSince": "2026-12-23",
@@ -15810,7 +15810,7 @@
         "organisedcrimes": 646
       },
       "rankDelta": 0,
-      "offencesDelta": 87,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 217,
       "trackingSince": "2026-12-23",
@@ -15848,7 +15848,7 @@
         "organisedcrimes": 501
       },
       "rankDelta": 0,
-      "offencesDelta": 36,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 36,
       "trackingSince": "2026-12-23",
@@ -15886,7 +15886,7 @@
         "organisedcrimes": 375
       },
       "rankDelta": 0,
-      "offencesDelta": 50,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 96,
       "trackingSince": "2026-12-23",
@@ -15924,7 +15924,7 @@
         "organisedcrimes": 523
       },
       "rankDelta": 0,
-      "offencesDelta": 62,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 142,
       "trackingSince": "2026-12-23",
@@ -15962,8 +15962,8 @@
         "organisedcrimes": 510
       },
       "rankDelta": 0,
-      "offencesDelta": 109,
-      "jailedDelta": 3,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -16000,7 +16000,7 @@
         "organisedcrimes": 318
       },
       "rankDelta": 0,
-      "offencesDelta": 41,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 87,
       "trackingSince": "2026-12-23",
@@ -16038,7 +16038,7 @@
         "organisedcrimes": 594
       },
       "rankDelta": 0,
-      "offencesDelta": 66,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 130,
       "trackingSince": "2026-12-23",
@@ -16076,7 +16076,7 @@
         "organisedcrimes": 355
       },
       "rankDelta": 0,
-      "offencesDelta": 43,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 77,
       "trackingSince": "2026-12-23",
@@ -16113,8 +16113,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 456
       },
-      "rankDelta": 1,
-      "offencesDelta": 110,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 214,
       "trackingSince": "2026-12-23",
@@ -16151,8 +16151,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 606
       },
-      "rankDelta": 1,
-      "offencesDelta": 136,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 136,
       "trackingSince": "2026-12-23",
@@ -16189,8 +16189,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 555
       },
-      "rankDelta": -2,
-      "offencesDelta": 58,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 58,
       "trackingSince": "2026-12-23",
@@ -16227,8 +16227,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 397
       },
-      "rankDelta": 1,
-      "offencesDelta": 161,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 219,
       "trackingSince": "2026-12-23",
@@ -16265,8 +16265,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 670
       },
-      "rankDelta": -1,
-      "offencesDelta": 94,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 176,
       "trackingSince": "2026-12-23",
@@ -16304,7 +16304,7 @@
         "organisedcrimes": 585
       },
       "rankDelta": 0,
-      "offencesDelta": 75,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 107,
       "trackingSince": "2026-12-23",
@@ -16342,7 +16342,7 @@
         "organisedcrimes": 535
       },
       "rankDelta": 0,
-      "offencesDelta": 65,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 65,
       "trackingSince": "2026-12-23",
@@ -16380,7 +16380,7 @@
         "organisedcrimes": 472
       },
       "rankDelta": 0,
-      "offencesDelta": 61,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 118,
       "trackingSince": "2026-12-23",
@@ -16418,7 +16418,7 @@
         "organisedcrimes": 560
       },
       "rankDelta": 0,
-      "offencesDelta": 159,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 260,
       "trackingSince": "2026-12-23",
@@ -16456,7 +16456,7 @@
         "organisedcrimes": 514
       },
       "rankDelta": 0,
-      "offencesDelta": 97,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 97,
       "trackingSince": "2026-12-23",
@@ -16494,7 +16494,7 @@
         "organisedcrimes": 488
       },
       "rankDelta": 0,
-      "offencesDelta": 71,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 114,
       "trackingSince": "2026-12-23",
@@ -16532,7 +16532,7 @@
         "organisedcrimes": 500
       },
       "rankDelta": 0,
-      "offencesDelta": 89,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 182,
       "trackingSince": "2026-12-23",
@@ -16570,8 +16570,8 @@
         "organisedcrimes": 596
       },
       "rankDelta": 0,
-      "offencesDelta": 35,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -16582,6 +16582,38 @@
     },
     {
       "rank": 440,
+      "id": 933052,
+      "name": "coisinho",
+      "level": 97,
+      "profile": "https://www.torn.com/profiles.php?XID=933052",
+      "offences": 223412,
+      "jailed": 675,
+      "failedBusts": 0,
+      "peopleBusted": 1125,
+      "peopleBailed": 0,
+      "bailFees": 0,
+      "crimesWithoutJail": 222737,
+      "adjusted": 222737,
+      "cleanRate": 0.9969786761677976,
+      "crimesPerJail": 330.9807407407407,
+      "breakdown": {
+        "theft": 27509,
+        "fraud": 57180,
+        "organisedcrimes": 0
+      },
+      "rankDelta": 1,
+      "offencesDelta": 20,
+      "jailedDelta": 0,
+      "offencesSinceJail": 187,
+      "trackingSince": "2026-12-23",
+      "lastJailedDay": null,
+      "bounty": {
+        "low": 56100,
+        "high": 448800
+      }
+    },
+    {
+      "rank": 441,
       "id": 152511,
       "name": "Bad_Apple",
       "level": 100,
@@ -16607,8 +16639,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 487
       },
-      "rankDelta": 0,
-      "offencesDelta": 76,
+      "rankDelta": -1,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 76,
       "trackingSince": "2026-12-23",
@@ -16616,38 +16648,6 @@
       "bounty": {
         "low": 22800,
         "high": 182400
-      }
-    },
-    {
-      "rank": 441,
-      "id": 933052,
-      "name": "coisinho",
-      "level": 97,
-      "profile": "https://www.torn.com/profiles.php?XID=933052",
-      "offences": 223392,
-      "jailed": 675,
-      "failedBusts": 0,
-      "peopleBusted": 1125,
-      "peopleBailed": 0,
-      "bailFees": 0,
-      "crimesWithoutJail": 222717,
-      "adjusted": 222717,
-      "cleanRate": 0.9969784056725397,
-      "crimesPerJail": 330.9511111111111,
-      "breakdown": {
-        "theft": 27509,
-        "fraud": 57180,
-        "organisedcrimes": 0
-      },
-      "rankDelta": 1,
-      "offencesDelta": 104,
-      "jailedDelta": 0,
-      "offencesSinceJail": 167,
-      "trackingSince": "2026-12-23",
-      "lastJailedDay": null,
-      "bounty": {
-        "low": 50100,
-        "high": 400800
       }
     },
     {
@@ -16677,8 +16677,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 504
       },
-      "rankDelta": -1,
-      "offencesDelta": 38,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 66,
       "trackingSince": "2026-12-23",
@@ -16716,7 +16716,7 @@
         "organisedcrimes": 617
       },
       "rankDelta": 0,
-      "offencesDelta": 230,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 449,
       "trackingSince": "2026-12-23",
@@ -16754,7 +16754,7 @@
         "organisedcrimes": 640
       },
       "rankDelta": 0,
-      "offencesDelta": 53,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 53,
       "trackingSince": "2026-12-23",
@@ -16792,7 +16792,7 @@
         "organisedcrimes": 581
       },
       "rankDelta": 0,
-      "offencesDelta": 74,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 74,
       "trackingSince": "2026-12-23",
@@ -16830,7 +16830,7 @@
         "organisedcrimes": 534
       },
       "rankDelta": 0,
-      "offencesDelta": 56,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 148,
       "trackingSince": "2026-12-23",
@@ -16868,7 +16868,7 @@
         "organisedcrimes": 479
       },
       "rankDelta": 0,
-      "offencesDelta": 97,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 97,
       "trackingSince": "2026-12-23",
@@ -16906,8 +16906,8 @@
         "organisedcrimes": 565
       },
       "rankDelta": 0,
-      "offencesDelta": 95,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -16944,7 +16944,7 @@
         "organisedcrimes": 468
       },
       "rankDelta": 0,
-      "offencesDelta": 90,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 90,
       "trackingSince": "2026-12-23",
@@ -16982,7 +16982,7 @@
         "organisedcrimes": 484
       },
       "rankDelta": 0,
-      "offencesDelta": 91,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 163,
       "trackingSince": "2026-12-23",
@@ -17020,7 +17020,7 @@
         "organisedcrimes": 458
       },
       "rankDelta": 0,
-      "offencesDelta": 116,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 116,
       "trackingSince": "2026-12-23",
@@ -17058,7 +17058,7 @@
         "organisedcrimes": 500
       },
       "rankDelta": 0,
-      "offencesDelta": 69,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 69,
       "trackingSince": "2026-12-23",
@@ -17096,7 +17096,7 @@
         "organisedcrimes": 580
       },
       "rankDelta": 0,
-      "offencesDelta": 70,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 70,
       "trackingSince": "2026-12-23",
@@ -17134,7 +17134,7 @@
         "organisedcrimes": 540
       },
       "rankDelta": 0,
-      "offencesDelta": 100,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 100,
       "trackingSince": "2026-12-23",
@@ -17171,9 +17171,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 505
       },
-      "rankDelta": 1,
-      "offencesDelta": 177,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -17209,7 +17209,7 @@
         "illegalproduction": 0,
         "organisedcrimes": 630
       },
-      "rankDelta": -1,
+      "rankDelta": 0,
       "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 0,
@@ -17248,8 +17248,8 @@
         "organisedcrimes": 601
       },
       "rankDelta": 0,
-      "offencesDelta": 76,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -17286,8 +17286,8 @@
         "organisedcrimes": 589
       },
       "rankDelta": 0,
-      "offencesDelta": 106,
-      "jailedDelta": 2,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -17323,8 +17323,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 347
       },
-      "rankDelta": 1,
-      "offencesDelta": 456,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 988,
       "trackingSince": "2026-12-23",
@@ -17361,8 +17361,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 622
       },
-      "rankDelta": -1,
-      "offencesDelta": 32,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 32,
       "trackingSince": "2026-12-23",
@@ -17400,7 +17400,7 @@
         "organisedcrimes": 550
       },
       "rankDelta": 0,
-      "offencesDelta": 59,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 122,
       "trackingSince": "2026-12-23",
@@ -17438,7 +17438,7 @@
         "organisedcrimes": 543
       },
       "rankDelta": 0,
-      "offencesDelta": 113,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 193,
       "trackingSince": "2026-12-23",
@@ -17475,9 +17475,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 540
       },
-      "rankDelta": 1,
-      "offencesDelta": 79,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -17513,8 +17513,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 472
       },
-      "rankDelta": -1,
-      "offencesDelta": 40,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 79,
       "trackingSince": "2026-12-23",
@@ -17552,7 +17552,7 @@
         "organisedcrimes": 472
       },
       "rankDelta": 0,
-      "offencesDelta": 62,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 98,
       "trackingSince": "2026-12-23",
@@ -17589,8 +17589,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 452
       },
-      "rankDelta": 2,
-      "offencesDelta": 232,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 232,
       "trackingSince": "2026-12-23",
@@ -17627,9 +17627,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 497
       },
-      "rankDelta": -1,
-      "offencesDelta": 92,
-      "jailedDelta": 3,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -17665,8 +17665,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 537
       },
-      "rankDelta": -1,
-      "offencesDelta": 103,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 187,
       "trackingSince": "2026-12-23",
@@ -17704,7 +17704,7 @@
         "organisedcrimes": 344
       },
       "rankDelta": 0,
-      "offencesDelta": 131,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 131,
       "trackingSince": "2026-12-23",
@@ -17742,7 +17742,7 @@
         "organisedcrimes": 476
       },
       "rankDelta": 0,
-      "offencesDelta": 96,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 96,
       "trackingSince": "2026-12-23",
@@ -17780,7 +17780,7 @@
         "organisedcrimes": 460
       },
       "rankDelta": 0,
-      "offencesDelta": 112,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 203,
       "trackingSince": "2026-12-23",
@@ -17817,8 +17817,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 609
       },
-      "rankDelta": 1,
-      "offencesDelta": 131,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 253,
       "trackingSince": "2026-12-23",
@@ -17855,8 +17855,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 545
       },
-      "rankDelta": -1,
-      "offencesDelta": 87,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 87,
       "trackingSince": "2026-12-23",
@@ -17894,7 +17894,7 @@
         "organisedcrimes": 601
       },
       "rankDelta": 0,
-      "offencesDelta": 105,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 229,
       "trackingSince": "2026-12-23",
@@ -17932,7 +17932,7 @@
         "organisedcrimes": 461
       },
       "rankDelta": 0,
-      "offencesDelta": 129,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 220,
       "trackingSince": "2026-12-23",
@@ -17970,8 +17970,8 @@
         "organisedcrimes": 666
       },
       "rankDelta": 0,
-      "offencesDelta": 41,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -18008,7 +18008,7 @@
         "organisedcrimes": 609
       },
       "rankDelta": 0,
-      "offencesDelta": 24,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 24,
       "trackingSince": "2026-12-23",
@@ -18046,7 +18046,7 @@
         "organisedcrimes": 493
       },
       "rankDelta": 0,
-      "offencesDelta": 20,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 20,
       "trackingSince": "2026-12-23",
@@ -18084,7 +18084,7 @@
         "organisedcrimes": 469
       },
       "rankDelta": 0,
-      "offencesDelta": 34,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 92,
       "trackingSince": "2026-12-23",
@@ -18122,7 +18122,7 @@
         "organisedcrimes": 548
       },
       "rankDelta": 0,
-      "offencesDelta": 85,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 85,
       "trackingSince": "2026-12-23",
@@ -18159,8 +18159,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 493
       },
-      "rankDelta": 1,
-      "offencesDelta": 103,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 103,
       "trackingSince": "2026-12-23",
@@ -18197,8 +18197,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 491
       },
-      "rankDelta": -1,
-      "offencesDelta": 58,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 126,
       "trackingSince": "2026-12-23",
@@ -18236,7 +18236,7 @@
         "organisedcrimes": 465
       },
       "rankDelta": 0,
-      "offencesDelta": 45,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 86,
       "trackingSince": "2026-12-23",
@@ -18274,7 +18274,7 @@
         "organisedcrimes": 630
       },
       "rankDelta": 0,
-      "offencesDelta": 43,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 43,
       "trackingSince": "2026-12-23",
@@ -18312,7 +18312,7 @@
         "organisedcrimes": 465
       },
       "rankDelta": 0,
-      "offencesDelta": 77,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 176,
       "trackingSince": "2026-12-23",
@@ -18349,9 +18349,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 508
       },
-      "rankDelta": 1,
-      "offencesDelta": 48,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -18387,8 +18387,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 560
       },
-      "rankDelta": -1,
-      "offencesDelta": 30,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 51,
       "trackingSince": "2026-12-23",
@@ -18425,9 +18425,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 607
       },
-      "rankDelta": 1,
-      "offencesDelta": 130,
-      "jailedDelta": 3,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -18463,9 +18463,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 593
       },
-      "rankDelta": -1,
-      "offencesDelta": 76,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -18502,8 +18502,8 @@
         "organisedcrimes": 496
       },
       "rankDelta": 0,
-      "offencesDelta": 72,
-      "jailedDelta": 1,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -18540,7 +18540,7 @@
         "organisedcrimes": 375
       },
       "rankDelta": 0,
-      "offencesDelta": 58,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 58,
       "trackingSince": "2026-12-23",
@@ -18578,7 +18578,7 @@
         "organisedcrimes": 475
       },
       "rankDelta": 0,
-      "offencesDelta": 44,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 44,
       "trackingSince": "2026-12-23",
@@ -18616,7 +18616,7 @@
         "organisedcrimes": 866
       },
       "rankDelta": 0,
-      "offencesDelta": 43,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 43,
       "trackingSince": "2026-12-23",
@@ -18654,7 +18654,7 @@
         "organisedcrimes": 464
       },
       "rankDelta": 0,
-      "offencesDelta": 58,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 58,
       "trackingSince": "2026-12-23",
@@ -18692,7 +18692,7 @@
         "organisedcrimes": 548
       },
       "rankDelta": 0,
-      "offencesDelta": 68,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 154,
       "trackingSince": "2026-12-23",
@@ -18729,8 +18729,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 519
       },
-      "rankDelta": 1,
-      "offencesDelta": 95,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 95,
       "trackingSince": "2026-12-23",
@@ -18767,8 +18767,8 @@
         "illegalproduction": 0,
         "organisedcrimes": 290
       },
-      "rankDelta": -1,
-      "offencesDelta": 78,
+      "rankDelta": 0,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 140,
       "trackingSince": "2026-12-23",
@@ -18806,7 +18806,7 @@
         "organisedcrimes": 581
       },
       "rankDelta": 0,
-      "offencesDelta": 62,
+      "offencesDelta": 0,
       "jailedDelta": 0,
       "offencesSinceJail": 62,
       "trackingSince": "2026-12-23",
@@ -18843,9 +18843,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 465
       },
-      "rankDelta": 1,
-      "offencesDelta": 250,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
@@ -18881,9 +18881,9 @@
         "illegalproduction": 0,
         "organisedcrimes": 603
       },
-      "rankDelta": -1,
-      "offencesDelta": 58,
-      "jailedDelta": 1,
+      "rankDelta": 0,
+      "offencesDelta": 0,
+      "jailedDelta": 0,
       "offencesSinceJail": 0,
       "trackingSince": "2026-12-24",
       "lastJailedDay": "2026-12-24",
