@@ -1,6 +1,6 @@
 {
   "date": "2026-12-30",
-  "updatedAt": "2026-12-30T07:10:46.234Z",
+  "updatedAt": "2026-12-30T11:44:12.860Z",
   "players": [
     {
       "rank": 1,
@@ -33,10 +33,10 @@
       "rank": 4,
       "id": 677066,
       "name": "JARANI",
-      "offences": 916971,
+      "offences": 916989,
       "jailed": 594,
-      "crimesWithoutJail": 916377,
-      "adjusted": 916509
+      "crimesWithoutJail": 916395,
+      "adjusted": 916527
     },
     {
       "rank": 5,
@@ -60,10 +60,10 @@
       "rank": 7,
       "id": 584612,
       "name": "BeastArrow",
-      "offences": 822694,
+      "offences": 822723,
       "jailed": 540,
-      "crimesWithoutJail": 822154,
-      "adjusted": 822446
+      "crimesWithoutJail": 822183,
+      "adjusted": 822475
     },
     {
       "rank": 8,
@@ -105,10 +105,10 @@
       "rank": 12,
       "id": 133881,
       "name": "stanger11",
-      "offences": 571225,
+      "offences": 571238,
       "jailed": 3361,
-      "crimesWithoutJail": 567864,
-      "adjusted": 568833
+      "crimesWithoutJail": 567877,
+      "adjusted": 568846
     },
     {
       "rank": 13,
@@ -267,10 +267,10 @@
       "rank": 30,
       "id": 1714439,
       "name": "Lone_Legion",
-      "offences": 402527,
+      "offences": 402541,
       "jailed": 935,
-      "crimesWithoutJail": 401592,
-      "adjusted": 402251
+      "crimesWithoutJail": 401606,
+      "adjusted": 402265
     },
     {
       "rank": 31,
@@ -724,21 +724,21 @@
     },
     {
       "rank": 81,
+      "id": 433474,
+      "name": "Pepo_Tarado_3K5",
+      "offences": 294231,
+      "jailed": 5414,
+      "crimesWithoutJail": 288817,
+      "adjusted": 293526
+    },
+    {
+      "rank": 82,
       "id": 376991,
       "name": "MrsMojoMofo",
       "offences": 293728,
       "jailed": 5012,
       "crimesWithoutJail": 288716,
       "adjusted": 290888
-    },
-    {
-      "rank": 82,
-      "id": 433474,
-      "name": "Pepo_Tarado_3K5",
-      "offences": 294084,
-      "jailed": 5414,
-      "crimesWithoutJail": 288670,
-      "adjusted": 293379
     },
     {
       "rank": 83,
@@ -1662,10 +1662,10 @@
       "rank": 185,
       "id": 369677,
       "name": "GOLDWING_UK",
-      "offences": 253845,
+      "offences": 253848,
       "jailed": 1768,
-      "crimesWithoutJail": 252077,
-      "adjusted": 252586
+      "crimesWithoutJail": 252080,
+      "adjusted": 252589
     },
     {
       "rank": 186,
@@ -2463,10 +2463,10 @@
       "rank": 274,
       "id": 1969409,
       "name": "Ginum",
-      "offences": 240607,
+      "offences": 240624,
       "jailed": 475,
-      "crimesWithoutJail": 240132,
-      "adjusted": 240132
+      "crimesWithoutJail": 240149,
+      "adjusted": 240149
     },
     {
       "rank": 275,
@@ -2913,10 +2913,10 @@
       "rank": 324,
       "id": 1906030,
       "name": "jraz",
-      "offences": 234099,
+      "offences": 234127,
       "jailed": 591,
-      "crimesWithoutJail": 233508,
-      "adjusted": 233516
+      "crimesWithoutJail": 233536,
+      "adjusted": 233544
     },
     {
       "rank": 325,
@@ -3957,10 +3957,10 @@
       "rank": 440,
       "id": 933052,
       "name": "coisinho",
-      "offences": 224192,
+      "offences": 224227,
       "jailed": 675,
-      "crimesWithoutJail": 223517,
-      "adjusted": 223517
+      "crimesWithoutJail": 223552,
+      "adjusted": 223552
     },
     {
       "rank": 441,
